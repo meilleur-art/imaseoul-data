@@ -21,6 +21,7 @@ Data through 2026-12-24. Only finished months are kept here, so a monthly file d
 | [data/arex-punctuality/2026-11.csv](data/arex-punctuality/2026-11.csv) · [json](data/arex-punctuality/2026-11.json) | 38 | 2026-11-25 – 2026-11-30 |
 | [data/incheon-arrival-clear/2026-11.csv](data/incheon-arrival-clear/2026-11.csv) · [json](data/incheon-arrival-clear/2026-11.json) | 45 | 2026-11-09 – 2026-11-30 |
 | [data/seoul-place-crowd/2026-11.csv](data/seoul-place-crowd/2026-11.csv) · [json](data/seoul-place-crowd/2026-11.json) | 20328 | 2026-11-03 – 2026-11-30 |
+| [data/seoul-place-commerce/2026-11.csv](data/seoul-place-commerce/2026-11.csv) · [json](data/seoul-place-commerce/2026-11.json) | 12381 | 2026-11-05 – 2026-11-30 |
 
 Row counts exclude the header. `datapackage.json` describes every CSV with its schema, size and SHA-256.
 
@@ -277,6 +278,41 @@ For Seoul city’s 121 major places, the crowd level Seoul city publishes in rea
 | `last_date` | date | Last Seoul date counted. |
 
 Cite: imaseoul, “Seoul places usual crowd level by weekday and hour 2026-11”, https://github.com/meilleur-art/imaseoul-data/blob/main/data/seoul-place-crowd/2026-11.csv (source data: Seoul Metropolitan Government, data.seoul.go.kr), CC BY 4.0.
+
+## Seoul places usual shop level by weekday and hour
+
+For the 82 Seoul places where Seoul city publishes a real-time shop level from Shinhan Card payments by Korean cardholders, recorded hourly by Seoul city’s reference time and summarised by place, weekday and hour: the middle level, the days at each level, the median payment count and the medians of the payment amount range ends. Seoul city does not publish past values of this feed. Foreign cards are not included. Page: https://imaseoul.com/records/airport?lang=en#place-commerce
+
+### Seoul places usual shop level by weekday and hour: by month
+
+- Files: `data/seoul-place-commerce/2026-11.csv`
+- Period: 2026-11-05 – 2026-11-30
+- Rows: 12381
+- Unit: Seoul city shop levels, days, payments and won; times are Korea time (KST, UTC+9)
+- Source: Seoul Metropolitan Government — [Seoul real-time commercial area status (citydata_cmrcl) (data.seoul.go.kr OA-22385)](https://data.seoul.go.kr/dataList/OA-22385/A/1/datasetView.do), [Seoul real-time city data (citydata) (data.seoul.go.kr OA-21285)](https://data.seoul.go.kr/dataList/OA-21285/A/1/datasetView.do)
+- Updates: One file per month, added after the month ends. Files do not change once added.
+- Definition: From Seoul Metropolitan Government real-time city data (data.seoul.go.kr OA-21285 citydata, LIVE_CMRCL_STTS; the same values are published as OA-22385) for the 82 places where Seoul city publishes it, saved once an hour per place. Seoul city derives the level from Shinhan Card payments by Korean (domestic) cardholders in 15 consumer business types, aggregated every 10 minutes and released about 15 minutes later: it places the current payment amount within the range between the lowest and highest of the place's average amounts by weekday and time (±30 minutes) over the last four weeks. Levels are Seoul city's own: quiet (한산한 시간대, up to 30%), normal (보통 시간대, up to 60%), busy (바쁜 시간대, up to 90%), peak (분주한 시간대, above 90%). Cells use Seoul city's reference time for the reading (CMRCL_TIME) in Korea time (KST, UTC+9); when Seoul city repeats a reading, only the first one for that place, date and hour counts. usual_level is the middle of the recorded levels (the higher of the two middle values when the count is even); the *_days columns count days at each level. payments_median is the median payment count Seoul city published with the reading; amount_low_median_won and amount_high_median_won are the medians of the lower and upper ends of the payment amount range Seoul city published (Seoul city gives the amount only as a range); empty when Seoul city gave no value. Foreign cards and cash are not in the source. Weekday 0 is Sunday. imaseoul pages show a cell only when it has at least 5 days, over the last 56 days.
+
+| Column | Type | Description |
+|---|---|---|
+| `area_code` | string | Seoul city place code (AREA_CD), e.g. POI003. |
+| `area_name_ko` | string | Seoul city place name in Korean (AREA_NM). |
+| `area_name_en` | string | English place name used by imaseoul. |
+| `weekday` | integer | Day of week of Seoul city’s reference time (CMRCL_TIME), Korea time, 0 Sunday – 6 Saturday. |
+| `hour_kst` | integer | Hour of Seoul city’s reference time, Korea time (KST, UTC+9), 0–23. |
+| `days` | integer | Days with a reading in this hour. |
+| `usual_level` | string | Middle of the recorded Seoul city shop levels (the higher of the two middle values when the count is even). Seoul city names: 한산한, 보통, 바쁜, 분주한 시간대 (Quiet, Normal, Busy, Peak Time). Values: `quiet`, `normal`, `busy`, `peak`. |
+| `quiet_days` | integer | Days at quiet time (한산한 시간대). |
+| `normal_days` | integer | Days at normal time (보통 시간대). |
+| `busy_days` | integer | Days at busy time (바쁜 시간대). |
+| `peak_days` | integer | Days at peak time (분주한 시간대). |
+| `payments_median` | integer | Median payment count Seoul city published with the reading (AREA_SH_PAYMENT_CNT). Empty when Seoul city gave none. |
+| `amount_low_median_won` | integer | Median of the lower end of the payment amount range Seoul city published (AREA_SH_PAYMENT_AMT_MIN), won. |
+| `amount_high_median_won` | integer | Median of the upper end of the payment amount range Seoul city published (AREA_SH_PAYMENT_AMT_MAX), won. |
+| `first_date` | date | First Seoul date counted. |
+| `last_date` | date | Last Seoul date counted. |
+
+Cite: imaseoul, “Seoul places usual shop level by weekday and hour 2026-11”, https://github.com/meilleur-art/imaseoul-data/blob/main/data/seoul-place-commerce/2026-11.csv (source data: Seoul Metropolitan Government, data.seoul.go.kr), CC BY 4.0.
 
 ## License and attribution
 
