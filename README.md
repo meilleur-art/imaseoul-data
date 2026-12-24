@@ -1,12 +1,12 @@
 # imaseoul data
 
-Records built by [imaseoul](https://imaseoul.com) from open data published by the Incheon International Airport Corporation on the Korean public data portal ([data.go.kr](https://www.data.go.kr)). Each file here is a copy of the file served at `https://imaseoul.com/data/…`, with the same name and content.
+Records built by [imaseoul](https://imaseoul.com) from open data published by the Incheon International Airport Corporation on the Korean public data portal ([data.go.kr](https://www.data.go.kr)) and by the Seoul Metropolitan Government on Seoul Open Data Plaza ([data.seoul.go.kr](https://data.seoul.go.kr)). Each file here is a copy of the file served at `https://imaseoul.com/data/…`, with the same name and content.
 
 Data through 2026-12-24. Only finished months are kept here, so a monthly file does not change once added; the current month is published at https://imaseoul.com/records/airport while it grows and is added after it ends. `usual.*` is a rolling 28-day table replaced on each update; cite a commit to pin one version.
 
-**日本語** — 仁川国際空港公社が公共データポータルで公開しているデータから imaseoul が集計した記録です。出国場の待ち時間（月別・曜日×時間のふだん）、便ごとの遅れ、空港鉄道の到着の遅れを CSV と JSON で置いています。確定した月だけを収め、ファイルは追加後に変わりません。出典（imaseoul、原データ：仁川国際空港公社）を書けば自由に使えます（CC BY 4.0）。
+**日本語** — 仁川国際空港公社が公共データポータルで、ソウル市がソウル・オープンデータ広場で公開しているデータから imaseoul が集計した記録です。出国場の待ち時間（月別・曜日×時間のふだん）、便ごとの遅れ、空港鉄道の到着の遅れ、ソウルの場所の曜日×時間のふだんの混雑度を CSV と JSON で置いています。確定した月だけを収め、ファイルは追加後に変わりません。出典（imaseoul、原データ：仁川国際空港公社またはソウル市）を書けば自由に使えます（CC BY 4.0）。
 
-**한국어** — 인천국제공항공사가 공공데이터포털에 공개한 자료로 imaseoul이 모아 계산한 기록입니다. 출국장 대기(달별·요일×시 평소), 편별 지연, 공항철도 도착 지연을 CSV와 JSON으로 둡니다. 확정된 달만 싣고, 실은 파일은 바뀌지 않습니다. 출처(imaseoul, 원자료: 인천국제공항공사)를 밝히면 자유롭게 쓸 수 있습니다(CC BY 4.0).
+**한국어** — 인천국제공항공사가 공공데이터포털에, 서울시가 서울 열린데이터광장에 공개한 자료로 imaseoul이 모아 계산한 기록입니다. 출국장 대기(달별·요일×시 평소), 편별 지연, 공항철도 도착 지연, 서울 장소의 요일×시 평소 혼잡도를 CSV와 JSON으로 둡니다. 확정된 달만 싣고, 실은 파일은 바뀌지 않습니다. 출처(imaseoul, 원자료: 인천국제공항공사 또는 서울시)를 밝히면 자유롭게 쓸 수 있습니다(CC BY 4.0).
 
 ## Files
 
@@ -17,6 +17,7 @@ Data through 2026-12-24. Only finished months are kept here, so a monthly file d
 | [data/incheon-flight-punctuality/2026-11.csv](data/incheon-flight-punctuality/2026-11.csv) · [json](data/incheon-flight-punctuality/2026-11.json) | 2634 | 2026-11-09 – 2026-11-30 |
 | [data/arex-punctuality/2026-11.csv](data/arex-punctuality/2026-11.csv) · [json](data/arex-punctuality/2026-11.json) | 38 | 2026-11-25 – 2026-11-30 |
 | [data/incheon-arrival-clear/2026-11.csv](data/incheon-arrival-clear/2026-11.csv) · [json](data/incheon-arrival-clear/2026-11.json) | 45 | 2026-11-09 – 2026-11-30 |
+| [data/seoul-place-crowd/2026-11.csv](data/seoul-place-crowd/2026-11.csv) · [json](data/seoul-place-crowd/2026-11.json) | 20328 | 2026-11-03 – 2026-11-30 |
 
 Row counts exclude the header. `datapackage.json` describes every CSV with its schema, size and SHA-256.
 
@@ -161,8 +162,42 @@ For flights landing at Incheon Airport Terminal 1, the minutes from the actual a
 
 Cite: imaseoul, “Incheon Airport Terminal 1 arrival hall waiting count after landing 2026-11”, https://github.com/meilleur-art/imaseoul-data/blob/main/data/incheon-arrival-clear/2026-11.csv (source data: Incheon International Airport Corporation, data.go.kr), CC BY 4.0.
 
+## Seoul places usual crowd level by weekday and hour
+
+For Seoul city’s 121 major places, the crowd level Seoul city publishes in real time, recorded on the hour and summarised by place, weekday and hour: the middle level, the days at each level and the median estimated population range. Seoul city does not publish past values of this feed. Page: https://imaseoul.com/records/airport?lang=en#place-crowd
+
+### Seoul places usual crowd level by weekday and hour: by month
+
+- Files: `data/seoul-place-crowd/2026-11.csv`
+- Period: 2026-11-03 – 2026-11-30
+- Rows: 20328
+- Unit: Seoul city crowd levels, days and people; times are Korea time (KST, UTC+9)
+- Source: Seoul Metropolitan Government — [Seoul real-time population data (citydata_ppltn) (data.seoul.go.kr OA-21778)](https://data.seoul.go.kr/dataList/OA-21778/A/1/datasetView.do)
+- Updates: One file per month, added after the month ends. Files do not change once added.
+- Definition: From Seoul Metropolitan Government real-time city data (data.seoul.go.kr OA-21778, citydata_ppltn) for its 121 major places, saved every 10 minutes; only the record on the hour is used. usual_level is the middle of the crowd levels Seoul city published for that place on that weekday and hour (the higher of the two middle values when the count is even); the *_days columns count days at each level. Levels are Seoul city's own: relaxed (여유), normal (보통), slightly_crowded (약간 붐빔), crowded (붐빔); they compare the place with its own last 28 days, not a fixed number of people. people_low_median and people_high_median are the medians of the lower and upper ends of Seoul city's estimated population range. Short-stay foreigners (under 90 days) are not in the estimate. Weekday 0 is Sunday; hours are Korea time (KST, UTC+9). imaseoul pages show a cell only when it has at least 5 days, over the last 56 days.
+
+| Column | Type | Description |
+|---|---|---|
+| `area_code` | string | Seoul city place code (AREA_CD), e.g. POI014. |
+| `area_name_ko` | string | Seoul city place name in Korean (AREA_NM). |
+| `area_name_en` | string | English place name used by imaseoul. |
+| `weekday` | integer | Day of week in Korea time, 0 Sunday – 6 Saturday. |
+| `hour_kst` | integer | Hour of day in Korea time (KST, UTC+9), 0–23. |
+| `days` | integer | Days with a record on this hour. |
+| `usual_level` | string | Middle of the recorded Seoul city levels (the higher of the two middle values when the count is even). Seoul city names: 여유, 보통, 약간 붐빔, 붐빔. Values: `relaxed`, `normal`, `slightly_crowded`, `crowded`. |
+| `relaxed_days` | integer | Days at relaxed (여유). |
+| `normal_days` | integer | Days at normal (보통). |
+| `slightly_crowded_days` | integer | Days at slightly crowded (약간 붐빔). |
+| `crowded_days` | integer | Days at crowded (붐빔). |
+| `people_low_median` | integer | Median of the lower end of Seoul city’s estimated population range (people). |
+| `people_high_median` | integer | Median of the upper end of Seoul city’s estimated population range (people). |
+| `first_date` | date | First Seoul date counted. |
+| `last_date` | date | Last Seoul date counted. |
+
+Cite: imaseoul, “Seoul places usual crowd level by weekday and hour 2026-11”, https://github.com/meilleur-art/imaseoul-data/blob/main/data/seoul-place-crowd/2026-11.csv (source data: Seoul Metropolitan Government, data.seoul.go.kr), CC BY 4.0.
+
 ## License and attribution
 
-The tables in this repository are licensed under [CC BY 4.0](LICENSE) by imaseoul. Credit imaseoul and name the source data: Incheon International Airport Corporation (data.go.kr). The source data are used under the terms published with each dataset on data.go.kr; the corporation did not produce these tables. See [CITATION.cff](CITATION.cff).
+The tables in this repository are licensed under [CC BY 4.0](LICENSE) by imaseoul. Credit imaseoul and name the source data: Incheon International Airport Corporation (data.go.kr) or Seoul Metropolitan Government (data.seoul.go.kr), as listed for each dataset. The source data are used under the terms published with each dataset (data.go.kr: no restriction on use; Seoul real-time city data: reuse with source credit); neither body produced these tables. See [CITATION.cff](CITATION.cff).
 
 Contact: contact@imaseoul.com

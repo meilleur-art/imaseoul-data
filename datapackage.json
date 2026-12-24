@@ -1,7 +1,7 @@
 {
   "name": "imaseoul-data",
-  "title": "imaseoul data: Incheon Airport records",
-  "description": "Incheon Airport security wait, flight punctuality and Airport Railroad punctuality, summarised by imaseoul from the airport operator’s open data.",
+  "title": "imaseoul data: Incheon Airport and Seoul records",
+  "description": "Incheon Airport security wait, flight punctuality, Airport Railroad punctuality and arrival hall waiting count from the airport operator’s open data, and the usual crowd level of Seoul places from Seoul city real-time city data, summarised by imaseoul.",
   "homepage": "https://github.com/meilleur-art/imaseoul-data",
   "licenses": [
     {
@@ -38,6 +38,10 @@
     {
       "title": "Incheon International Airport Corporation: Arrival hall status (data.go.kr 15095061)",
       "path": "https://www.data.go.kr/data/15095061/openapi.do"
+    },
+    {
+      "title": "Seoul Metropolitan Government: Seoul real-time population data (citydata_ppltn) (data.seoul.go.kr OA-21778)",
+      "path": "https://data.seoul.go.kr/dataList/OA-21778/A/1/datasetView.do"
     }
   ],
   "resources": [
@@ -436,6 +440,111 @@
             "name": "to_tenth_p90_min",
             "type": "integer",
             "description": "90th percentile of those minutes (one tenth)."
+          },
+          {
+            "name": "first_date",
+            "type": "date",
+            "description": "First Seoul date counted."
+          },
+          {
+            "name": "last_date",
+            "type": "date",
+            "description": "Last Seoul date counted."
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "seoul-place-crowd-2026-11",
+      "title": "Seoul places usual crowd level by weekday and hour 2026-11",
+      "path": "data/seoul-place-crowd/2026-11.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 2037250,
+      "hash": "sha256:57f308d71980a50dd9bc6738cce717aa3a93051655fdfc2a8636e6c89d4a2889",
+      "description": "From Seoul Metropolitan Government real-time city data (data.seoul.go.kr OA-21778, citydata_ppltn) for its 121 major places, saved every 10 minutes; only the record on the hour is used. usual_level is the middle of the crowd levels Seoul city published for that place on that weekday and hour (the higher of the two middle values when the count is even); the *_days columns count days at each level. Levels are Seoul city's own: relaxed (여유), normal (보통), slightly_crowded (약간 붐빔), crowded (붐빔); they compare the place with its own last 28 days, not a fixed number of people. people_low_median and people_high_median are the medians of the lower and upper ends of Seoul city's estimated population range. Short-stay foreigners (under 90 days) are not in the estimate. Weekday 0 is Sunday; hours are Korea time (KST, UTC+9). imaseoul pages show a cell only when it has at least 5 days, over the last 56 days.",
+      "temporal": {
+        "start": "2026-11-03",
+        "end": "2026-11-30"
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "area_code",
+            "type": "string",
+            "description": "Seoul city place code (AREA_CD), e.g. POI014."
+          },
+          {
+            "name": "area_name_ko",
+            "type": "string",
+            "description": "Seoul city place name in Korean (AREA_NM)."
+          },
+          {
+            "name": "area_name_en",
+            "type": "string",
+            "description": "English place name used by imaseoul."
+          },
+          {
+            "name": "weekday",
+            "type": "integer",
+            "description": "Day of week in Korea time, 0 Sunday – 6 Saturday."
+          },
+          {
+            "name": "hour_kst",
+            "type": "integer",
+            "description": "Hour of day in Korea time (KST, UTC+9), 0–23."
+          },
+          {
+            "name": "days",
+            "type": "integer",
+            "description": "Days with a record on this hour."
+          },
+          {
+            "name": "usual_level",
+            "type": "string",
+            "description": "Middle of the recorded Seoul city levels (the higher of the two middle values when the count is even). Seoul city names: 여유, 보통, 약간 붐빔, 붐빔.",
+            "constraints": {
+              "enum": [
+                "relaxed",
+                "normal",
+                "slightly_crowded",
+                "crowded"
+              ]
+            }
+          },
+          {
+            "name": "relaxed_days",
+            "type": "integer",
+            "description": "Days at relaxed (여유)."
+          },
+          {
+            "name": "normal_days",
+            "type": "integer",
+            "description": "Days at normal (보통)."
+          },
+          {
+            "name": "slightly_crowded_days",
+            "type": "integer",
+            "description": "Days at slightly crowded (약간 붐빔)."
+          },
+          {
+            "name": "crowded_days",
+            "type": "integer",
+            "description": "Days at crowded (붐빔)."
+          },
+          {
+            "name": "people_low_median",
+            "type": "integer",
+            "description": "Median of the lower end of Seoul city’s estimated population range (people)."
+          },
+          {
+            "name": "people_high_median",
+            "type": "integer",
+            "description": "Median of the upper end of Seoul city’s estimated population range (people)."
           },
           {
             "name": "first_date",
