@@ -16,6 +16,7 @@ Data through 2026-12-24. Only finished months are kept here, so a monthly file d
 | [data/incheon-security-wait/usual.csv](data/incheon-security-wait/usual.csv) · [json](data/incheon-security-wait/usual.json) | 336 | 2026-11-27 – 2026-12-24 |
 | [data/incheon-flight-punctuality/2026-11.csv](data/incheon-flight-punctuality/2026-11.csv) · [json](data/incheon-flight-punctuality/2026-11.json) | 2634 | 2026-11-09 – 2026-11-30 |
 | [data/arex-punctuality/2026-11.csv](data/arex-punctuality/2026-11.csv) · [json](data/arex-punctuality/2026-11.json) | 38 | 2026-11-25 – 2026-11-30 |
+| [data/incheon-arrival-clear/2026-11.csv](data/incheon-arrival-clear/2026-11.csv) · [json](data/incheon-arrival-clear/2026-11.json) | 45 | 2026-11-09 – 2026-11-30 |
 
 Row counts exclude the header. `datapackage.json` describes every CSV with its schema, size and SHA-256.
 
@@ -131,6 +132,34 @@ For trains between Seoul Station and Incheon Airport Terminal 1 station, the usu
 | `last_date` | date | Last service day counted. |
 
 Cite: imaseoul, “Airport Railroad (AREX) punctuality 2026-11”, https://github.com/meilleur-art/imaseoul-data/blob/main/data/arex-punctuality/2026-11.csv (source data: Incheon International Airport Corporation, data.go.kr), CC BY 4.0.
+
+## Incheon Airport Terminal 1 arrival hall waiting count after landing
+
+For flights landing at Incheon Airport Terminal 1, the minutes from the actual arrival time until the airport operator’s count of foreign and Korean passengers waiting in the arrival hall fell to half and one tenth of the flight’s peak, by arrival hour. A falling count, not the time any one passenger came out. Baggage claim is not included. Page: https://imaseoul.com/records/airport?lang=en#arrival-clear
+
+### Incheon Airport Terminal 1 arrival hall waiting count after landing: by month
+
+- Files: `data/incheon-arrival-clear/2026-11.csv`
+- Period: 2026-11-09 – 2026-11-30
+- Rows: 45
+- Unit: minutes; times are Korea time (KST, UTC+9)
+- Source: Incheon International Airport Corporation — [Arrival hall status (data.go.kr 15095061)](https://www.data.go.kr/data/15095061/openapi.do)
+- Updates: One file per month, added after the month ends. Files do not change once added.
+- Definition: From the airport operator’s Terminal 1 arrival hall status (data.go.kr 15095061), saved every 10 minutes: for each flight, the operator’s waiting count of Korean and foreign passengers at the arrival hall, and the flight’s actual arrival time (estimatedtime). to_half is the minutes from the actual arrival time to the first 10-minute record at or below half of that flight’s highest waiting count; to_tenth is the same for one tenth. These are times for the flight’s waiting count to fall, not the time any one passenger came out. Flights with fewer than 20 waiting passengers on that side, or first recorded more than 15 minutes after arrival, are not counted. hour_kst is the arrival hour. Statistics are medians and the 90th percentile (nearest rank) over flights; hours with fewer than 15 flights are left out. Baggage claim and walking are not included.
+
+| Column | Type | Description |
+|---|---|---|
+| `hour_kst` | integer | Actual arrival hour, Korea time (KST, UTC+9), 0–23. |
+| `passengers` | string | Which waiting count. Values: `foreign`, `korean`. |
+| `flights` | integer | Flights counted. |
+| `days` | integer | Seoul dates with counted flights. |
+| `to_half_median_min` | integer | Median minutes from arrival until the waiting count fell to half of the flight’s peak. |
+| `to_tenth_median_min` | integer | Median minutes from arrival until the waiting count fell to one tenth of the peak. |
+| `to_tenth_p90_min` | integer | 90th percentile of those minutes (one tenth). |
+| `first_date` | date | First Seoul date counted. |
+| `last_date` | date | Last Seoul date counted. |
+
+Cite: imaseoul, “Incheon Airport Terminal 1 arrival hall waiting count after landing 2026-11”, https://github.com/meilleur-art/imaseoul-data/blob/main/data/incheon-arrival-clear/2026-11.csv (source data: Incheon International Airport Corporation, data.go.kr), CC BY 4.0.
 
 ## License and attribution
 

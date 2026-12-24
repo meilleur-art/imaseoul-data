@@ -34,6 +34,10 @@
     {
       "title": "Incheon International Airport Corporation: Airport Railroad operation information (data.go.kr 15098226)",
       "path": "https://www.data.go.kr/data/15098226/openapi.do"
+    },
+    {
+      "title": "Incheon International Airport Corporation: Arrival hall status (data.go.kr 15095061)",
+      "path": "https://www.data.go.kr/data/15095061/openapi.do"
     }
   ],
   "resources": [
@@ -369,6 +373,79 @@
             "name": "last_date",
             "type": "date",
             "description": "Last service day counted."
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "incheon-arrival-clear-2026-11",
+      "title": "Incheon Airport Terminal 1 arrival hall waiting count after landing 2026-11",
+      "path": "data/incheon-arrival-clear/2026-11.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 2268,
+      "hash": "sha256:cbba378e5734ea6818ab56c7ccf123f283c5002ce837d35b437f5585550bfdeb",
+      "description": "From the airport operator’s Terminal 1 arrival hall status (data.go.kr 15095061), saved every 10 minutes: for each flight, the operator’s waiting count of Korean and foreign passengers at the arrival hall, and the flight’s actual arrival time (estimatedtime). to_half is the minutes from the actual arrival time to the first 10-minute record at or below half of that flight’s highest waiting count; to_tenth is the same for one tenth. These are times for the flight’s waiting count to fall, not the time any one passenger came out. Flights with fewer than 20 waiting passengers on that side, or first recorded more than 15 minutes after arrival, are not counted. hour_kst is the arrival hour. Statistics are medians and the 90th percentile (nearest rank) over flights; hours with fewer than 15 flights are left out. Baggage claim and walking are not included.",
+      "temporal": {
+        "start": "2026-11-09",
+        "end": "2026-11-30"
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "hour_kst",
+            "type": "integer",
+            "description": "Actual arrival hour, Korea time (KST, UTC+9), 0–23."
+          },
+          {
+            "name": "passengers",
+            "type": "string",
+            "description": "Which waiting count.",
+            "constraints": {
+              "enum": [
+                "foreign",
+                "korean"
+              ]
+            }
+          },
+          {
+            "name": "flights",
+            "type": "integer",
+            "description": "Flights counted."
+          },
+          {
+            "name": "days",
+            "type": "integer",
+            "description": "Seoul dates with counted flights."
+          },
+          {
+            "name": "to_half_median_min",
+            "type": "integer",
+            "description": "Median minutes from arrival until the waiting count fell to half of the flight’s peak."
+          },
+          {
+            "name": "to_tenth_median_min",
+            "type": "integer",
+            "description": "Median minutes from arrival until the waiting count fell to one tenth of the peak."
+          },
+          {
+            "name": "to_tenth_p90_min",
+            "type": "integer",
+            "description": "90th percentile of those minutes (one tenth)."
+          },
+          {
+            "name": "first_date",
+            "type": "date",
+            "description": "First Seoul date counted."
+          },
+          {
+            "name": "last_date",
+            "type": "date",
+            "description": "Last Seoul date counted."
           }
         ],
         "missingValues": [
