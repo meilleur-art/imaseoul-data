@@ -1,8 +1,8 @@
 cff-version: 1.2.0
-message: "If you use these data, please cite them as below and name the source data: Incheon International Airport Corporation (data.go.kr) or Seoul Metropolitan Government (data.seoul.go.kr), as listed for each dataset."
+message: "If you use these data, please cite them as below and name the source data: Incheon International Airport Corporation (data.go.kr), Korea Airports Corporation (data.go.kr) or Seoul Metropolitan Government (data.seoul.go.kr), as listed for each dataset."
 type: dataset
 title: "imaseoul data: Incheon Airport and Seoul records"
-abstract: "Incheon Airport security wait, flight punctuality, Airport Railroad punctuality and arrival hall waiting count from the airport operator's open data on data.go.kr, and the usual crowd level of Seoul places from Seoul city real-time city data on data.seoul.go.kr, summarised by imaseoul."
+abstract: "Incheon Airport security wait, flight punctuality, Airport Railroad punctuality and arrival hall waiting count from the airport operator's open data on data.go.kr, Gimpo international flight punctuality from Korea Airports Corporation's open data on data.go.kr, and the usual crowd level of Seoul places from Seoul city real-time city data on data.seoul.go.kr, summarised by imaseoul."
 authors:
   - name: imaseoul
     website: "https://imaseoul.com"

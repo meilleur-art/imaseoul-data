@@ -1,12 +1,12 @@
 # imaseoul data
 
-Records built by [imaseoul](https://imaseoul.com) from open data published by the Incheon International Airport Corporation on the Korean public data portal ([data.go.kr](https://www.data.go.kr)) and by the Seoul Metropolitan Government on Seoul Open Data Plaza ([data.seoul.go.kr](https://data.seoul.go.kr)). Each file here is a copy of the file served at `https://imaseoul.com/data/…`, with the same name and content.
+Records built by [imaseoul](https://imaseoul.com) from open data published by the Incheon International Airport Corporation and Korea Airports Corporation (Gimpo) on the Korean public data portal ([data.go.kr](https://www.data.go.kr)) and by the Seoul Metropolitan Government on Seoul Open Data Plaza ([data.seoul.go.kr](https://data.seoul.go.kr)). Each file here is a copy of the file served at `https://imaseoul.com/data/…`, with the same name and content.
 
 Data through 2026-12-24. Only finished months are kept here, so a monthly file does not change once added; the current month is published at https://imaseoul.com/records/airport while it grows and is added after it ends. `usual.*` is a rolling 28-day table replaced on each update; cite a commit to pin one version.
 
-**日本語** — 仁川国際空港公社が公共データポータルで、ソウル市がソウル・オープンデータ広場で公開しているデータから imaseoul が集計した記録です。出国場の待ち時間（月別・曜日×時間のふだん）、便ごとの遅れ、空港鉄道の到着の遅れ、ソウルの場所の曜日×時間のふだんの混雑度を CSV と JSON で置いています。確定した月だけを収め、ファイルは追加後に変わりません。出典（imaseoul、原データ：仁川国際空港公社またはソウル市）を書けば自由に使えます（CC BY 4.0）。
+**日本語** — 仁川国際空港公社と韓国空港公社（金浦）が公共データポータルで、ソウル市がソウル・オープンデータ広場で公開しているデータから imaseoul が集計した記録です。出国場の待ち時間（月別・曜日×時間のふだん）、便ごとの遅れ、空港鉄道の到着の遅れ、ソウルの場所の曜日×時間のふだんの混雑度を CSV と JSON で置いています。確定した月だけを収め、ファイルは追加後に変わりません。出典（imaseoul、原データ：仁川国際空港公社・韓国空港公社またはソウル市）を書けば自由に使えます（CC BY 4.0）。
 
-**한국어** — 인천국제공항공사가 공공데이터포털에, 서울시가 서울 열린데이터광장에 공개한 자료로 imaseoul이 모아 계산한 기록입니다. 출국장 대기(달별·요일×시 평소), 편별 지연, 공항철도 도착 지연, 서울 장소의 요일×시 평소 혼잡도를 CSV와 JSON으로 둡니다. 확정된 달만 싣고, 실은 파일은 바뀌지 않습니다. 출처(imaseoul, 원자료: 인천국제공항공사 또는 서울시)를 밝히면 자유롭게 쓸 수 있습니다(CC BY 4.0).
+**한국어** — 인천국제공항공사와 한국공항공사(김포)가 공공데이터포털에, 서울시가 서울 열린데이터광장에 공개한 자료로 imaseoul이 모아 계산한 기록입니다. 출국장 대기(달별·요일×시 평소), 편별 지연, 공항철도 도착 지연, 서울 장소의 요일×시 평소 혼잡도를 CSV와 JSON으로 둡니다. 확정된 달만 싣고, 실은 파일은 바뀌지 않습니다. 출처(imaseoul, 원자료: 인천국제공항공사·한국공항공사 또는 서울시)를 밝히면 자유롭게 쓸 수 있습니다(CC BY 4.0).
 
 ## Files
 
@@ -15,6 +15,7 @@ Data through 2026-12-24. Only finished months are kept here, so a monthly file d
 | [data/incheon-security-wait/2026-11.csv](data/incheon-security-wait/2026-11.csv) · [json](data/incheon-security-wait/2026-11.json) | 1212 | 2026-11-05 – 2026-11-30 |
 | [data/incheon-security-wait/usual.csv](data/incheon-security-wait/usual.csv) · [json](data/incheon-security-wait/usual.json) | 336 | 2026-11-27 – 2026-12-24 |
 | [data/incheon-flight-punctuality/2026-11.csv](data/incheon-flight-punctuality/2026-11.csv) · [json](data/incheon-flight-punctuality/2026-11.json) | 2634 | 2026-11-09 – 2026-11-30 |
+| [data/gimpo-flight-punctuality/2026-11.csv](data/gimpo-flight-punctuality/2026-11.csv) · [json](data/gimpo-flight-punctuality/2026-11.json) | 116 | 2026-11-30 – 2026-11-30 |
 | [data/arex-punctuality/2026-11.csv](data/arex-punctuality/2026-11.csv) · [json](data/arex-punctuality/2026-11.json) | 38 | 2026-11-25 – 2026-11-30 |
 | [data/incheon-arrival-clear/2026-11.csv](data/incheon-arrival-clear/2026-11.csv) · [json](data/incheon-arrival-clear/2026-11.json) | 45 | 2026-11-09 – 2026-11-30 |
 | [data/seoul-place-crowd/2026-11.csv](data/seoul-place-crowd/2026-11.csv) · [json](data/seoul-place-crowd/2026-11.json) | 20328 | 2026-11-03 – 2026-11-30 |
@@ -105,6 +106,37 @@ For each flight number that departed from or arrived at Incheon International Ai
 | `last_date` | date | Last Seoul date counted. |
 
 Cite: imaseoul, “Incheon Airport flight punctuality 2026-11”, https://github.com/meilleur-art/imaseoul-data/blob/main/data/incheon-flight-punctuality/2026-11.csv (source data: Incheon International Airport Corporation, data.go.kr), CC BY 4.0.
+
+## Gimpo Airport international flight punctuality
+
+For each flight number that departed from or arrived at Gimpo International Airport on an international route, the usual delay against the schedule over the month, from Korea Airports Corporation’s published flight times. Page: https://imaseoul.com/records/airport?lang=en#gimpo-flights
+
+### Gimpo Airport international flight punctuality: by month
+
+- Files: `data/gimpo-flight-punctuality/2026-11.csv`
+- Period: 2026-11-30 – 2026-11-30
+- Rows: 116
+- Unit: minutes; times are Korea time (KST, UTC+9)
+- Source: Korea Airports Corporation — [Real-time flight operations (data.go.kr 15158625)](https://www.data.go.kr/data/15158625/openapi.do)
+- Updates: One file per month, added after the month ends. Files do not change once added.
+- Definition: delay_min = changed time (etd) minus scheduled time (std) as published by the airport operator for Gimpo international flights, for flights it marked departed (departures) or arrived (arrivals) on that Seoul date; negative means early. One record per flight number per day; the operator does not mark codeshares, so flight numbers sharing the same times, airport and gate carry the same values. Statistics are the median and 90th percentile (nearest rank) of those daily delays.
+
+| Column | Type | Description |
+|---|---|---|
+| `side` | string | departure or arrival. Values: `departure`, `arrival`. |
+| `flight` | string | Flight number as published by the operator. The operator does not mark codeshares; numbers sharing the same times, airport and gate carry the same values. |
+| `airline` | string | Airline name as published by the operator (latest day). |
+| `airport` | string | IATA code of the other airport (latest day). |
+| `terminal` | string | Empty: the operator does not publish a terminal for Gimpo. |
+| `days` | integer | Days on which the flight completed and its delay was counted. |
+| `delay_median_min` | integer | Median daily delay, minutes. Negative means early. |
+| `delay_p90_min` | integer | 90th percentile of daily delay, minutes. |
+| `late_days` | integer | Days more than late_threshold_min (15) minutes late. |
+| `cancelled_days` | integer | Days the operator marked the flight cancelled. |
+| `first_date` | date | First Seoul date counted. |
+| `last_date` | date | Last Seoul date counted. |
+
+Cite: imaseoul, “Gimpo Airport international flight punctuality 2026-11”, https://github.com/meilleur-art/imaseoul-data/blob/main/data/gimpo-flight-punctuality/2026-11.csv (source data: Korea Airports Corporation, data.go.kr), CC BY 4.0.
 
 ## Airport Railroad (AREX) punctuality
 
@@ -198,6 +230,6 @@ Cite: imaseoul, “Seoul places usual crowd level by weekday and hour 2026-11”
 
 ## License and attribution
 
-The tables in this repository are licensed under [CC BY 4.0](LICENSE) by imaseoul. Credit imaseoul and name the source data: Incheon International Airport Corporation (data.go.kr) or Seoul Metropolitan Government (data.seoul.go.kr), as listed for each dataset. The source data are used under the terms published with each dataset (data.go.kr: no restriction on use; Seoul real-time city data: reuse with source credit); neither body produced these tables. See [CITATION.cff](CITATION.cff).
+The tables in this repository are licensed under [CC BY 4.0](LICENSE) by imaseoul. Credit imaseoul and name the source data: Incheon International Airport Corporation (data.go.kr), Korea Airports Corporation (data.go.kr) or Seoul Metropolitan Government (data.seoul.go.kr), as listed for each dataset. The source data are used under the terms published with each dataset (data.go.kr: no restriction on use; Seoul real-time city data: reuse with source credit); none of these bodies produced these tables. See [CITATION.cff](CITATION.cff).
 
 Contact: contact@imaseoul.com

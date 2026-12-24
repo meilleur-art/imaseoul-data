@@ -1,7 +1,7 @@
 {
   "name": "imaseoul-data",
   "title": "imaseoul data: Incheon Airport and Seoul records",
-  "description": "Incheon Airport security wait, flight punctuality, Airport Railroad punctuality and arrival hall waiting count from the airport operator’s open data, and the usual crowd level of Seoul places from Seoul city real-time city data, summarised by imaseoul.",
+  "description": "Incheon Airport security wait, flight punctuality, Airport Railroad punctuality and arrival hall waiting count from the airport operator’s open data, Gimpo international flight punctuality from Korea Airports Corporation’s open data, and the usual crowd level of Seoul places from Seoul city real-time city data, summarised by imaseoul.",
   "homepage": "https://github.com/meilleur-art/imaseoul-data",
   "licenses": [
     {
@@ -30,6 +30,10 @@
     {
       "title": "Incheon International Airport Corporation: Passenger flight operations (multilingual) (data.go.kr 15095093)",
       "path": "https://www.data.go.kr/data/15095093/openapi.do"
+    },
+    {
+      "title": "Korea Airports Corporation: Real-time flight operations (data.go.kr 15158625)",
+      "path": "https://www.data.go.kr/data/15158625/openapi.do"
     },
     {
       "title": "Incheon International Airport Corporation: Airport Railroad operation information (data.go.kr 15098226)",
@@ -269,6 +273,94 @@
             "name": "terminal",
             "type": "string",
             "description": "Operator terminal code (latest day): P01 Terminal 1, P02 Terminal 1 Concourse, P03 Terminal 2."
+          },
+          {
+            "name": "days",
+            "type": "integer",
+            "description": "Days on which the flight completed and its delay was counted."
+          },
+          {
+            "name": "delay_median_min",
+            "type": "integer",
+            "description": "Median daily delay, minutes. Negative means early."
+          },
+          {
+            "name": "delay_p90_min",
+            "type": "integer",
+            "description": "90th percentile of daily delay, minutes."
+          },
+          {
+            "name": "late_days",
+            "type": "integer",
+            "description": "Days more than late_threshold_min (15) minutes late."
+          },
+          {
+            "name": "cancelled_days",
+            "type": "integer",
+            "description": "Days the operator marked the flight cancelled."
+          },
+          {
+            "name": "first_date",
+            "type": "date",
+            "description": "First Seoul date counted."
+          },
+          {
+            "name": "last_date",
+            "type": "date",
+            "description": "Last Seoul date counted."
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "gimpo-flight-punctuality-2026-11",
+      "title": "Gimpo Airport international flight punctuality 2026-11",
+      "path": "data/gimpo-flight-punctuality/2026-11.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 8235,
+      "hash": "sha256:545ac609b5533b76982483d2f8eacd77f5957c059a855adc2956e9285c0ea7ac",
+      "description": "delay_min = changed time (etd) minus scheduled time (std) as published by the airport operator for Gimpo international flights, for flights it marked departed (departures) or arrived (arrivals) on that Seoul date; negative means early. One record per flight number per day; the operator does not mark codeshares, so flight numbers sharing the same times, airport and gate carry the same values. Statistics are the median and 90th percentile (nearest rank) of those daily delays.",
+      "temporal": {
+        "start": "2026-11-30",
+        "end": "2026-11-30"
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "side",
+            "type": "string",
+            "description": "departure or arrival.",
+            "constraints": {
+              "enum": [
+                "departure",
+                "arrival"
+              ]
+            }
+          },
+          {
+            "name": "flight",
+            "type": "string",
+            "description": "Flight number as published by the operator. The operator does not mark codeshares; numbers sharing the same times, airport and gate carry the same values."
+          },
+          {
+            "name": "airline",
+            "type": "string",
+            "description": "Airline name as published by the operator (latest day)."
+          },
+          {
+            "name": "airport",
+            "type": "string",
+            "description": "IATA code of the other airport (latest day)."
+          },
+          {
+            "name": "terminal",
+            "type": "string",
+            "description": "Empty: the operator does not publish a terminal for Gimpo."
           },
           {
             "name": "days",
