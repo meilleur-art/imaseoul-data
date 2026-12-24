@@ -1,0 +1,380 @@
+{
+  "name": "imaseoul-data",
+  "title": "imaseoul data: Incheon Airport records",
+  "description": "Incheon Airport security wait, flight punctuality and Airport Railroad punctuality, summarised by imaseoul from the airport operator’s open data.",
+  "homepage": "https://github.com/meilleur-art/imaseoul-data",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "imaseoul",
+      "path": "https://imaseoul.com",
+      "email": "contact@imaseoul.com",
+      "role": "author"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Incheon International Airport Corporation: Departure hall congestion (data.go.kr 15148225)",
+      "path": "https://www.data.go.kr/data/15148225/openapi.do"
+    },
+    {
+      "title": "Incheon International Airport Corporation: Departure hall congestion, Terminal 2 (data.go.kr 15161098)",
+      "path": "https://www.data.go.kr/data/15161098/openapi.do"
+    },
+    {
+      "title": "Incheon International Airport Corporation: Passenger flight operations (multilingual) (data.go.kr 15095093)",
+      "path": "https://www.data.go.kr/data/15095093/openapi.do"
+    },
+    {
+      "title": "Incheon International Airport Corporation: Airport Railroad operation information (data.go.kr 15098226)",
+      "path": "https://www.data.go.kr/data/15098226/openapi.do"
+    }
+  ],
+  "resources": [
+    {
+      "name": "incheon-security-wait-2026-11",
+      "title": "Incheon Airport security wait record 2026-11",
+      "path": "data/incheon-security-wait/2026-11.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 39625,
+      "hash": "sha256:2a6946a95ed483fb91081763723a021a891e611e3555c2dce705df2ff76702d5",
+      "description": "A 10-minute value is the wait at the slowest security area open at that time (the longest entrance when an area has several). Closed entrances and values older than 30 minutes are left out. Missed slots stay empty; a day has up to 144. These are waits measured by the operator, not forecasts. The operator’s values stop at 60 and pile up there, so 60 means 60 minutes or more.",
+      "temporal": {
+        "start": "2026-11-05",
+        "end": "2026-11-30"
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "date",
+            "type": "date",
+            "description": "Seoul date (YYYY-MM-DD)."
+          },
+          {
+            "name": "weekday",
+            "type": "string",
+            "description": "Day of the week of date.",
+            "constraints": {
+              "enum": [
+                "Sun",
+                "Mon",
+                "Tue",
+                "Wed",
+                "Thu",
+                "Fri",
+                "Sat"
+              ]
+            }
+          },
+          {
+            "name": "terminal",
+            "type": "string",
+            "description": "Passenger terminal.",
+            "constraints": {
+              "enum": [
+                "T1",
+                "T2"
+              ]
+            }
+          },
+          {
+            "name": "hour_kst",
+            "type": "integer",
+            "description": "Hour of day in Korea time (KST, UTC+9), 0–23."
+          },
+          {
+            "name": "slots",
+            "type": "integer",
+            "description": "Number of 10-minute records in the hour (up to 6)."
+          },
+          {
+            "name": "longest_median_min",
+            "type": "integer",
+            "description": "Median of the hour’s 10-minute values at the slowest open area, minutes."
+          },
+          {
+            "name": "longest_max_min",
+            "type": "integer",
+            "description": "Largest of those values, minutes."
+          },
+          {
+            "name": "fastest_area",
+            "type": "integer",
+            "description": "Departure area number with the lowest median wait in that hour, among areas open for at least half of its records. Empty when none qualifies."
+          },
+          {
+            "name": "fastest_area_median_min",
+            "type": "integer",
+            "description": "Median wait at fastest_area, minutes. Empty with fastest_area."
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "incheon-security-wait-usual",
+      "title": "Incheon Airport usual security wait by weekday and hour",
+      "path": "data/incheon-security-wait/usual.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 10121,
+      "hash": "sha256:5b808d81bda928a95bf40e9a9e4ad185207788c685053abb7b93fa17e6facc7e",
+      "description": "Median and 90th percentile (nearest rank) of the 10-minute values for each terminal × weekday × hour over the last 28 days. shortest = the quickest open departure area, longest = the slowest. Cells with records on fewer than 2 days are left out. Not a forecast. The operator’s values stop at 60 and pile up there, so 60 means 60 minutes or more.",
+      "temporal": {
+        "start": "2026-11-27",
+        "end": "2026-12-24"
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "terminal",
+            "type": "string",
+            "description": "Passenger terminal.",
+            "constraints": {
+              "enum": [
+                "T1",
+                "T2"
+              ]
+            }
+          },
+          {
+            "name": "weekday",
+            "type": "string",
+            "description": "Day of the week.",
+            "constraints": {
+              "enum": [
+                "Sun",
+                "Mon",
+                "Tue",
+                "Wed",
+                "Thu",
+                "Fri",
+                "Sat"
+              ]
+            }
+          },
+          {
+            "name": "hour_kst",
+            "type": "integer",
+            "description": "Hour of day in Korea time (KST, UTC+9), 0–23."
+          },
+          {
+            "name": "shortest_median_min",
+            "type": "integer",
+            "description": "Median wait at the quickest open area, minutes."
+          },
+          {
+            "name": "shortest_p90_min",
+            "type": "integer",
+            "description": "90th percentile at the quickest open area, minutes."
+          },
+          {
+            "name": "longest_median_min",
+            "type": "integer",
+            "description": "Median wait at the slowest open area, minutes."
+          },
+          {
+            "name": "longest_p90_min",
+            "type": "integer",
+            "description": "90th percentile at the slowest open area, minutes."
+          },
+          {
+            "name": "fastest_area",
+            "type": "integer",
+            "description": "Departure area number with the lowest median wait in that hour, among areas open for at least half of its records. Empty when none qualifies."
+          },
+          {
+            "name": "fastest_area_median_min",
+            "type": "integer",
+            "description": "Median wait at fastest_area, minutes. Empty with fastest_area."
+          },
+          {
+            "name": "days",
+            "type": "integer",
+            "description": "Days with records in this cell."
+          },
+          {
+            "name": "slots",
+            "type": "integer",
+            "description": "10-minute records in this cell."
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "incheon-flight-punctuality-2026-11",
+      "title": "Incheon Airport flight punctuality 2026-11",
+      "path": "data/incheon-flight-punctuality/2026-11.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 192467,
+      "hash": "sha256:4565984ffc8c6cd031e242d7edef09b2f8838d83962a9dd6bbeee47697749d1e",
+      "description": "delay_min = changed time minus scheduled time as published by the airport operator, for flights it marked Departure (departures) or Arrived (arrivals) on that Seoul date; negative means early. One record per flight number per day; codeshare flight numbers carry the operating flight’s times. Statistics are the median and 90th percentile (nearest rank) of those daily delays.",
+      "temporal": {
+        "start": "2026-11-09",
+        "end": "2026-11-30"
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "side",
+            "type": "string",
+            "description": "departure or arrival.",
+            "constraints": {
+              "enum": [
+                "departure",
+                "arrival"
+              ]
+            }
+          },
+          {
+            "name": "flight",
+            "type": "string",
+            "description": "Flight number as shown on the airport board (codeshares included)."
+          },
+          {
+            "name": "airline",
+            "type": "string",
+            "description": "Airline name as published by the operator (latest day)."
+          },
+          {
+            "name": "airport",
+            "type": "string",
+            "description": "IATA code of the other airport (latest day)."
+          },
+          {
+            "name": "terminal",
+            "type": "string",
+            "description": "Operator terminal code (latest day): P01 Terminal 1, P02 Terminal 1 Concourse, P03 Terminal 2."
+          },
+          {
+            "name": "days",
+            "type": "integer",
+            "description": "Days on which the flight completed and its delay was counted."
+          },
+          {
+            "name": "delay_median_min",
+            "type": "integer",
+            "description": "Median daily delay, minutes. Negative means early."
+          },
+          {
+            "name": "delay_p90_min",
+            "type": "integer",
+            "description": "90th percentile of daily delay, minutes."
+          },
+          {
+            "name": "late_days",
+            "type": "integer",
+            "description": "Days more than late_threshold_min (15) minutes late."
+          },
+          {
+            "name": "cancelled_days",
+            "type": "integer",
+            "description": "Days the operator marked the flight cancelled."
+          },
+          {
+            "name": "first_date",
+            "type": "date",
+            "description": "First Seoul date counted."
+          },
+          {
+            "name": "last_date",
+            "type": "date",
+            "description": "Last Seoul date counted."
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "arex-punctuality-2026-11",
+      "title": "Airport Railroad (AREX) punctuality 2026-11",
+      "path": "data/arex-punctuality/2026-11.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 2212,
+      "hash": "sha256:5e33358acddc2e75b7321d531961b326c827b65e70fc4d691cd8484813bd2882",
+      "description": "late_min = actual minus planned arrival at the end station of the trip, in whole minutes as shown on a station board (09:43:00 planned, 09:43:40 actual is 0), from the airport operator’s Airport Railroad operation records: Incheon Airport Terminal 1 station for trains from Seoul Station, Seoul Station for trains from Terminal 1. hour_kst is the planned departure hour at Seoul Station or Terminal 1 station. Trains that do not stop at both stations, and trains without an actual time, are not counted. Statistics are the median and 90th percentile (nearest rank) over trains.",
+      "temporal": {
+        "start": "2026-11-25",
+        "end": "2026-11-30"
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "direction",
+            "type": "string",
+            "description": "Direction of travel.",
+            "constraints": {
+              "enum": [
+                "seoul_station_to_t1",
+                "t1_to_seoul_station"
+              ]
+            }
+          },
+          {
+            "name": "hour_kst",
+            "type": "integer",
+            "description": "Planned departure hour at Seoul Station or Terminal 1 station, Korea time (KST, UTC+9)."
+          },
+          {
+            "name": "trains",
+            "type": "integer",
+            "description": "Trains counted."
+          },
+          {
+            "name": "days",
+            "type": "integer",
+            "description": "Service days counted."
+          },
+          {
+            "name": "late_median_min",
+            "type": "integer",
+            "description": "Median arrival delay, minutes."
+          },
+          {
+            "name": "late_p90_min",
+            "type": "integer",
+            "description": "90th percentile of arrival delay, minutes."
+          },
+          {
+            "name": "late_max_min",
+            "type": "integer",
+            "description": "Largest arrival delay, minutes."
+          },
+          {
+            "name": "first_date",
+            "type": "date",
+            "description": "First service day counted."
+          },
+          {
+            "name": "last_date",
+            "type": "date",
+            "description": "Last service day counted."
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    }
+  ]
+}

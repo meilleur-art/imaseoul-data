@@ -1,0 +1,139 @@
+# imaseoul data
+
+Records built by [imaseoul](https://imaseoul.com) from open data published by the Incheon International Airport Corporation on the Korean public data portal ([data.go.kr](https://www.data.go.kr)). Each file here is a copy of the file served at `https://imaseoul.com/data/…`, with the same name and content.
+
+Data through 2026-12-24. Only finished months are kept here, so a monthly file does not change once added; the current month is published at https://imaseoul.com/records/airport while it grows and is added after it ends. `usual.*` is a rolling 28-day table replaced on each update; cite a commit to pin one version.
+
+**日本語** — 仁川国際空港公社が公共データポータルで公開しているデータから imaseoul が集計した記録です。出国場の待ち時間（月別・曜日×時間のふだん）、便ごとの遅れ、空港鉄道の到着の遅れを CSV と JSON で置いています。確定した月だけを収め、ファイルは追加後に変わりません。出典（imaseoul、原データ：仁川国際空港公社）を書けば自由に使えます（CC BY 4.0）。
+
+**한국어** — 인천국제공항공사가 공공데이터포털에 공개한 자료로 imaseoul이 모아 계산한 기록입니다. 출국장 대기(달별·요일×시 평소), 편별 지연, 공항철도 도착 지연을 CSV와 JSON으로 둡니다. 확정된 달만 싣고, 실은 파일은 바뀌지 않습니다. 출처(imaseoul, 원자료: 인천국제공항공사)를 밝히면 자유롭게 쓸 수 있습니다(CC BY 4.0).
+
+## Files
+
+| File | Rows | Period |
+|---|---|---|
+| [data/incheon-security-wait/2026-11.csv](data/incheon-security-wait/2026-11.csv) · [json](data/incheon-security-wait/2026-11.json) | 1212 | 2026-11-05 – 2026-11-30 |
+| [data/incheon-security-wait/usual.csv](data/incheon-security-wait/usual.csv) · [json](data/incheon-security-wait/usual.json) | 336 | 2026-11-27 – 2026-12-24 |
+| [data/incheon-flight-punctuality/2026-11.csv](data/incheon-flight-punctuality/2026-11.csv) · [json](data/incheon-flight-punctuality/2026-11.json) | 2634 | 2026-11-09 – 2026-11-30 |
+| [data/arex-punctuality/2026-11.csv](data/arex-punctuality/2026-11.csv) · [json](data/arex-punctuality/2026-11.json) | 38 | 2026-11-25 – 2026-11-30 |
+
+Row counts exclude the header. `datapackage.json` describes every CSV with its schema, size and SHA-256.
+
+## Incheon Airport security wait
+
+Waits at the departure security areas of Incheon International Airport (Terminals 1 and 2), read every 10 minutes from the airport operator’s departure congestion API and summarised by Seoul date × terminal × hour. Page: https://imaseoul.com/records/airport?lang=en
+
+### Incheon Airport security wait: by month
+
+- Files: `data/incheon-security-wait/2026-11.csv`
+- Period: 2026-11-05 – 2026-11-30
+- Rows: 1212
+- Unit: minutes; times are Korea time (KST, UTC+9)
+- Source: Incheon International Airport Corporation — [Departure hall congestion (data.go.kr 15148225)](https://www.data.go.kr/data/15148225/openapi.do), [Departure hall congestion, Terminal 2 (data.go.kr 15161098)](https://www.data.go.kr/data/15161098/openapi.do)
+- Updates: One file per month, added after the month ends. Files do not change once added.
+- Definition: A 10-minute value is the wait at the slowest security area open at that time (the longest entrance when an area has several). Closed entrances and values older than 30 minutes are left out. Missed slots stay empty; a day has up to 144. These are waits measured by the operator, not forecasts. The operator’s values stop at 60 and pile up there, so 60 means 60 minutes or more.
+
+| Column | Type | Description |
+|---|---|---|
+| `date` | date | Seoul date (YYYY-MM-DD). |
+| `weekday` | string | Day of the week of date. Values: `Sun`, `Mon`, `Tue`, `Wed`, `Thu`, `Fri`, `Sat`. |
+| `terminal` | string | Passenger terminal. Values: `T1`, `T2`. |
+| `hour_kst` | integer | Hour of day in Korea time (KST, UTC+9), 0–23. |
+| `slots` | integer | Number of 10-minute records in the hour (up to 6). |
+| `longest_median_min` | integer | Median of the hour’s 10-minute values at the slowest open area, minutes. |
+| `longest_max_min` | integer | Largest of those values, minutes. |
+| `fastest_area` | integer | Departure area number with the lowest median wait in that hour, among areas open for at least half of its records. Empty when none qualifies. |
+| `fastest_area_median_min` | integer | Median wait at fastest_area, minutes. Empty with fastest_area. |
+
+Cite: imaseoul, “Incheon Airport security wait record 2026-11”, https://github.com/meilleur-art/imaseoul-data/blob/main/data/incheon-security-wait/2026-11.csv (source data: Incheon International Airport Corporation, data.go.kr), CC BY 4.0.
+
+### Incheon Airport security wait: usual (weekday × hour)
+
+- Files: `data/incheon-security-wait/usual.csv`
+- Period: 2026-11-27 – 2026-12-24
+- Rows: 336
+- Unit: minutes; times are Korea time (KST, UTC+9)
+- Source: Incheon International Airport Corporation — [Departure hall congestion (data.go.kr 15148225)](https://www.data.go.kr/data/15148225/openapi.do), [Departure hall congestion, Terminal 2 (data.go.kr 15161098)](https://www.data.go.kr/data/15161098/openapi.do)
+- Updates: Replaced on each mirror run (weekly) with the last 28 days.
+- Definition: Median and 90th percentile (nearest rank) of the 10-minute values for each terminal × weekday × hour over the last 28 days. shortest = the quickest open departure area, longest = the slowest. Cells with records on fewer than 2 days are left out. Not a forecast. The operator’s values stop at 60 and pile up there, so 60 means 60 minutes or more.
+
+| Column | Type | Description |
+|---|---|---|
+| `terminal` | string | Passenger terminal. Values: `T1`, `T2`. |
+| `weekday` | string | Day of the week. Values: `Sun`, `Mon`, `Tue`, `Wed`, `Thu`, `Fri`, `Sat`. |
+| `hour_kst` | integer | Hour of day in Korea time (KST, UTC+9), 0–23. |
+| `shortest_median_min` | integer | Median wait at the quickest open area, minutes. |
+| `shortest_p90_min` | integer | 90th percentile at the quickest open area, minutes. |
+| `longest_median_min` | integer | Median wait at the slowest open area, minutes. |
+| `longest_p90_min` | integer | 90th percentile at the slowest open area, minutes. |
+| `fastest_area` | integer | Departure area number with the lowest median wait in that hour, among areas open for at least half of its records. Empty when none qualifies. |
+| `fastest_area_median_min` | integer | Median wait at fastest_area, minutes. Empty with fastest_area. |
+| `days` | integer | Days with records in this cell. |
+| `slots` | integer | 10-minute records in this cell. |
+
+Cite: imaseoul, “Incheon Airport usual security wait by weekday and hour”, https://github.com/meilleur-art/imaseoul-data/blob/main/data/incheon-security-wait/usual.csv (source data: Incheon International Airport Corporation, data.go.kr), CC BY 4.0.
+
+## Incheon Airport flight punctuality
+
+For each flight number that departed from or arrived at Incheon International Airport, the usual delay against the schedule over the month, from the airport operator’s published flight times. Page: https://imaseoul.com/records/airport?lang=en#flights
+
+### Incheon Airport flight punctuality: by month
+
+- Files: `data/incheon-flight-punctuality/2026-11.csv`
+- Period: 2026-11-09 – 2026-11-30
+- Rows: 2634
+- Unit: minutes; times are Korea time (KST, UTC+9)
+- Source: Incheon International Airport Corporation — [Passenger flight operations (multilingual) (data.go.kr 15095093)](https://www.data.go.kr/data/15095093/openapi.do)
+- Updates: One file per month, added after the month ends. Files do not change once added.
+- Definition: delay_min = changed time minus scheduled time as published by the airport operator, for flights it marked Departure (departures) or Arrived (arrivals) on that Seoul date; negative means early. One record per flight number per day; codeshare flight numbers carry the operating flight’s times. Statistics are the median and 90th percentile (nearest rank) of those daily delays.
+
+| Column | Type | Description |
+|---|---|---|
+| `side` | string | departure or arrival. Values: `departure`, `arrival`. |
+| `flight` | string | Flight number as shown on the airport board (codeshares included). |
+| `airline` | string | Airline name as published by the operator (latest day). |
+| `airport` | string | IATA code of the other airport (latest day). |
+| `terminal` | string | Operator terminal code (latest day): P01 Terminal 1, P02 Terminal 1 Concourse, P03 Terminal 2. |
+| `days` | integer | Days on which the flight completed and its delay was counted. |
+| `delay_median_min` | integer | Median daily delay, minutes. Negative means early. |
+| `delay_p90_min` | integer | 90th percentile of daily delay, minutes. |
+| `late_days` | integer | Days more than late_threshold_min (15) minutes late. |
+| `cancelled_days` | integer | Days the operator marked the flight cancelled. |
+| `first_date` | date | First Seoul date counted. |
+| `last_date` | date | Last Seoul date counted. |
+
+Cite: imaseoul, “Incheon Airport flight punctuality 2026-11”, https://github.com/meilleur-art/imaseoul-data/blob/main/data/incheon-flight-punctuality/2026-11.csv (source data: Incheon International Airport Corporation, data.go.kr), CC BY 4.0.
+
+## Airport Railroad (AREX) punctuality
+
+For trains between Seoul Station and Incheon Airport Terminal 1 station, the usual arrival delay at the end station by departure hour, from the airport operator’s Airport Railroad operation records. Page: https://imaseoul.com/records/airport?lang=en#arex
+
+### Airport Railroad (AREX) punctuality: by month
+
+- Files: `data/arex-punctuality/2026-11.csv`
+- Period: 2026-11-25 – 2026-11-30
+- Rows: 38
+- Unit: minutes; times are Korea time (KST, UTC+9)
+- Source: Incheon International Airport Corporation — [Airport Railroad operation information (data.go.kr 15098226)](https://www.data.go.kr/data/15098226/openapi.do)
+- Updates: One file per month, added after the month ends. Files do not change once added.
+- Definition: late_min = actual minus planned arrival at the end station of the trip, in whole minutes as shown on a station board (09:43:00 planned, 09:43:40 actual is 0), from the airport operator’s Airport Railroad operation records: Incheon Airport Terminal 1 station for trains from Seoul Station, Seoul Station for trains from Terminal 1. hour_kst is the planned departure hour at Seoul Station or Terminal 1 station. Trains that do not stop at both stations, and trains without an actual time, are not counted. Statistics are the median and 90th percentile (nearest rank) over trains.
+
+| Column | Type | Description |
+|---|---|---|
+| `direction` | string | Direction of travel. Values: `seoul_station_to_t1`, `t1_to_seoul_station`. |
+| `hour_kst` | integer | Planned departure hour at Seoul Station or Terminal 1 station, Korea time (KST, UTC+9). |
+| `trains` | integer | Trains counted. |
+| `days` | integer | Service days counted. |
+| `late_median_min` | integer | Median arrival delay, minutes. |
+| `late_p90_min` | integer | 90th percentile of arrival delay, minutes. |
+| `late_max_min` | integer | Largest arrival delay, minutes. |
+| `first_date` | date | First service day counted. |
+| `last_date` | date | Last service day counted. |
+
+Cite: imaseoul, “Airport Railroad (AREX) punctuality 2026-11”, https://github.com/meilleur-art/imaseoul-data/blob/main/data/arex-punctuality/2026-11.csv (source data: Incheon International Airport Corporation, data.go.kr), CC BY 4.0.
+
+## License and attribution
+
+The tables in this repository are licensed under [CC BY 4.0](LICENSE) by imaseoul. Credit imaseoul and name the source data: Incheon International Airport Corporation (data.go.kr). The source data are used under the terms published with each dataset on data.go.kr; the corporation did not produce these tables. See [CITATION.cff](CITATION.cff).
+
+Contact: contact@imaseoul.com

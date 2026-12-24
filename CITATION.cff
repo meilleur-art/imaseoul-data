@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite them as below and name the source data: Incheon International Airport Corporation (data.go.kr)."
+type: dataset
+title: "imaseoul data: Incheon Airport records"
+abstract: "Incheon Airport security wait, flight punctuality and Airport Railroad punctuality, summarised by imaseoul from the airport operator's open data on data.go.kr."
+authors:
+  - name: imaseoul
+    website: "https://imaseoul.com"
+    email: contact@imaseoul.com
+repository: "https://github.com/meilleur-art/imaseoul-data"
+url: "https://imaseoul.com/records/airport"
+license: CC-BY-4.0
+keywords:
+  - Incheon International Airport
+  - airport security wait
+  - flight punctuality
+  - Airport Railroad
+  - open data
