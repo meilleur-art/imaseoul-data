@@ -28,6 +28,10 @@
       "path": "https://www.data.go.kr/data/15161098/openapi.do"
     },
     {
+      "title": "Korea Airports Corporation: Airport process time (data.go.kr 15158950)",
+      "path": "https://www.data.go.kr/data/15158950/openapi.do"
+    },
+    {
       "title": "Incheon International Airport Corporation: Passenger flight operations (multilingual) (data.go.kr 15095093)",
       "path": "https://www.data.go.kr/data/15095093/openapi.do"
     },
@@ -220,6 +224,142 @@
             "name": "slots",
             "type": "integer",
             "description": "10-minute records in this cell."
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "gimpo-security-wait-2026-11",
+      "title": "Gimpo Airport domestic check-in to security record 2026-11",
+      "path": "data/gimpo-security-wait/2026-11.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 63095,
+      "hash": "sha256:b7cca60c33010cd9bc4baffb7ed693a6a78ab44fbe5056efb3a9a4e97ac617fe",
+      "description": "One row per operator processing time (PRC_HR), counted once even when several 10-minute saves carried it, while the operator reports the airport open. The two sections are the operator’s published averages in seconds (STY_TCT_AVG_A, STY_TCT_AVG_B); total_min is their sum in minutes, rounded, at least 1. Averages, not one person’s wait. The operator publishes no upper limit.",
+      "temporal": {
+        "start": "2026-11-05",
+        "end": "2026-11-30"
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "processed_at_kst",
+            "type": "string",
+            "description": "Operator processing time, ISO 8601 with +09:00."
+          },
+          {
+            "name": "weekday",
+            "type": "string",
+            "description": "Day of the week of the processing time.",
+            "constraints": {
+              "enum": [
+                "Sun",
+                "Mon",
+                "Tue",
+                "Wed",
+                "Thu",
+                "Fri",
+                "Sat"
+              ]
+            }
+          },
+          {
+            "name": "hour_kst",
+            "type": "integer",
+            "description": "Hour of day in Korea time (KST, UTC+9), 0–23."
+          },
+          {
+            "name": "checkin_to_id_check_sec",
+            "type": "integer",
+            "description": "Operator average for check-in to ID check (section 1), seconds."
+          },
+          {
+            "name": "id_check_to_security_sec",
+            "type": "integer",
+            "description": "Operator average for ID check to security screening (section 2), seconds."
+          },
+          {
+            "name": "total_min",
+            "type": "integer",
+            "description": "Sum of the two sections, minutes, rounded, at least 1."
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "gimpo-security-wait-usual",
+      "title": "Gimpo Airport domestic usual check-in to security time by weekday and hour",
+      "path": "data/gimpo-security-wait/usual.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 2954,
+      "hash": "sha256:80542f156d1a9331a991be52162f83f026147cb41066b1f17a27a36f7679b8d5",
+      "description": "Median and 90th percentile (nearest rank) of total_min, and the median of each section, for each weekday × hour of the processing time over the last 56 days. Cells with records on fewer than 5 days are left out. Not a forecast.",
+      "temporal": {
+        "start": "2026-11-05",
+        "end": "2026-12-24"
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "weekday",
+            "type": "string",
+            "description": "Day of the week.",
+            "constraints": {
+              "enum": [
+                "Sun",
+                "Mon",
+                "Tue",
+                "Wed",
+                "Thu",
+                "Fri",
+                "Sat"
+              ]
+            }
+          },
+          {
+            "name": "hour_kst",
+            "type": "integer",
+            "description": "Hour of day in Korea time (KST, UTC+9), 0–23."
+          },
+          {
+            "name": "total_median_min",
+            "type": "integer",
+            "description": "Median of total_min, minutes."
+          },
+          {
+            "name": "total_p90_min",
+            "type": "integer",
+            "description": "90th percentile of total_min, minutes."
+          },
+          {
+            "name": "checkin_to_id_check_median_sec",
+            "type": "integer",
+            "description": "Median of the check-in to ID check average, seconds."
+          },
+          {
+            "name": "id_check_to_security_median_sec",
+            "type": "integer",
+            "description": "Median of the ID check to security average, seconds."
+          },
+          {
+            "name": "days",
+            "type": "integer",
+            "description": "Days with records in this cell."
+          },
+          {
+            "name": "readings",
+            "type": "integer",
+            "description": "Operator processing times in this cell."
           }
         ],
         "missingValues": [

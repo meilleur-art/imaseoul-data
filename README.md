@@ -14,6 +14,8 @@ Data through 2026-12-24. Only finished months are kept here, so a monthly file d
 |---|---|---|
 | [data/incheon-security-wait/2026-11.csv](data/incheon-security-wait/2026-11.csv) · [json](data/incheon-security-wait/2026-11.json) | 1212 | 2026-11-05 – 2026-11-30 |
 | [data/incheon-security-wait/usual.csv](data/incheon-security-wait/usual.csv) · [json](data/incheon-security-wait/usual.json) | 336 | 2026-11-27 – 2026-12-24 |
+| [data/gimpo-security-wait/2026-11.csv](data/gimpo-security-wait/2026-11.csv) · [json](data/gimpo-security-wait/2026-11.json) | 1429 | 2026-11-05 – 2026-11-30 |
+| [data/gimpo-security-wait/usual.csv](data/gimpo-security-wait/usual.csv) · [json](data/gimpo-security-wait/usual.json) | 109 | 2026-11-05 – 2026-12-24 |
 | [data/incheon-flight-punctuality/2026-11.csv](data/incheon-flight-punctuality/2026-11.csv) · [json](data/incheon-flight-punctuality/2026-11.json) | 2634 | 2026-11-09 – 2026-11-30 |
 | [data/gimpo-flight-punctuality/2026-11.csv](data/gimpo-flight-punctuality/2026-11.csv) · [json](data/gimpo-flight-punctuality/2026-11.json) | 116 | 2026-11-30 – 2026-11-30 |
 | [data/arex-punctuality/2026-11.csv](data/arex-punctuality/2026-11.csv) · [json](data/arex-punctuality/2026-11.json) | 38 | 2026-11-25 – 2026-11-30 |
@@ -75,6 +77,54 @@ Cite: imaseoul, “Incheon Airport security wait record 2026-11”, https://gith
 | `slots` | integer | 10-minute records in this cell. |
 
 Cite: imaseoul, “Incheon Airport usual security wait by weekday and hour”, https://github.com/meilleur-art/imaseoul-data/blob/main/data/incheon-security-wait/usual.csv (source data: Incheon International Airport Corporation, data.go.kr), CC BY 4.0.
+
+## Gimpo Airport domestic check-in to security
+
+Gimpo International Airport domestic departures: the Korea Airports Corporation averages for check-in to ID check and ID check to security, read every 10 minutes from the operator’s airport process time API. The operator publishes no such value for Gimpo international. Page: https://imaseoul.com/records/airport?lang=en#gimpo-wait
+
+### Gimpo Airport domestic check-in to security: by month
+
+- Files: `data/gimpo-security-wait/2026-11.csv`
+- Period: 2026-11-05 – 2026-11-30
+- Rows: 1429
+- Unit: seconds (_sec columns) and minutes (_min columns); times are Korea time (KST, UTC+9)
+- Source: Korea Airports Corporation — [Airport process time (data.go.kr 15158950)](https://www.data.go.kr/data/15158950/openapi.do)
+- Updates: One file per month, added after the month ends. Files do not change once added.
+- Definition: One row per operator processing time (PRC_HR), counted once even when several 10-minute saves carried it, while the operator reports the airport open. The two sections are the operator’s published averages in seconds (STY_TCT_AVG_A, STY_TCT_AVG_B); total_min is their sum in minutes, rounded, at least 1. Averages, not one person’s wait. The operator publishes no upper limit.
+
+| Column | Type | Description |
+|---|---|---|
+| `processed_at_kst` | string | Operator processing time, ISO 8601 with +09:00. |
+| `weekday` | string | Day of the week of the processing time. Values: `Sun`, `Mon`, `Tue`, `Wed`, `Thu`, `Fri`, `Sat`. |
+| `hour_kst` | integer | Hour of day in Korea time (KST, UTC+9), 0–23. |
+| `checkin_to_id_check_sec` | integer | Operator average for check-in to ID check (section 1), seconds. |
+| `id_check_to_security_sec` | integer | Operator average for ID check to security screening (section 2), seconds. |
+| `total_min` | integer | Sum of the two sections, minutes, rounded, at least 1. |
+
+Cite: imaseoul, “Gimpo Airport domestic check-in to security record 2026-11”, https://github.com/meilleur-art/imaseoul-data/blob/main/data/gimpo-security-wait/2026-11.csv (source data: Korea Airports Corporation, data.go.kr), CC BY 4.0.
+
+### Gimpo Airport domestic check-in to security: usual (weekday × hour)
+
+- Files: `data/gimpo-security-wait/usual.csv`
+- Period: 2026-11-05 – 2026-12-24
+- Rows: 109
+- Unit: seconds (_sec columns) and minutes (_min columns); times are Korea time (KST, UTC+9)
+- Source: Korea Airports Corporation — [Airport process time (data.go.kr 15158950)](https://www.data.go.kr/data/15158950/openapi.do)
+- Updates: Replaced on each mirror run (weekly) with the last 56 days.
+- Definition: Median and 90th percentile (nearest rank) of total_min, and the median of each section, for each weekday × hour of the processing time over the last 56 days. Cells with records on fewer than 5 days are left out. Not a forecast.
+
+| Column | Type | Description |
+|---|---|---|
+| `weekday` | string | Day of the week. Values: `Sun`, `Mon`, `Tue`, `Wed`, `Thu`, `Fri`, `Sat`. |
+| `hour_kst` | integer | Hour of day in Korea time (KST, UTC+9), 0–23. |
+| `total_median_min` | integer | Median of total_min, minutes. |
+| `total_p90_min` | integer | 90th percentile of total_min, minutes. |
+| `checkin_to_id_check_median_sec` | integer | Median of the check-in to ID check average, seconds. |
+| `id_check_to_security_median_sec` | integer | Median of the ID check to security average, seconds. |
+| `days` | integer | Days with records in this cell. |
+| `readings` | integer | Operator processing times in this cell. |
+
+Cite: imaseoul, “Gimpo Airport domestic usual check-in to security time by weekday and hour”, https://github.com/meilleur-art/imaseoul-data/blob/main/data/gimpo-security-wait/usual.csv (source data: Korea Airports Corporation, data.go.kr), CC BY 4.0.
 
 ## Incheon Airport flight punctuality
 
