@@ -1,0 +1,294 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "sc": "https://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "dct": "http://purl.org/dc/terms/",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform"
+  },
+  "@type": "sc:Dataset",
+  "conformsTo": "http://mlcommons.org/croissant/1.0",
+  "name": "imaseoul-gimhae-flight-punctuality",
+  "alternateName": "Gimhae Airport international flight punctuality",
+  "description": "For each flight number that departed from or arrived at Gimhae International Airport on an international route, the usual delay against the schedule over the month, from Korea Airports Corporation’s published flight times.",
+  "url": "https://imaseoul.com/records/airport?lang=en#regional-flights",
+  "sameAs": [
+    "https://imaseoul.com/data/gimhae-flight-punctuality/croissant.json"
+  ],
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "creator": {
+    "@type": "Organization",
+    "name": "imaseoul",
+    "url": "https://imaseoul.com/",
+    "email": "contact@imaseoul.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "imaseoul",
+    "url": "https://imaseoul.com/",
+    "email": "contact@imaseoul.com"
+  },
+  "datePublished": "2026-11-30",
+  "dateModified": "2026-11-30",
+  "temporalCoverage": "2026-11-30/2026-11-30",
+  "isLiveDataset": true,
+  "isAccessibleForFree": true,
+  "isBasedOn": [
+    "https://www.data.go.kr/data/15158625/openapi.do"
+  ],
+  "citeAs": "imaseoul, \"Gimhae Airport international flight punctuality\", https://imaseoul.com/records/airport?lang=en#regional-flights. Source data: Korea Airports Corporation, Real-time flight operations (data.go.kr 15158625). CC BY 4.0.",
+  "measurementTechnique": "monthly files: delay_min = changed time (etd) minus scheduled time (std) as published by the airport operator for Gimhae international flights, for flights it marked departed (departures) or arrived (arrivals) on that Seoul date; negative means early. One record per flight number per day; the operator does not mark codeshares, so flight numbers sharing the same times, airport and gate carry the same values. Statistics are the median and 90th percentile (nearest rank) of those daily delays.",
+  "usageInfo": "One file per month, added after the month ends. Files do not change once added.",
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "2026-11.csv",
+      "name": "2026-11.csv",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/gimhae-flight-punctuality/2026-11.csv",
+      "contentSize": "9846 B",
+      "encodingFormat": "text/csv",
+      "sha256": "f436da6acc01d7c332ef4afc0507ded9c4a2bb5ea70f138cae4494e1aa41f84c"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "2026-11.json",
+      "name": "2026-11.json",
+      "description": "The same table as 2026-11.csv with its metadata, as JSON.",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/gimhae-flight-punctuality/2026-11.json",
+      "contentSize": "33424 B",
+      "encodingFormat": "application/json",
+      "sameAs": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/gimhae-flight-punctuality/2026-11.csv",
+      "sha256": "4af4001044d96922ab4603da377303fb57b95f6568263c1d38c9d599da6a0246"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "records-2026-11",
+      "name": "records-2026-11",
+      "description": "Gimhae Airport international flight punctuality 2026-11. 143 rows, 2026-11-30 – 2026-11-30, final. Unit: minutes; times are Korea time (KST, UTC+9). delay_min = changed time (etd) minus scheduled time (std) as published by the airport operator for Gimhae international flights, for flights it marked departed (departures) or arrived (arrivals) on that Seoul date; negative means early. One record per flight number per day; the operator does not mark codeshares, so flight numbers sharing the same times, airport and gate carry the same values. Statistics are the median and 90th percentile (nearest rank) of those daily delays.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/side",
+          "name": "side",
+          "description": "departure or arrival. Values: departure, arrival.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "side"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/flight",
+          "name": "flight",
+          "description": "Flight number as published by the operator. The operator does not mark codeshares; numbers sharing the same times, airport and gate carry the same values.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "flight"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/airline",
+          "name": "airline",
+          "description": "Airline name as published by the operator (latest day).",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "airline"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/airport",
+          "name": "airport",
+          "description": "IATA code of the other airport (latest day).",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "airport"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/terminal",
+          "name": "terminal",
+          "description": "Empty: the operator does not publish a terminal for Gimhae.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "terminal"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/days",
+          "name": "days",
+          "description": "Days on which the flight completed and its delay was counted.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "days"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/delay_median_min",
+          "name": "delay_median_min",
+          "description": "Median daily delay, minutes. Negative means early.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "delay_median_min"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/delay_p90_min",
+          "name": "delay_p90_min",
+          "description": "90th percentile of daily delay, minutes.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "delay_p90_min"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/late_days",
+          "name": "late_days",
+          "description": "Days more than late_threshold_min (15) minutes late.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "late_days"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/cancelled_days",
+          "name": "cancelled_days",
+          "description": "Days the operator marked the flight cancelled.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "cancelled_days"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/first_date",
+          "name": "first_date",
+          "description": "First Seoul date counted.",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "first_date"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/last_date",
+          "name": "last_date",
+          "description": "Last Seoul date counted.",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "last_date"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,350 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "sc": "https://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "dct": "http://purl.org/dc/terms/",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform"
+  },
+  "@type": "sc:Dataset",
+  "conformsTo": "http://mlcommons.org/croissant/1.0",
+  "name": "imaseoul-gimpo-security-wait",
+  "alternateName": "Gimpo Airport domestic check-in to security",
+  "description": "Gimpo International Airport domestic departures: the Korea Airports Corporation averages for check-in to ID check and ID check to security, read every 10 minutes from the operator’s airport process time API. The operator publishes no such value for Gimpo international.",
+  "url": "https://imaseoul.com/records/airport?lang=en#gimpo-wait",
+  "sameAs": [
+    "https://imaseoul.com/data/gimpo-security-wait/croissant.json"
+  ],
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "creator": {
+    "@type": "Organization",
+    "name": "imaseoul",
+    "url": "https://imaseoul.com/",
+    "email": "contact@imaseoul.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "imaseoul",
+    "url": "https://imaseoul.com/",
+    "email": "contact@imaseoul.com"
+  },
+  "datePublished": "2026-11-05",
+  "dateModified": "2026-12-24",
+  "temporalCoverage": "2026-11-05/2026-12-24",
+  "isLiveDataset": true,
+  "isAccessibleForFree": true,
+  "isBasedOn": [
+    "https://www.data.go.kr/data/15158950/openapi.do"
+  ],
+  "citeAs": "imaseoul, \"Gimpo Airport domestic check-in to security\", https://imaseoul.com/records/airport?lang=en#gimpo-wait. Source data: Korea Airports Corporation, Airport process time (data.go.kr 15158950). CC BY 4.0.",
+  "measurementTechnique": "monthly files: One row per operator processing time (PRC_HR), counted once even when several 10-minute saves carried it, while the operator reports the airport open. The two sections are the operator’s published averages in seconds (STY_TCT_AVG_A, STY_TCT_AVG_B); total_min is their sum in minutes, rounded, at least 1. Averages, not one person’s wait. The operator publishes no upper limit. usual: Median and 90th percentile (nearest rank) of total_min, and the median of each section, for each weekday × hour of the processing time over the last 56 days. Cells with records on fewer than 5 days are left out. Not a forecast.",
+  "usageInfo": "One file per month, added after the month ends. Files do not change once added. Replaced on each mirror run (weekly) with the last 56 days.",
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "2026-11.csv",
+      "name": "2026-11.csv",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/gimpo-security-wait/2026-11.csv",
+      "contentSize": "63095 B",
+      "encodingFormat": "text/csv",
+      "sha256": "b7cca60c33010cd9bc4baffb7ed693a6a78ab44fbe5056efb3a9a4e97ac617fe"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "2026-11.json",
+      "name": "2026-11.json",
+      "description": "The same table as 2026-11.csv with its metadata, as JSON.",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/gimpo-security-wait/2026-11.json",
+      "contentSize": "222953 B",
+      "encodingFormat": "application/json",
+      "sameAs": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/gimpo-security-wait/2026-11.csv",
+      "sha256": "4f0f056131c29807cc1ef51b52e9ad771532fdacad25b76ea024942d8c2fc47a"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "usual.csv",
+      "name": "usual.csv",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/gimpo-security-wait/usual.csv",
+      "contentSize": "2954 B",
+      "encodingFormat": "text/csv"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "usual.json",
+      "name": "usual.json",
+      "description": "The same table as usual.csv with its metadata, as JSON.",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/gimpo-security-wait/usual.json",
+      "contentSize": "20163 B",
+      "encodingFormat": "application/json",
+      "sameAs": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/gimpo-security-wait/usual.csv"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "records-2026-11",
+      "name": "records-2026-11",
+      "description": "Gimpo Airport domestic check-in to security record 2026-11. 1429 rows, 2026-11-05 – 2026-11-30, final. Unit: seconds (_sec columns) and minutes (_min columns); times are Korea time (KST, UTC+9). One row per operator processing time (PRC_HR), counted once even when several 10-minute saves carried it, while the operator reports the airport open. The two sections are the operator’s published averages in seconds (STY_TCT_AVG_A, STY_TCT_AVG_B); total_min is their sum in minutes, rounded, at least 1. Averages, not one person’s wait. The operator publishes no upper limit.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/processed_at_kst",
+          "name": "processed_at_kst",
+          "description": "Operator processing time, ISO 8601 with +09:00.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "processed_at_kst"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/weekday",
+          "name": "weekday",
+          "description": "Day of the week of the processing time. Values: Sun, Mon, Tue, Wed, Thu, Fri, Sat.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "weekday"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/hour_kst",
+          "name": "hour_kst",
+          "description": "Hour of day in Korea time (KST, UTC+9), 0–23.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "hour_kst"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/checkin_to_id_check_sec",
+          "name": "checkin_to_id_check_sec",
+          "description": "Operator average for check-in to ID check (section 1), seconds.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "checkin_to_id_check_sec"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/id_check_to_security_sec",
+          "name": "id_check_to_security_sec",
+          "description": "Operator average for ID check to security screening (section 2), seconds.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "id_check_to_security_sec"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/total_min",
+          "name": "total_min",
+          "description": "Sum of the two sections, minutes, rounded, at least 1.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "total_min"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "records-usual",
+      "name": "records-usual",
+      "description": "Gimpo Airport domestic usual check-in to security time by weekday and hour. 109 rows, 2026-11-05 – 2026-12-24, still growing. Unit: seconds (_sec columns) and minutes (_min columns); times are Korea time (KST, UTC+9). Median and 90th percentile (nearest rank) of total_min, and the median of each section, for each weekday × hour of the processing time over the last 56 days. Cells with records on fewer than 5 days are left out. Not a forecast.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "records-usual/weekday",
+          "name": "weekday",
+          "description": "Day of the week. Values: Sun, Mon, Tue, Wed, Thu, Fri, Sat.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "usual.csv"
+            },
+            "extract": {
+              "column": "weekday"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-usual/hour_kst",
+          "name": "hour_kst",
+          "description": "Hour of day in Korea time (KST, UTC+9), 0–23.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "usual.csv"
+            },
+            "extract": {
+              "column": "hour_kst"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-usual/total_median_min",
+          "name": "total_median_min",
+          "description": "Median of total_min, minutes.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "usual.csv"
+            },
+            "extract": {
+              "column": "total_median_min"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-usual/total_p90_min",
+          "name": "total_p90_min",
+          "description": "90th percentile of total_min, minutes.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "usual.csv"
+            },
+            "extract": {
+              "column": "total_p90_min"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-usual/checkin_to_id_check_median_sec",
+          "name": "checkin_to_id_check_median_sec",
+          "description": "Median of the check-in to ID check average, seconds.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "usual.csv"
+            },
+            "extract": {
+              "column": "checkin_to_id_check_median_sec"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-usual/id_check_to_security_median_sec",
+          "name": "id_check_to_security_median_sec",
+          "description": "Median of the ID check to security average, seconds.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "usual.csv"
+            },
+            "extract": {
+              "column": "id_check_to_security_median_sec"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-usual/days",
+          "name": "days",
+          "description": "Days with records in this cell.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "usual.csv"
+            },
+            "extract": {
+              "column": "days"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-usual/readings",
+          "name": "readings",
+          "description": "Operator processing times in this cell.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "usual.csv"
+            },
+            "extract": {
+              "column": "readings"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

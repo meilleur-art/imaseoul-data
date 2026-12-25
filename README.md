@@ -8,6 +8,14 @@ Data through 2026-12-24. Only finished months are kept here, so a monthly file d
 
 **한국어** — 인천국제공항공사와 한국공항공사(김포)가 공공데이터포털에, 서울시가 서울 열린데이터광장에 공개한 자료로 imaseoul이 모아 계산한 기록입니다. 출국장 대기(달별·요일×시 평소), 편별 지연, 공항철도 도착 지연, 서울 장소의 요일×시 평소 혼잡도를 CSV와 JSON으로 둡니다. 확정된 달만 싣고, 실은 파일은 바뀌지 않습니다. 출처(imaseoul, 원자료: 인천국제공항공사·한국공항공사 또는 서울시)를 밝히면 자유롭게 쓸 수 있습니다(CC BY 4.0).
 
+## Live answers: MCP and API
+
+The same figures, live and with source and received time, need no account or key.
+
+- MCP server: https://imaseoul.com/mcp (MCP Registry name `com.imaseoul/seoul`)
+- Open API: https://imaseoul.com/v1/open
+- OpenAPI description: https://imaseoul.com/openapi.json
+
 ## Files
 
 | File | Rows | Period |
@@ -27,7 +35,7 @@ Data through 2026-12-24. Only finished months are kept here, so a monthly file d
 | [data/seoul-place-crowd/2026-11.csv](data/seoul-place-crowd/2026-11.csv) · [json](data/seoul-place-crowd/2026-11.json) | 20328 | 2026-11-03 – 2026-11-30 |
 | [data/seoul-place-commerce/2026-11.csv](data/seoul-place-commerce/2026-11.csv) · [json](data/seoul-place-commerce/2026-11.json) | 12381 | 2026-11-05 – 2026-11-30 |
 
-Row counts exclude the header. `datapackage.json` describes every CSV with its schema, size and SHA-256.
+Row counts exclude the header. `datapackage.json` describes every CSV with its schema, size and SHA-256. Each `data/<dataset>/croissant.json` is [MLCommons Croissant 1.0](https://docs.mlcommons.org/croissant/docs/croissant-spec.html) metadata for that dataset (files, columns, types, checksums), loadable with `mlcroissant`.
 
 ## Incheon Airport security wait
 

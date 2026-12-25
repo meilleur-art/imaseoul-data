@@ -1,0 +1,355 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "sc": "https://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "dct": "http://purl.org/dc/terms/",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform"
+  },
+  "@type": "sc:Dataset",
+  "conformsTo": "http://mlcommons.org/croissant/1.0",
+  "name": "imaseoul-seoul-place-commerce",
+  "alternateName": "Seoul places usual shop level by weekday and hour",
+  "description": "For the 82 Seoul places where Seoul city publishes a real-time shop level from Shinhan Card payments by Korean cardholders, recorded hourly by Seoul city’s reference time and summarised by place, weekday and hour: the middle level, the days at each level, the median payment count and the medians of the payment amount range ends. Seoul city does not publish past values of this feed. Foreign cards are not included.",
+  "url": "https://imaseoul.com/records/airport?lang=en#place-commerce",
+  "sameAs": [
+    "https://imaseoul.com/data/seoul-place-commerce/croissant.json"
+  ],
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "creator": {
+    "@type": "Organization",
+    "name": "imaseoul",
+    "url": "https://imaseoul.com/",
+    "email": "contact@imaseoul.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "imaseoul",
+    "url": "https://imaseoul.com/",
+    "email": "contact@imaseoul.com"
+  },
+  "datePublished": "2026-11-05",
+  "dateModified": "2026-11-30",
+  "temporalCoverage": "2026-11-05/2026-11-30",
+  "isLiveDataset": true,
+  "isAccessibleForFree": true,
+  "isBasedOn": [
+    "https://data.seoul.go.kr/dataList/OA-22385/A/1/datasetView.do",
+    "https://data.seoul.go.kr/dataList/OA-21285/A/1/datasetView.do"
+  ],
+  "citeAs": "imaseoul, \"Seoul places usual shop level by weekday and hour\", https://imaseoul.com/records/airport?lang=en#place-commerce. Source data: Seoul Metropolitan Government, Seoul real-time commercial area status (citydata_cmrcl) (data.seoul.go.kr OA-22385); Seoul Metropolitan Government, Seoul real-time city data (citydata) (data.seoul.go.kr OA-21285). CC BY 4.0.",
+  "measurementTechnique": "monthly files: From Seoul Metropolitan Government real-time city data (data.seoul.go.kr OA-21285 citydata, LIVE_CMRCL_STTS; the same values are published as OA-22385) for the 82 places where Seoul city publishes it, saved once an hour per place. Seoul city derives the level from Shinhan Card payments by Korean (domestic) cardholders in 15 consumer business types, aggregated every 10 minutes and released about 15 minutes later: it places the current payment amount within the range between the lowest and highest of the place's average amounts by weekday and time (±30 minutes) over the last four weeks. Levels are Seoul city's own: quiet (한산한 시간대, up to 30%), normal (보통 시간대, up to 60%), busy (바쁜 시간대, up to 90%), peak (분주한 시간대, above 90%). Cells use Seoul city's reference time for the reading (CMRCL_TIME) in Korea time (KST, UTC+9); when Seoul city repeats a reading, only the first one for that place, date and hour counts. usual_level is the middle of the recorded levels (the higher of the two middle values when the count is even); the *_days columns count days at each level. payments_median is the median payment count Seoul city published with the reading; amount_low_median_won and amount_high_median_won are the medians of the lower and upper ends of the payment amount range Seoul city published (Seoul city gives the amount only as a range); empty when Seoul city gave no value. Foreign cards and cash are not in the source. Weekday 0 is Sunday. imaseoul pages show a cell only when it has at least 5 days, over the last 56 days.",
+  "usageInfo": "One file per month, added after the month ends. Files do not change once added.",
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "2026-11.csv",
+      "name": "2026-11.csv",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-place-commerce/2026-11.csv",
+      "contentSize": "1292276 B",
+      "encodingFormat": "text/csv",
+      "sha256": "2a2ce2a71821609d6ce636ab0d2e2165f9f39c4a71ee5c8bca053f976016c955"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "2026-11.json",
+      "name": "2026-11.json",
+      "description": "The same table as 2026-11.csv with its metadata, as JSON.",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-place-commerce/2026-11.json",
+      "contentSize": "4278076 B",
+      "encodingFormat": "application/json",
+      "sameAs": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-place-commerce/2026-11.csv",
+      "sha256": "db0d58d040c015692f22f231c8e1be03b8541625e5c19308241c0a9363a3f139"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "records-2026-11",
+      "name": "records-2026-11",
+      "description": "Seoul places usual shop level by weekday and hour 2026-11. 12381 rows, 2026-11-05 – 2026-11-30, final. Unit: Seoul city shop levels, days, payments and won; times are Korea time (KST, UTC+9). From Seoul Metropolitan Government real-time city data (data.seoul.go.kr OA-21285 citydata, LIVE_CMRCL_STTS; the same values are published as OA-22385) for the 82 places where Seoul city publishes it, saved once an hour per place. Seoul city derives the level from Shinhan Card payments by Korean (domestic) cardholders in 15 consumer business types, aggregated every 10 minutes and released about 15 minutes later: it places the current payment amount within the range between the lowest and highest of the place's average amounts by weekday and time (±30 minutes) over the last four weeks. Levels are Seoul city's own: quiet (한산한 시간대, up to 30%), normal (보통 시간대, up to 60%), busy (바쁜 시간대, up to 90%), peak (분주한 시간대, above 90%). Cells use Seoul city's reference time for the reading (CMRCL_TIME) in Korea time (KST, UTC+9); when Seoul city repeats a reading, only the first one for that place, date and hour counts. usual_level is the middle of the recorded levels (the higher of the two middle values when the count is even); the *_days columns count days at each level. payments_median is the median payment count Seoul city published with the reading; amount_low_median_won and amount_high_median_won are the medians of the lower and upper ends of the payment amount range Seoul city published (Seoul city gives the amount only as a range); empty when Seoul city gave no value. Foreign cards and cash are not in the source. Weekday 0 is Sunday. imaseoul pages show a cell only when it has at least 5 days, over the last 56 days.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/area_code",
+          "name": "area_code",
+          "description": "Seoul city place code (AREA_CD), e.g. POI003.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "area_code"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/area_name_ko",
+          "name": "area_name_ko",
+          "description": "Seoul city place name in Korean (AREA_NM).",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "area_name_ko"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/area_name_en",
+          "name": "area_name_en",
+          "description": "English place name used by imaseoul.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "area_name_en"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/weekday",
+          "name": "weekday",
+          "description": "Day of week of Seoul city’s reference time (CMRCL_TIME), Korea time, 0 Sunday – 6 Saturday.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "weekday"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/hour_kst",
+          "name": "hour_kst",
+          "description": "Hour of Seoul city’s reference time, Korea time (KST, UTC+9), 0–23.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "hour_kst"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/days",
+          "name": "days",
+          "description": "Days with a reading in this hour.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "days"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/usual_level",
+          "name": "usual_level",
+          "description": "Middle of the recorded Seoul city shop levels (the higher of the two middle values when the count is even). Seoul city names: 한산한, 보통, 바쁜, 분주한 시간대 (Quiet, Normal, Busy, Peak Time). Values: quiet, normal, busy, peak.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "usual_level"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/quiet_days",
+          "name": "quiet_days",
+          "description": "Days at quiet time (한산한 시간대).",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "quiet_days"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/normal_days",
+          "name": "normal_days",
+          "description": "Days at normal time (보통 시간대).",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "normal_days"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/busy_days",
+          "name": "busy_days",
+          "description": "Days at busy time (바쁜 시간대).",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "busy_days"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/peak_days",
+          "name": "peak_days",
+          "description": "Days at peak time (분주한 시간대).",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "peak_days"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/payments_median",
+          "name": "payments_median",
+          "description": "Median payment count Seoul city published with the reading (AREA_SH_PAYMENT_CNT). Empty when Seoul city gave none.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "payments_median"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/amount_low_median_won",
+          "name": "amount_low_median_won",
+          "description": "Median of the lower end of the payment amount range Seoul city published (AREA_SH_PAYMENT_AMT_MIN), won.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "amount_low_median_won"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/amount_high_median_won",
+          "name": "amount_high_median_won",
+          "description": "Median of the upper end of the payment amount range Seoul city published (AREA_SH_PAYMENT_AMT_MAX), won.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "amount_high_median_won"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/first_date",
+          "name": "first_date",
+          "description": "First Seoul date counted.",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "first_date"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/last_date",
+          "name": "last_date",
+          "description": "Last Seoul date counted.",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "last_date"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "sc": "https://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "dct": "http://purl.org/dc/terms/",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform"
+  },
+  "@type": "sc:Dataset",
+  "conformsTo": "http://mlcommons.org/croissant/1.0",
+  "name": "imaseoul-incheon-arrival-clear",
+  "alternateName": "Incheon Airport Terminal 1 arrival hall waiting count after landing",
+  "description": "For flights landing at Incheon Airport Terminal 1, the minutes from the actual arrival time until the airport operator’s count of foreign and Korean passengers waiting in the arrival hall fell to half and one tenth of the flight’s peak, by arrival hour. A falling count, not the time any one passenger came out. Baggage claim is not included.",
+  "url": "https://imaseoul.com/records/airport?lang=en#arrival-clear",
+  "sameAs": [
+    "https://imaseoul.com/data/incheon-arrival-clear/croissant.json"
+  ],
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "creator": {
+    "@type": "Organization",
+    "name": "imaseoul",
+    "url": "https://imaseoul.com/",
+    "email": "contact@imaseoul.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "imaseoul",
+    "url": "https://imaseoul.com/",
+    "email": "contact@imaseoul.com"
+  },
+  "datePublished": "2026-11-09",
+  "dateModified": "2026-11-30",
+  "temporalCoverage": "2026-11-09/2026-11-30",
+  "isLiveDataset": true,
+  "isAccessibleForFree": true,
+  "isBasedOn": [
+    "https://www.data.go.kr/data/15095061/openapi.do"
+  ],
+  "citeAs": "imaseoul, \"Incheon Airport Terminal 1 arrival hall waiting count after landing\", https://imaseoul.com/records/airport?lang=en#arrival-clear. Source data: Incheon International Airport Corporation, Arrival hall status (data.go.kr 15095061). CC BY 4.0.",
+  "measurementTechnique": "monthly files: From the airport operator’s Terminal 1 arrival hall status (data.go.kr 15095061), saved every 10 minutes: for each flight, the operator’s waiting count of Korean and foreign passengers at the arrival hall, and the flight’s actual arrival time (estimatedtime). to_half is the minutes from the actual arrival time to the first 10-minute record at or below half of that flight’s highest waiting count; to_tenth is the same for one tenth. These are times for the flight’s waiting count to fall, not the time any one passenger came out. Flights with fewer than 20 waiting passengers on that side, or first recorded more than 15 minutes after arrival, are not counted. hour_kst is the arrival hour. Statistics are medians and the 90th percentile (nearest rank) over flights; hours with fewer than 15 flights are left out. Baggage claim and walking are not included.",
+  "usageInfo": "One file per month, added after the month ends. Files do not change once added.",
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "2026-11.csv",
+      "name": "2026-11.csv",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/incheon-arrival-clear/2026-11.csv",
+      "contentSize": "2268 B",
+      "encodingFormat": "text/csv",
+      "sha256": "cbba378e5734ea6818ab56c7ccf123f283c5002ce837d35b437f5585550bfdeb"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "2026-11.json",
+      "name": "2026-11.json",
+      "description": "The same table as 2026-11.csv with its metadata, as JSON.",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/incheon-arrival-clear/2026-11.json",
+      "contentSize": "9620 B",
+      "encodingFormat": "application/json",
+      "sameAs": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/incheon-arrival-clear/2026-11.csv",
+      "sha256": "d3e5f257eacaefc17db35bc795b7c75828d5cd13543227d67c1221da179fa233"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "records-2026-11",
+      "name": "records-2026-11",
+      "description": "Incheon Airport Terminal 1 arrival hall waiting count after landing 2026-11. 45 rows, 2026-11-09 – 2026-11-30, final. Unit: minutes; times are Korea time (KST, UTC+9). From the airport operator’s Terminal 1 arrival hall status (data.go.kr 15095061), saved every 10 minutes: for each flight, the operator’s waiting count of Korean and foreign passengers at the arrival hall, and the flight’s actual arrival time (estimatedtime). to_half is the minutes from the actual arrival time to the first 10-minute record at or below half of that flight’s highest waiting count; to_tenth is the same for one tenth. These are times for the flight’s waiting count to fall, not the time any one passenger came out. Flights with fewer than 20 waiting passengers on that side, or first recorded more than 15 minutes after arrival, are not counted. hour_kst is the arrival hour. Statistics are medians and the 90th percentile (nearest rank) over flights; hours with fewer than 15 flights are left out. Baggage claim and walking are not included.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/hour_kst",
+          "name": "hour_kst",
+          "description": "Actual arrival hour, Korea time (KST, UTC+9), 0–23.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "hour_kst"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/passengers",
+          "name": "passengers",
+          "description": "Which waiting count. Values: foreign, korean.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "passengers"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/flights",
+          "name": "flights",
+          "description": "Flights counted.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "flights"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/days",
+          "name": "days",
+          "description": "Seoul dates with counted flights.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "days"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/to_half_median_min",
+          "name": "to_half_median_min",
+          "description": "Median minutes from arrival until the waiting count fell to half of the flight’s peak.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "to_half_median_min"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/to_tenth_median_min",
+          "name": "to_tenth_median_min",
+          "description": "Median minutes from arrival until the waiting count fell to one tenth of the peak.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "to_tenth_median_min"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/to_tenth_p90_min",
+          "name": "to_tenth_p90_min",
+          "description": "90th percentile of those minutes (one tenth).",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "to_tenth_p90_min"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/first_date",
+          "name": "first_date",
+          "description": "First Seoul date counted.",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "first_date"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/last_date",
+          "name": "last_date",
+          "description": "Last Seoul date counted.",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "last_date"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

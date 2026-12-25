@@ -1,0 +1,249 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "sc": "https://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "dct": "http://purl.org/dc/terms/",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform"
+  },
+  "@type": "sc:Dataset",
+  "conformsTo": "http://mlcommons.org/croissant/1.0",
+  "name": "imaseoul-arex-punctuality",
+  "alternateName": "Airport Railroad (AREX) punctuality",
+  "description": "For trains between Seoul Station and Incheon Airport Terminal 1 station, the usual arrival delay at the end station by departure hour, from the airport operator’s Airport Railroad operation records.",
+  "url": "https://imaseoul.com/records/airport?lang=en#arex",
+  "sameAs": [
+    "https://imaseoul.com/data/arex-punctuality/croissant.json"
+  ],
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "creator": {
+    "@type": "Organization",
+    "name": "imaseoul",
+    "url": "https://imaseoul.com/",
+    "email": "contact@imaseoul.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "imaseoul",
+    "url": "https://imaseoul.com/",
+    "email": "contact@imaseoul.com"
+  },
+  "datePublished": "2026-11-25",
+  "dateModified": "2026-11-30",
+  "temporalCoverage": "2026-11-25/2026-11-30",
+  "isLiveDataset": true,
+  "isAccessibleForFree": true,
+  "isBasedOn": [
+    "https://www.data.go.kr/data/15098226/openapi.do"
+  ],
+  "citeAs": "imaseoul, \"Airport Railroad (AREX) punctuality\", https://imaseoul.com/records/airport?lang=en#arex. Source data: Incheon International Airport Corporation, Airport Railroad operation information (data.go.kr 15098226). CC BY 4.0.",
+  "measurementTechnique": "monthly files: late_min = actual minus planned arrival at the end station of the trip, in whole minutes as shown on a station board (09:43:00 planned, 09:43:40 actual is 0), from the airport operator’s Airport Railroad operation records: Incheon Airport Terminal 1 station for trains from Seoul Station, Seoul Station for trains from Terminal 1. hour_kst is the planned departure hour at Seoul Station or Terminal 1 station. Trains that do not stop at both stations, and trains without an actual time, are not counted. Statistics are the median and 90th percentile (nearest rank) over trains.",
+  "usageInfo": "One file per month, added after the month ends. Files do not change once added.",
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "2026-11.csv",
+      "name": "2026-11.csv",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/arex-punctuality/2026-11.csv",
+      "contentSize": "2212 B",
+      "encodingFormat": "text/csv",
+      "sha256": "5e33358acddc2e75b7321d531961b326c827b65e70fc4d691cd8484813bd2882"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "2026-11.json",
+      "name": "2026-11.json",
+      "description": "The same table as 2026-11.csv with its metadata, as JSON.",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/arex-punctuality/2026-11.json",
+      "contentSize": "7689 B",
+      "encodingFormat": "application/json",
+      "sameAs": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/arex-punctuality/2026-11.csv",
+      "sha256": "52ea44ab331c857d719a23b1df6b2c886e565bb9ab980969a3bc8e5b3518d807"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "records-2026-11",
+      "name": "records-2026-11",
+      "description": "Airport Railroad (AREX) punctuality 2026-11. 38 rows, 2026-11-25 – 2026-11-30, final. Unit: minutes; times are Korea time (KST, UTC+9). late_min = actual minus planned arrival at the end station of the trip, in whole minutes as shown on a station board (09:43:00 planned, 09:43:40 actual is 0), from the airport operator’s Airport Railroad operation records: Incheon Airport Terminal 1 station for trains from Seoul Station, Seoul Station for trains from Terminal 1. hour_kst is the planned departure hour at Seoul Station or Terminal 1 station. Trains that do not stop at both stations, and trains without an actual time, are not counted. Statistics are the median and 90th percentile (nearest rank) over trains.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/direction",
+          "name": "direction",
+          "description": "Direction of travel. Values: seoul_station_to_t1, t1_to_seoul_station.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "direction"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/hour_kst",
+          "name": "hour_kst",
+          "description": "Planned departure hour at Seoul Station or Terminal 1 station, Korea time (KST, UTC+9).",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "hour_kst"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/trains",
+          "name": "trains",
+          "description": "Trains counted.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "trains"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/days",
+          "name": "days",
+          "description": "Service days counted.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "days"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/late_median_min",
+          "name": "late_median_min",
+          "description": "Median arrival delay, minutes.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "late_median_min"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/late_p90_min",
+          "name": "late_p90_min",
+          "description": "90th percentile of arrival delay, minutes.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "late_p90_min"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/late_max_min",
+          "name": "late_max_min",
+          "description": "Largest arrival delay, minutes.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "late_max_min"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/first_date",
+          "name": "first_date",
+          "description": "First service day counted.",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "first_date"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/last_date",
+          "name": "last_date",
+          "description": "Last service day counted.",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "last_date"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
