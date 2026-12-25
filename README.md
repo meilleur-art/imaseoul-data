@@ -35,6 +35,100 @@ The same figures, live and with source and received time, need no account or key
 | [data/incheon-arrival-to-seoul/2026-11.csv](data/incheon-arrival-to-seoul/2026-11.csv) · [json](data/incheon-arrival-to-seoul/2026-11.json) | 148 | 2026-11-25 – 2026-11-30 |
 | [data/seoul-place-crowd/2026-11.csv](data/seoul-place-crowd/2026-11.csv) · [json](data/seoul-place-crowd/2026-11.json) | 20328 | 2026-11-03 – 2026-11-30 |
 | [data/seoul-place-commerce/2026-11.csv](data/seoul-place-commerce/2026-11.csv) · [json](data/seoul-place-commerce/2026-11.json) | 12381 | 2026-11-05 – 2026-11-30 |
+| [data/seoul-subway-hours/2020-12.csv](data/seoul-subway-hours/2020-12.csv) · [json](data/seoul-subway-hours/2020-12.json) | 603 | 2020-12-01 – 2020-12-31 |
+| [data/seoul-subway-hours/2021-01.csv](data/seoul-subway-hours/2021-01.csv) · [json](data/seoul-subway-hours/2021-01.json) | 604 | 2021-01-01 – 2021-01-31 |
+| [data/seoul-subway-hours/2021-02.csv](data/seoul-subway-hours/2021-02.csv) · [json](data/seoul-subway-hours/2021-02.json) | 605 | 2021-02-01 – 2021-02-28 |
+| [data/seoul-subway-hours/2021-03.csv](data/seoul-subway-hours/2021-03.csv) · [json](data/seoul-subway-hours/2021-03.json) | 606 | 2021-03-01 – 2021-03-31 |
+| [data/seoul-subway-hours/2021-04.csv](data/seoul-subway-hours/2021-04.csv) · [json](data/seoul-subway-hours/2021-04.json) | 608 | 2021-04-01 – 2021-04-30 |
+| [data/seoul-subway-hours/2021-05.csv](data/seoul-subway-hours/2021-05.csv) · [json](data/seoul-subway-hours/2021-05.json) | 608 | 2021-05-01 – 2021-05-31 |
+| [data/seoul-subway-hours/2021-06.csv](data/seoul-subway-hours/2021-06.csv) · [json](data/seoul-subway-hours/2021-06.json) | 608 | 2021-06-01 – 2021-06-30 |
+| [data/seoul-subway-hours/2021-07.csv](data/seoul-subway-hours/2021-07.csv) · [json](data/seoul-subway-hours/2021-07.json) | 607 | 2021-07-01 – 2021-07-31 |
+| [data/seoul-subway-hours/2021-08.csv](data/seoul-subway-hours/2021-08.csv) · [json](data/seoul-subway-hours/2021-08.json) | 607 | 2021-08-01 – 2021-08-31 |
+| [data/seoul-subway-hours/2021-09.csv](data/seoul-subway-hours/2021-09.csv) · [json](data/seoul-subway-hours/2021-09.json) | 607 | 2021-09-01 – 2021-09-30 |
+| [data/seoul-subway-hours/2021-10.csv](data/seoul-subway-hours/2021-10.csv) · [json](data/seoul-subway-hours/2021-10.json) | 609 | 2021-10-01 – 2021-10-31 |
+| [data/seoul-subway-hours/2021-11.csv](data/seoul-subway-hours/2021-11.csv) · [json](data/seoul-subway-hours/2021-11.json) | 609 | 2021-11-01 – 2021-11-30 |
+| [data/seoul-subway-hours/2021-12.csv](data/seoul-subway-hours/2021-12.csv) · [json](data/seoul-subway-hours/2021-12.json) | 609 | 2021-12-01 – 2021-12-31 |
+| [data/seoul-subway-hours/2022-01.csv](data/seoul-subway-hours/2022-01.csv) · [json](data/seoul-subway-hours/2022-01.json) | 610 | 2022-01-01 – 2022-01-31 |
+| [data/seoul-subway-hours/2022-02.csv](data/seoul-subway-hours/2022-02.csv) · [json](data/seoul-subway-hours/2022-02.json) | 608 | 2022-02-01 – 2022-02-28 |
+| [data/seoul-subway-hours/2022-03.csv](data/seoul-subway-hours/2022-03.csv) · [json](data/seoul-subway-hours/2022-03.json) | 609 | 2022-03-01 – 2022-03-31 |
+| [data/seoul-subway-hours/2022-04.csv](data/seoul-subway-hours/2022-04.csv) · [json](data/seoul-subway-hours/2022-04.json) | 608 | 2022-04-01 – 2022-04-30 |
+| [data/seoul-subway-hours/2022-05.csv](data/seoul-subway-hours/2022-05.csv) · [json](data/seoul-subway-hours/2022-05.json) | 615 | 2022-05-01 – 2022-05-31 |
+| [data/seoul-subway-hours/2022-06.csv](data/seoul-subway-hours/2022-06.csv) · [json](data/seoul-subway-hours/2022-06.json) | 615 | 2022-06-01 – 2022-06-30 |
+| [data/seoul-subway-hours/2022-07.csv](data/seoul-subway-hours/2022-07.csv) · [json](data/seoul-subway-hours/2022-07.json) | 615 | 2022-07-01 – 2022-07-31 |
+| [data/seoul-subway-hours/2022-08.csv](data/seoul-subway-hours/2022-08.csv) · [json](data/seoul-subway-hours/2022-08.json) | 617 | 2022-08-01 – 2022-08-31 |
+| [data/seoul-subway-hours/2022-09.csv](data/seoul-subway-hours/2022-09.csv) · [json](data/seoul-subway-hours/2022-09.json) | 615 | 2022-09-01 – 2022-09-30 |
+| [data/seoul-subway-hours/2022-10.csv](data/seoul-subway-hours/2022-10.csv) · [json](data/seoul-subway-hours/2022-10.json) | 615 | 2022-10-01 – 2022-10-31 |
+| [data/seoul-subway-hours/2022-11.csv](data/seoul-subway-hours/2022-11.csv) · [json](data/seoul-subway-hours/2022-11.json) | 613 | 2022-11-01 – 2022-11-30 |
+| [data/seoul-subway-hours/2022-12.csv](data/seoul-subway-hours/2022-12.csv) · [json](data/seoul-subway-hours/2022-12.json) | 613 | 2022-12-01 – 2022-12-31 |
+| [data/seoul-subway-hours/2023-01.csv](data/seoul-subway-hours/2023-01.csv) · [json](data/seoul-subway-hours/2023-01.json) | 612 | 2023-01-01 – 2023-01-31 |
+| [data/seoul-subway-hours/2023-02.csv](data/seoul-subway-hours/2023-02.csv) · [json](data/seoul-subway-hours/2023-02.json) | 613 | 2023-02-01 – 2023-02-28 |
+| [data/seoul-subway-hours/2023-03.csv](data/seoul-subway-hours/2023-03.csv) · [json](data/seoul-subway-hours/2023-03.json) | 617 | 2023-03-01 – 2023-03-31 |
+| [data/seoul-subway-hours/2023-04.csv](data/seoul-subway-hours/2023-04.csv) · [json](data/seoul-subway-hours/2023-04.json) | 613 | 2023-04-01 – 2023-04-30 |
+| [data/seoul-subway-hours/2023-05.csv](data/seoul-subway-hours/2023-05.csv) · [json](data/seoul-subway-hours/2023-05.json) | 614 | 2023-05-01 – 2023-05-31 |
+| [data/seoul-subway-hours/2023-06.csv](data/seoul-subway-hours/2023-06.csv) · [json](data/seoul-subway-hours/2023-06.json) | 614 | 2023-06-01 – 2023-06-30 |
+| [data/seoul-subway-hours/2023-07.csv](data/seoul-subway-hours/2023-07.csv) · [json](data/seoul-subway-hours/2023-07.json) | 616 | 2023-07-01 – 2023-07-31 |
+| [data/seoul-subway-hours/2023-08.csv](data/seoul-subway-hours/2023-08.csv) · [json](data/seoul-subway-hours/2023-08.json) | 616 | 2023-08-01 – 2023-08-31 |
+| [data/seoul-subway-hours/2023-09.csv](data/seoul-subway-hours/2023-09.csv) · [json](data/seoul-subway-hours/2023-09.json) | 616 | 2023-09-01 – 2023-09-30 |
+| [data/seoul-subway-hours/2023-10.csv](data/seoul-subway-hours/2023-10.csv) · [json](data/seoul-subway-hours/2023-10.json) | 617 | 2023-10-01 – 2023-10-31 |
+| [data/seoul-subway-hours/2023-11.csv](data/seoul-subway-hours/2023-11.csv) · [json](data/seoul-subway-hours/2023-11.json) | 617 | 2023-11-01 – 2023-11-30 |
+| [data/seoul-subway-hours/2023-12.csv](data/seoul-subway-hours/2023-12.csv) · [json](data/seoul-subway-hours/2023-12.json) | 621 | 2023-12-01 – 2023-12-31 |
+| [data/seoul-subway-hours/2024-01.csv](data/seoul-subway-hours/2024-01.csv) · [json](data/seoul-subway-hours/2024-01.json) | 619 | 2024-01-01 – 2024-01-31 |
+| [data/seoul-subway-hours/2024-02.csv](data/seoul-subway-hours/2024-02.csv) · [json](data/seoul-subway-hours/2024-02.json) | 620 | 2024-02-01 – 2024-02-29 |
+| [data/seoul-subway-hours/2024-03.csv](data/seoul-subway-hours/2024-03.csv) · [json](data/seoul-subway-hours/2024-03.json) | 622 | 2024-03-01 – 2024-03-31 |
+| [data/seoul-subway-hours/2024-04.csv](data/seoul-subway-hours/2024-04.csv) · [json](data/seoul-subway-hours/2024-04.json) | 621 | 2024-04-01 – 2024-04-30 |
+| [data/seoul-subway-hours/2024-05.csv](data/seoul-subway-hours/2024-05.csv) · [json](data/seoul-subway-hours/2024-05.json) | 620 | 2024-05-01 – 2024-05-31 |
+| [data/seoul-subway-hours/2024-06.csv](data/seoul-subway-hours/2024-06.csv) · [json](data/seoul-subway-hours/2024-06.json) | 622 | 2024-06-01 – 2024-06-30 |
+| [data/seoul-subway-hours/2024-07.csv](data/seoul-subway-hours/2024-07.csv) · [json](data/seoul-subway-hours/2024-07.json) | 621 | 2024-07-01 – 2024-07-31 |
+| [data/seoul-subway-hours/2024-08.csv](data/seoul-subway-hours/2024-08.csv) · [json](data/seoul-subway-hours/2024-08.json) | 619 | 2024-08-01 – 2024-08-31 |
+| [data/seoul-subway-hours/2024-09.csv](data/seoul-subway-hours/2024-09.csv) · [json](data/seoul-subway-hours/2024-09.json) | 621 | 2024-09-01 – 2024-09-30 |
+| [data/seoul-subway-hours/2024-10.csv](data/seoul-subway-hours/2024-10.csv) · [json](data/seoul-subway-hours/2024-10.json) | 621 | 2024-10-01 – 2024-10-31 |
+| [data/seoul-subway-hours/2024-11.csv](data/seoul-subway-hours/2024-11.csv) · [json](data/seoul-subway-hours/2024-11.json) | 621 | 2024-11-01 – 2024-11-30 |
+| [data/seoul-subway-hours/2024-12.csv](data/seoul-subway-hours/2024-12.csv) · [json](data/seoul-subway-hours/2024-12.json) | 621 | 2024-12-01 – 2024-12-31 |
+| [data/seoul-subway-hours/2025-01.csv](data/seoul-subway-hours/2025-01.csv) · [json](data/seoul-subway-hours/2025-01.json) | 621 | 2025-01-01 – 2025-01-31 |
+| [data/seoul-subway-hours/2025-02.csv](data/seoul-subway-hours/2025-02.csv) · [json](data/seoul-subway-hours/2025-02.json) | 621 | 2025-02-01 – 2025-02-28 |
+| [data/seoul-subway-hours/2025-03.csv](data/seoul-subway-hours/2025-03.csv) · [json](data/seoul-subway-hours/2025-03.json) | 621 | 2025-03-01 – 2025-03-31 |
+| [data/seoul-subway-hours/2025-04.csv](data/seoul-subway-hours/2025-04.csv) · [json](data/seoul-subway-hours/2025-04.json) | 620 | 2025-04-01 – 2025-04-30 |
+| [data/seoul-subway-hours/2025-05.csv](data/seoul-subway-hours/2025-05.csv) · [json](data/seoul-subway-hours/2025-05.json) | 621 | 2025-05-01 – 2025-05-31 |
+| [data/seoul-subway-hours/2025-06.csv](data/seoul-subway-hours/2025-06.csv) · [json](data/seoul-subway-hours/2025-06.json) | 622 | 2025-06-01 – 2025-06-30 |
+| [data/seoul-subway-hours/2025-07.csv](data/seoul-subway-hours/2025-07.csv) · [json](data/seoul-subway-hours/2025-07.json) | 623 | 2025-07-01 – 2025-07-31 |
+| [data/seoul-subway-hours/2025-08.csv](data/seoul-subway-hours/2025-08.csv) · [json](data/seoul-subway-hours/2025-08.json) | 622 | 2025-08-01 – 2025-08-31 |
+| [data/seoul-subway-hours/2025-09.csv](data/seoul-subway-hours/2025-09.csv) · [json](data/seoul-subway-hours/2025-09.json) | 620 | 2025-09-01 – 2025-09-30 |
+| [data/seoul-subway-hours/2025-10.csv](data/seoul-subway-hours/2025-10.csv) · [json](data/seoul-subway-hours/2025-10.json) | 622 | 2025-10-01 – 2025-10-31 |
+| [data/seoul-subway-hours/2025-11.csv](data/seoul-subway-hours/2025-11.csv) · [json](data/seoul-subway-hours/2025-11.json) | 622 | 2025-11-01 – 2025-11-30 |
+| [data/seoul-subway-hours/2025-12.csv](data/seoul-subway-hours/2025-12.csv) · [json](data/seoul-subway-hours/2025-12.json) | 621 | 2025-12-01 – 2025-12-31 |
+| [data/seoul-subway-hours/2026-01.csv](data/seoul-subway-hours/2026-01.csv) · [json](data/seoul-subway-hours/2026-01.json) | 621 | 2026-01-01 – 2026-01-31 |
+| [data/seoul-subway-hours/2026-02.csv](data/seoul-subway-hours/2026-02.csv) · [json](data/seoul-subway-hours/2026-02.json) | 621 | 2026-02-01 – 2026-02-28 |
+| [data/seoul-subway-hours/2026-03.csv](data/seoul-subway-hours/2026-03.csv) · [json](data/seoul-subway-hours/2026-03.json) | 620 | 2026-03-01 – 2026-03-31 |
+| [data/seoul-subway-hours/2026-04.csv](data/seoul-subway-hours/2026-04.csv) · [json](data/seoul-subway-hours/2026-04.json) | 621 | 2026-04-01 – 2026-04-30 |
+| [data/seoul-subway-hours/2026-05.csv](data/seoul-subway-hours/2026-05.csv) · [json](data/seoul-subway-hours/2026-05.json) | 620 | 2026-05-01 – 2026-05-31 |
+| [data/seoul-subway-hours/2026-06.csv](data/seoul-subway-hours/2026-06.csv) · [json](data/seoul-subway-hours/2026-06.json) | 621 | 2026-06-01 – 2026-06-30 |
+| [data/seoul-subway-hours/2026-07.csv](data/seoul-subway-hours/2026-07.csv) · [json](data/seoul-subway-hours/2026-07.json) | 621 | 2026-07-01 – 2026-07-31 |
+| [data/seoul-subway-hours/2026-08.csv](data/seoul-subway-hours/2026-08.csv) · [json](data/seoul-subway-hours/2026-08.json) | 623 | 2026-08-01 – 2026-08-31 |
+| [data/seoul-subway-hours/2026-09.csv](data/seoul-subway-hours/2026-09.csv) · [json](data/seoul-subway-hours/2026-09.json) | 621 | 2026-09-01 – 2026-09-30 |
+| [data/seoul-subway-hours/2026-10.csv](data/seoul-subway-hours/2026-10.csv) · [json](data/seoul-subway-hours/2026-10.json) | 622 | 2026-10-01 – 2026-10-31 |
+| [data/seoul-subway-hours/2026-11.csv](data/seoul-subway-hours/2026-11.csv) · [json](data/seoul-subway-hours/2026-11.json) | 621 | 2026-11-01 – 2026-11-30 |
+| [data/seoul-gu-visitors/2025-01.csv](data/seoul-gu-visitors/2025-01.csv) · [json](data/seoul-gu-visitors/2025-01.json) | 775 | 2025-01-01 – 2025-01-31 |
+| [data/seoul-gu-visitors/2025-02.csv](data/seoul-gu-visitors/2025-02.csv) · [json](data/seoul-gu-visitors/2025-02.json) | 700 | 2025-02-01 – 2025-02-28 |
+| [data/seoul-gu-visitors/2025-03.csv](data/seoul-gu-visitors/2025-03.csv) · [json](data/seoul-gu-visitors/2025-03.json) | 775 | 2025-03-01 – 2025-03-31 |
+| [data/seoul-gu-visitors/2025-04.csv](data/seoul-gu-visitors/2025-04.csv) · [json](data/seoul-gu-visitors/2025-04.json) | 750 | 2025-04-01 – 2025-04-30 |
+| [data/seoul-gu-visitors/2025-05.csv](data/seoul-gu-visitors/2025-05.csv) · [json](data/seoul-gu-visitors/2025-05.json) | 775 | 2025-05-01 – 2025-05-31 |
+| [data/seoul-gu-visitors/2025-06.csv](data/seoul-gu-visitors/2025-06.csv) · [json](data/seoul-gu-visitors/2025-06.json) | 750 | 2025-06-01 – 2025-06-30 |
+| [data/seoul-gu-visitors/2025-07.csv](data/seoul-gu-visitors/2025-07.csv) · [json](data/seoul-gu-visitors/2025-07.json) | 775 | 2025-07-01 – 2025-07-31 |
+| [data/seoul-gu-visitors/2025-08.csv](data/seoul-gu-visitors/2025-08.csv) · [json](data/seoul-gu-visitors/2025-08.json) | 775 | 2025-08-01 – 2025-08-31 |
+| [data/seoul-gu-visitors/2025-09.csv](data/seoul-gu-visitors/2025-09.csv) · [json](data/seoul-gu-visitors/2025-09.json) | 750 | 2025-09-01 – 2025-09-30 |
+| [data/seoul-gu-visitors/2025-10.csv](data/seoul-gu-visitors/2025-10.csv) · [json](data/seoul-gu-visitors/2025-10.json) | 775 | 2025-10-01 – 2025-10-31 |
+| [data/seoul-gu-visitors/2025-11.csv](data/seoul-gu-visitors/2025-11.csv) · [json](data/seoul-gu-visitors/2025-11.json) | 750 | 2025-11-01 – 2025-11-30 |
+| [data/seoul-gu-visitors/2025-12.csv](data/seoul-gu-visitors/2025-12.csv) · [json](data/seoul-gu-visitors/2025-12.json) | 775 | 2025-12-01 – 2025-12-31 |
+| [data/seoul-gu-visitors/2026-01.csv](data/seoul-gu-visitors/2026-01.csv) · [json](data/seoul-gu-visitors/2026-01.json) | 775 | 2026-01-01 – 2026-01-31 |
+| [data/seoul-gu-visitors/2026-02.csv](data/seoul-gu-visitors/2026-02.csv) · [json](data/seoul-gu-visitors/2026-02.json) | 700 | 2026-02-01 – 2026-02-28 |
+| [data/seoul-gu-visitors/2026-03.csv](data/seoul-gu-visitors/2026-03.csv) · [json](data/seoul-gu-visitors/2026-03.json) | 775 | 2026-03-01 – 2026-03-31 |
+| [data/seoul-gu-visitors/2026-04.csv](data/seoul-gu-visitors/2026-04.csv) · [json](data/seoul-gu-visitors/2026-04.json) | 750 | 2026-04-01 – 2026-04-30 |
+| [data/seoul-gu-visitors/2026-05.csv](data/seoul-gu-visitors/2026-05.csv) · [json](data/seoul-gu-visitors/2026-05.json) | 775 | 2026-05-01 – 2026-05-31 |
+| [data/seoul-gu-visitors/2026-06.csv](data/seoul-gu-visitors/2026-06.csv) · [json](data/seoul-gu-visitors/2026-06.json) | 750 | 2026-06-01 – 2026-06-30 |
+| [data/seoul-gu-visitors/2026-07.csv](data/seoul-gu-visitors/2026-07.csv) · [json](data/seoul-gu-visitors/2026-07.json) | 775 | 2026-07-01 – 2026-07-31 |
+| [data/seoul-gu-visitors/2026-08.csv](data/seoul-gu-visitors/2026-08.csv) · [json](data/seoul-gu-visitors/2026-08.json) | 775 | 2026-08-01 – 2026-08-31 |
+| [data/seoul-gu-visitors/2026-09.csv](data/seoul-gu-visitors/2026-09.csv) · [json](data/seoul-gu-visitors/2026-09.json) | 750 | 2026-09-01 – 2026-09-30 |
+| [data/seoul-gu-visitors/2026-10.csv](data/seoul-gu-visitors/2026-10.csv) · [json](data/seoul-gu-visitors/2026-10.json) | 775 | 2026-10-01 – 2026-10-31 |
 
 Row counts exclude the header. `datapackage.json` describes every CSV with its schema, size and SHA-256. Each `data/<dataset>/croissant.json` is [MLCommons Croissant 1.0](https://docs.mlcommons.org/croissant/docs/croissant-spec.html) metadata for that dataset (files, columns, types, checksums), loadable with `mlcroissant`.
 
@@ -481,6 +575,105 @@ For the 82 Seoul places where Seoul city publishes a real-time shop level from S
 | `last_date` | date | Last Seoul date counted. |
 
 Cite: imaseoul, “Seoul places usual shop level by weekday and hour 2026-11”, https://github.com/meilleur-art/imaseoul-data/blob/main/data/seoul-place-commerce/2026-11.csv (source data: Seoul Metropolitan Government, data.seoul.go.kr), CC BY 4.0.
+
+## Seoul subway taps by station and hour
+
+Seoul city’s monthly totals of transit card taps in and out for each subway line, station and clock hour, from January 2015, copied as published by Seoul Metropolitan Government (data.seoul.go.kr OA-12252, no restriction on use). Transfers count on the line where the card was tapped. Lines and sections outside Seoul city’s jurisdiction, such as Incheon Line 1, are not included. Page: https://imaseoul.com/records/airport?lang=en#subway-hours
+
+### Seoul subway taps by station and hour: by month
+
+- Files: `data/seoul-subway-hours/2020-12.csv`, `data/seoul-subway-hours/2021-01.csv`, `data/seoul-subway-hours/2021-02.csv`, `data/seoul-subway-hours/2021-03.csv`, `data/seoul-subway-hours/2021-04.csv`, `data/seoul-subway-hours/2021-05.csv`, `data/seoul-subway-hours/2021-06.csv`, `data/seoul-subway-hours/2021-07.csv`, `data/seoul-subway-hours/2021-08.csv`, `data/seoul-subway-hours/2021-09.csv`, `data/seoul-subway-hours/2021-10.csv`, `data/seoul-subway-hours/2021-11.csv`, `data/seoul-subway-hours/2021-12.csv`, `data/seoul-subway-hours/2022-01.csv`, `data/seoul-subway-hours/2022-02.csv`, `data/seoul-subway-hours/2022-03.csv`, `data/seoul-subway-hours/2022-04.csv`, `data/seoul-subway-hours/2022-05.csv`, `data/seoul-subway-hours/2022-06.csv`, `data/seoul-subway-hours/2022-07.csv`, `data/seoul-subway-hours/2022-08.csv`, `data/seoul-subway-hours/2022-09.csv`, `data/seoul-subway-hours/2022-10.csv`, `data/seoul-subway-hours/2022-11.csv`, `data/seoul-subway-hours/2022-12.csv`, `data/seoul-subway-hours/2023-01.csv`, `data/seoul-subway-hours/2023-02.csv`, `data/seoul-subway-hours/2023-03.csv`, `data/seoul-subway-hours/2023-04.csv`, `data/seoul-subway-hours/2023-05.csv`, `data/seoul-subway-hours/2023-06.csv`, `data/seoul-subway-hours/2023-07.csv`, `data/seoul-subway-hours/2023-08.csv`, `data/seoul-subway-hours/2023-09.csv`, `data/seoul-subway-hours/2023-10.csv`, `data/seoul-subway-hours/2023-11.csv`, `data/seoul-subway-hours/2023-12.csv`, `data/seoul-subway-hours/2024-01.csv`, `data/seoul-subway-hours/2024-02.csv`, `data/seoul-subway-hours/2024-03.csv`, `data/seoul-subway-hours/2024-04.csv`, `data/seoul-subway-hours/2024-05.csv`, `data/seoul-subway-hours/2024-06.csv`, `data/seoul-subway-hours/2024-07.csv`, `data/seoul-subway-hours/2024-08.csv`, `data/seoul-subway-hours/2024-09.csv`, `data/seoul-subway-hours/2024-10.csv`, `data/seoul-subway-hours/2024-11.csv`, `data/seoul-subway-hours/2024-12.csv`, `data/seoul-subway-hours/2025-01.csv`, `data/seoul-subway-hours/2025-02.csv`, `data/seoul-subway-hours/2025-03.csv`, `data/seoul-subway-hours/2025-04.csv`, `data/seoul-subway-hours/2025-05.csv`, `data/seoul-subway-hours/2025-06.csv`, `data/seoul-subway-hours/2025-07.csv`, `data/seoul-subway-hours/2025-08.csv`, `data/seoul-subway-hours/2025-09.csv`, `data/seoul-subway-hours/2025-10.csv`, `data/seoul-subway-hours/2025-11.csv`, `data/seoul-subway-hours/2025-12.csv`, `data/seoul-subway-hours/2026-01.csv`, `data/seoul-subway-hours/2026-02.csv`, `data/seoul-subway-hours/2026-03.csv`, `data/seoul-subway-hours/2026-04.csv`, `data/seoul-subway-hours/2026-05.csv`, `data/seoul-subway-hours/2026-06.csv`, `data/seoul-subway-hours/2026-07.csv`, `data/seoul-subway-hours/2026-08.csv`, `data/seoul-subway-hours/2026-09.csv`, `data/seoul-subway-hours/2026-10.csv`, `data/seoul-subway-hours/2026-11.csv`
+- Period: 2020-12-01 – 2026-11-30
+- Rows: 44365 (2020-12: 603, 2021-01: 604, 2021-02: 605, 2021-03: 606, 2021-04: 608, 2021-05: 608, 2021-06: 608, 2021-07: 607, 2021-08: 607, 2021-09: 607, 2021-10: 609, 2021-11: 609, 2021-12: 609, 2022-01: 610, 2022-02: 608, 2022-03: 609, 2022-04: 608, 2022-05: 615, 2022-06: 615, 2022-07: 615, 2022-08: 617, 2022-09: 615, 2022-10: 615, 2022-11: 613, 2022-12: 613, 2023-01: 612, 2023-02: 613, 2023-03: 617, 2023-04: 613, 2023-05: 614, 2023-06: 614, 2023-07: 616, 2023-08: 616, 2023-09: 616, 2023-10: 617, 2023-11: 617, 2023-12: 621, 2024-01: 619, 2024-02: 620, 2024-03: 622, 2024-04: 621, 2024-05: 620, 2024-06: 622, 2024-07: 621, 2024-08: 619, 2024-09: 621, 2024-10: 621, 2024-11: 621, 2024-12: 621, 2025-01: 621, 2025-02: 621, 2025-03: 621, 2025-04: 620, 2025-05: 621, 2025-06: 622, 2025-07: 623, 2025-08: 622, 2025-09: 620, 2025-10: 622, 2025-11: 622, 2025-12: 621, 2026-01: 621, 2026-02: 621, 2026-03: 620, 2026-04: 621, 2026-05: 620, 2026-06: 621, 2026-07: 621, 2026-08: 623, 2026-09: 621, 2026-10: 622, 2026-11: 621)
+- Unit: transit card taps per month; times are Korea time (KST, UTC+9)
+- Source: Seoul Metropolitan Government — [Seoul subway ridership by line, station and hour (CardSubwayTime) (data.seoul.go.kr OA-12252)](https://data.seoul.go.kr/dataList/OA-12252/S/1/datasetView.do)
+- Updates: One file per month, added after Seoul city publishes it (around the 5th of the following month). Files do not change once added.
+- Definition: From Seoul Metropolitan Government's subway ridership by line, station and hour (data.seoul.go.kr OA-12252, CardSubwayTime; transit card system, published around the 5th of the following month; no restriction on use). Each row is one line at one station; on_HH and off_HH are Seoul city's monthly totals of transit card taps in and out during clock hour HH, Korea time (on_04 means 04:00–04:59); in JSON, on and off are the same values as arrays indexed by hour 0–23. Values are copied as published; monthly totals from 1 to 4 are left empty. Transfers are counted on the line where the card was tapped. Seoul city covers lines and sections run under Seoul city's jurisdiction, so stations of Incheon Line 1 and some other lines are missing.
+
+| Column | Type | Description |
+|---|---|---|
+| `month` | string | Month of use (YYYY-MM), Korea time. |
+| `line` | string | Line as published by Seoul city (SBWY_ROUT_LN_NM), e.g. 2호선, 경부선, 공항철도 1호선. |
+| `station` | string | Station as published by Seoul city (STTN), e.g. 잠실(송파구청). |
+| `station_key` | string | Station name without the bracketed sub-name and a trailing 역; rows with the same key are one station on several lines. |
+| `on_00` | integer | Taps in during 00:00–00:59 KST, monthly total. Empty when 1–4. |
+| `on_01` | integer | Taps in during 01:00–01:59 KST, monthly total. Empty when 1–4. |
+| `on_02` | integer | Taps in during 02:00–02:59 KST, monthly total. Empty when 1–4. |
+| `on_03` | integer | Taps in during 03:00–03:59 KST, monthly total. Empty when 1–4. |
+| `on_04` | integer | Taps in during 04:00–04:59 KST, monthly total. Empty when 1–4. |
+| `on_05` | integer | Taps in during 05:00–05:59 KST, monthly total. Empty when 1–4. |
+| `on_06` | integer | Taps in during 06:00–06:59 KST, monthly total. Empty when 1–4. |
+| `on_07` | integer | Taps in during 07:00–07:59 KST, monthly total. Empty when 1–4. |
+| `on_08` | integer | Taps in during 08:00–08:59 KST, monthly total. Empty when 1–4. |
+| `on_09` | integer | Taps in during 09:00–09:59 KST, monthly total. Empty when 1–4. |
+| `on_10` | integer | Taps in during 10:00–10:59 KST, monthly total. Empty when 1–4. |
+| `on_11` | integer | Taps in during 11:00–11:59 KST, monthly total. Empty when 1–4. |
+| `on_12` | integer | Taps in during 12:00–12:59 KST, monthly total. Empty when 1–4. |
+| `on_13` | integer | Taps in during 13:00–13:59 KST, monthly total. Empty when 1–4. |
+| `on_14` | integer | Taps in during 14:00–14:59 KST, monthly total. Empty when 1–4. |
+| `on_15` | integer | Taps in during 15:00–15:59 KST, monthly total. Empty when 1–4. |
+| `on_16` | integer | Taps in during 16:00–16:59 KST, monthly total. Empty when 1–4. |
+| `on_17` | integer | Taps in during 17:00–17:59 KST, monthly total. Empty when 1–4. |
+| `on_18` | integer | Taps in during 18:00–18:59 KST, monthly total. Empty when 1–4. |
+| `on_19` | integer | Taps in during 19:00–19:59 KST, monthly total. Empty when 1–4. |
+| `on_20` | integer | Taps in during 20:00–20:59 KST, monthly total. Empty when 1–4. |
+| `on_21` | integer | Taps in during 21:00–21:59 KST, monthly total. Empty when 1–4. |
+| `on_22` | integer | Taps in during 22:00–22:59 KST, monthly total. Empty when 1–4. |
+| `on_23` | integer | Taps in during 23:00–23:59 KST, monthly total. Empty when 1–4. |
+| `off_00` | integer | Taps out during 00:00–00:59 KST, monthly total. Empty when 1–4. |
+| `off_01` | integer | Taps out during 01:00–01:59 KST, monthly total. Empty when 1–4. |
+| `off_02` | integer | Taps out during 02:00–02:59 KST, monthly total. Empty when 1–4. |
+| `off_03` | integer | Taps out during 03:00–03:59 KST, monthly total. Empty when 1–4. |
+| `off_04` | integer | Taps out during 04:00–04:59 KST, monthly total. Empty when 1–4. |
+| `off_05` | integer | Taps out during 05:00–05:59 KST, monthly total. Empty when 1–4. |
+| `off_06` | integer | Taps out during 06:00–06:59 KST, monthly total. Empty when 1–4. |
+| `off_07` | integer | Taps out during 07:00–07:59 KST, monthly total. Empty when 1–4. |
+| `off_08` | integer | Taps out during 08:00–08:59 KST, monthly total. Empty when 1–4. |
+| `off_09` | integer | Taps out during 09:00–09:59 KST, monthly total. Empty when 1–4. |
+| `off_10` | integer | Taps out during 10:00–10:59 KST, monthly total. Empty when 1–4. |
+| `off_11` | integer | Taps out during 11:00–11:59 KST, monthly total. Empty when 1–4. |
+| `off_12` | integer | Taps out during 12:00–12:59 KST, monthly total. Empty when 1–4. |
+| `off_13` | integer | Taps out during 13:00–13:59 KST, monthly total. Empty when 1–4. |
+| `off_14` | integer | Taps out during 14:00–14:59 KST, monthly total. Empty when 1–4. |
+| `off_15` | integer | Taps out during 15:00–15:59 KST, monthly total. Empty when 1–4. |
+| `off_16` | integer | Taps out during 16:00–16:59 KST, monthly total. Empty when 1–4. |
+| `off_17` | integer | Taps out during 17:00–17:59 KST, monthly total. Empty when 1–4. |
+| `off_18` | integer | Taps out during 18:00–18:59 KST, monthly total. Empty when 1–4. |
+| `off_19` | integer | Taps out during 19:00–19:59 KST, monthly total. Empty when 1–4. |
+| `off_20` | integer | Taps out during 20:00–20:59 KST, monthly total. Empty when 1–4. |
+| `off_21` | integer | Taps out during 21:00–21:59 KST, monthly total. Empty when 1–4. |
+| `off_22` | integer | Taps out during 22:00–22:59 KST, monthly total. Empty when 1–4. |
+| `off_23` | integer | Taps out during 23:00–23:59 KST, monthly total. Empty when 1–4. |
+| `source_job_date` | date | Date Seoul city processed the month (JOB_YMD). |
+
+Cite: imaseoul, “Seoul subway taps by station and hour 2026-11”, https://github.com/meilleur-art/imaseoul-data/blob/main/data/seoul-subway-hours/2026-11.csv (source data: Seoul Metropolitan Government, data.seoul.go.kr), CC BY 4.0.
+
+## Seoul districts daily visitors (local, from other regions, foreign)
+
+Daily visitors to each of Seoul’s 25 districts (gu) as published by the Korea Tourism Organization DataLab, copied as given. Visitors are people staying outside their usual living area, not only tourists; each person counts once per day (a 3-day stay counts 3). Figures are estimates from mobile network data (KT for Korean residents, SK Telecom for foreigners) and are published about a month after the day. District figures cannot be added up into a Seoul total. Page: https://imaseoul.com/records/airport?lang=en#gu-visitors
+
+### Seoul districts daily visitors (local, from other regions, foreign): by month
+
+- Files: `data/seoul-gu-visitors/2025-01.csv`, `data/seoul-gu-visitors/2025-02.csv`, `data/seoul-gu-visitors/2025-03.csv`, `data/seoul-gu-visitors/2025-04.csv`, `data/seoul-gu-visitors/2025-05.csv`, `data/seoul-gu-visitors/2025-06.csv`, `data/seoul-gu-visitors/2025-07.csv`, `data/seoul-gu-visitors/2025-08.csv`, `data/seoul-gu-visitors/2025-09.csv`, `data/seoul-gu-visitors/2025-10.csv`, `data/seoul-gu-visitors/2025-11.csv`, `data/seoul-gu-visitors/2025-12.csv`, `data/seoul-gu-visitors/2026-01.csv`, `data/seoul-gu-visitors/2026-02.csv`, `data/seoul-gu-visitors/2026-03.csv`, `data/seoul-gu-visitors/2026-04.csv`, `data/seoul-gu-visitors/2026-05.csv`, `data/seoul-gu-visitors/2026-06.csv`, `data/seoul-gu-visitors/2026-07.csv`, `data/seoul-gu-visitors/2026-08.csv`, `data/seoul-gu-visitors/2026-09.csv`, `data/seoul-gu-visitors/2026-10.csv`
+- Period: 2025-01-01 – 2026-10-31
+- Rows: 16725 (2025-01: 775, 2025-02: 700, 2025-03: 775, 2025-04: 750, 2025-05: 775, 2025-06: 750, 2025-07: 775, 2025-08: 775, 2025-09: 750, 2025-10: 775, 2025-11: 750, 2025-12: 775, 2026-01: 775, 2026-02: 700, 2026-03: 775, 2026-04: 750, 2026-05: 775, 2026-06: 750, 2026-07: 775, 2026-08: 775, 2026-09: 750, 2026-10: 775)
+- Unit: Estimated visitors per day; times are Korea time (KST, UTC+9)
+- Source: Korea Tourism Organization — [Korea Tourism Organization big data: visitors by region (DataLab) (data.go.kr 15101972)](https://www.data.go.kr/data/15101972/openapi.do)
+- Updates: One file per month. The latest month grows as the Korea Tourism Organization publishes each day, about a month late; files of complete months do not change.
+- Definition: From the Korea Tourism Organization (KTO) big data service “visitors by region” (data.go.kr 15101972, DataLabService locgoRegnVisitrDDList, basic local governments), saved once per Seoul date for Seoul's 25 districts (gu). KTO estimates visitors from mobile network data: Korean residents from KT, foreigners from SK Telecom. A visitor is someone who stayed in an area for a set time outside their everyday sphere (home, work, school); the purpose of the visit is unknown, so visitors are not the same as tourists. Counts are unique visitors per day: one person staying three days counts three times. KTO publishes each day about a month later. District and province figures use different counting bases, so district values must not be added up into a Seoul total. Values are KTO's estimates as published (with decimals), rounded to whole people here.
+
+| Column | Type | Description |
+|---|---|---|
+| `date` | date | Day of the visits (baseYmd), Korea time. |
+| `weekday` | integer | Day of week of the date, 0 Sunday – 6 Saturday. |
+| `gu_code` | string | District code (signguCode), e.g. 11110 for Jongno-gu. |
+| `gu_name_ko` | string | District name in Korean (signguNm). |
+| `gu_name_en` | string | English district name used by imaseoul. |
+| `local_visitors` | integer | Korean visitors living in the same region (touDivCd 1, 현지인), as published, rounded to a whole visitor. |
+| `outsider_visitors` | integer | Korean visitors from other regions (touDivCd 2, 외지인), as published, rounded to a whole visitor. |
+| `foreign_visitors` | integer | Foreign visitors (touDivCd 3, 외국인), as published, rounded to a whole visitor. |
+
+Cite: imaseoul, “Seoul districts daily visitors (KTO DataLab estimate) 2026-10”, https://github.com/meilleur-art/imaseoul-data/blob/main/data/seoul-gu-visitors/2026-10.csv (source data: Korea Tourism Organization, data.go.kr), CC BY 4.0.
 
 ## License and attribution
 

@@ -1,0 +1,3342 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "sc": "https://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "dct": "http://purl.org/dc/terms/",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform"
+  },
+  "@type": "sc:Dataset",
+  "conformsTo": "http://mlcommons.org/croissant/1.0",
+  "name": "imaseoul-seoul-gu-visitors",
+  "alternateName": "Seoul districts daily visitors (local, from other regions, foreign)",
+  "description": "Daily visitors to each of Seoul’s 25 districts (gu) as published by the Korea Tourism Organization DataLab, copied as given. Visitors are people staying outside their usual living area, not only tourists; each person counts once per day (a 3-day stay counts 3). Figures are estimates from mobile network data (KT for Korean residents, SK Telecom for foreigners) and are published about a month after the day. District figures cannot be added up into a Seoul total.",
+  "url": "https://imaseoul.com/records/airport?lang=en#gu-visitors",
+  "sameAs": [
+    "https://imaseoul.com/data/seoul-gu-visitors/croissant.json"
+  ],
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "creator": {
+    "@type": "Organization",
+    "name": "imaseoul",
+    "url": "https://imaseoul.com/",
+    "email": "contact@imaseoul.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "imaseoul",
+    "url": "https://imaseoul.com/",
+    "email": "contact@imaseoul.com"
+  },
+  "datePublished": "2025-01-01",
+  "dateModified": "2026-10-31",
+  "temporalCoverage": "2025-01-01/2026-10-31",
+  "isLiveDataset": true,
+  "isAccessibleForFree": true,
+  "isBasedOn": [
+    "https://www.data.go.kr/data/15101972/openapi.do"
+  ],
+  "citeAs": "imaseoul, \"Seoul districts daily visitors (local, from other regions, foreign)\", https://imaseoul.com/records/airport?lang=en#gu-visitors. Source data: Korea Tourism Organization, Korea Tourism Organization big data: visitors by region (DataLab) (data.go.kr 15101972). CC BY 4.0.",
+  "measurementTechnique": "monthly files: From the Korea Tourism Organization (KTO) big data service “visitors by region” (data.go.kr 15101972, DataLabService locgoRegnVisitrDDList, basic local governments), saved once per Seoul date for Seoul's 25 districts (gu). KTO estimates visitors from mobile network data: Korean residents from KT, foreigners from SK Telecom. A visitor is someone who stayed in an area for a set time outside their everyday sphere (home, work, school); the purpose of the visit is unknown, so visitors are not the same as tourists. Counts are unique visitors per day: one person staying three days counts three times. KTO publishes each day about a month later. District and province figures use different counting bases, so district values must not be added up into a Seoul total. Values are KTO's estimates as published (with decimals), rounded to whole people here.",
+  "usageInfo": "One file per month. The latest month grows as the Korea Tourism Organization publishes each day, about a month late; files of complete months do not change.",
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "2025-01.csv",
+      "name": "2025-01.csv",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2025-01.csv",
+      "contentSize": "46030 B",
+      "encodingFormat": "text/csv",
+      "sha256": "63e84c2871036496587b09296c71d4bd58ac32c58e54ddc9546c1d5abe22c248"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "2025-01.json",
+      "name": "2025-01.json",
+      "description": "The same table as 2025-01.csv with its metadata, as JSON.",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2025-01.json",
+      "contentSize": "139588 B",
+      "encodingFormat": "application/json",
+      "sameAs": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2025-01.csv",
+      "sha256": "471a4e163b0d548fdb9c7434e7b5f8e48331707159ea0c51c703ebf1346f3c9a"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "2025-02.csv",
+      "name": "2025-02.csv",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2025-02.csv",
+      "contentSize": "41586 B",
+      "encodingFormat": "text/csv",
+      "sha256": "c70f0ad8257426e6f11ff8a6199f5e179f55bf1ff4bafbb54fb48e00fc8814cd"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "2025-02.json",
+      "name": "2025-02.json",
+      "description": "The same table as 2025-02.csv with its metadata, as JSON.",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2025-02.json",
+      "contentSize": "126219 B",
+      "encodingFormat": "application/json",
+      "sameAs": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2025-02.csv",
+      "sha256": "f4fdbb25a1c202ad341c5eee309a615e831979d5ead99966aa4802b1788e2772"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "2025-03.csv",
+      "name": "2025-03.csv",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2025-03.csv",
+      "contentSize": "46181 B",
+      "encodingFormat": "text/csv",
+      "sha256": "93e30325c913ae2328ab51aa03f3216829f6129b059fddba86ea14aa954053c3"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "2025-03.json",
+      "name": "2025-03.json",
+      "description": "The same table as 2025-03.csv with its metadata, as JSON.",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2025-03.json",
+      "contentSize": "139739 B",
+      "encodingFormat": "application/json",
+      "sameAs": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2025-03.csv",
+      "sha256": "2eb972cc1fdd683e7ff94fba990f3c61eeb68d34152392221e3f6a55d6787971"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "2025-04.csv",
+      "name": "2025-04.csv",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2025-04.csv",
+      "contentSize": "44797 B",
+      "encodingFormat": "text/csv",
+      "sha256": "108aa248f827195a16928a5a9f7fa4bd55b9fe1cc9e1ab6dd9f447fb98062691"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "2025-04.json",
+      "name": "2025-04.json",
+      "description": "The same table as 2025-04.csv with its metadata, as JSON.",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2025-04.json",
+      "contentSize": "135380 B",
+      "encodingFormat": "application/json",
+      "sameAs": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2025-04.csv",
+      "sha256": "7fa37dea5af17cbb267cf25f11459dfa07eab4ffe1c72bbfd62bef0edf8d23c1"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "2025-05.csv",
+      "name": "2025-05.csv",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2025-05.csv",
+      "contentSize": "46295 B",
+      "encodingFormat": "text/csv",
+      "sha256": "2976e20578da2c3efc6c38f6ba50d7284fa1e473cafbdc12b66d0937f3233bee"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "2025-05.json",
+      "name": "2025-05.json",
+      "description": "The same table as 2025-05.csv with its metadata, as JSON.",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2025-05.json",
+      "contentSize": "139853 B",
+      "encodingFormat": "application/json",
+      "sameAs": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2025-05.csv",
+      "sha256": "2fb7b6bbbc54fc63ca1ce2086f9b57e6a4563aa2bfec3883f0e4414c61c71b57"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "2025-06.csv",
+      "name": "2025-06.csv",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2025-06.csv",
+      "contentSize": "44788 B",
+      "encodingFormat": "text/csv",
+      "sha256": "e672fbb2a90166eb01b4349cdbc0a3af1879d4b661d9a156ad90a86591272590"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "2025-06.json",
+      "name": "2025-06.json",
+      "description": "The same table as 2025-06.csv with its metadata, as JSON.",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2025-06.json",
+      "contentSize": "135371 B",
+      "encodingFormat": "application/json",
+      "sameAs": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2025-06.csv",
+      "sha256": "7bdb3b329c720c9718eeeb0cc03daa311f593dbdd8f79f212b512293d779be57"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "2025-07.csv",
+      "name": "2025-07.csv",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2025-07.csv",
+      "contentSize": "46345 B",
+      "encodingFormat": "text/csv",
+      "sha256": "47f24c2a5363124f2074564b13e9ed4a8aaa1d484faea0d2cbb618d58d8fdd8a"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "2025-07.json",
+      "name": "2025-07.json",
+      "description": "The same table as 2025-07.csv with its metadata, as JSON.",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2025-07.json",
+      "contentSize": "139903 B",
+      "encodingFormat": "application/json",
+      "sameAs": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2025-07.csv",
+      "sha256": "37039bbd8711c5b053cad6856029eb4eaa33b0c81cf1374a349fdde12c28bd8e"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "2025-08.csv",
+      "name": "2025-08.csv",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2025-08.csv",
+      "contentSize": "46249 B",
+      "encodingFormat": "text/csv",
+      "sha256": "58ccbea0f87ff125f7226e416fb0479dd8cf60a239c973542cdc61547fb21284"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "2025-08.json",
+      "name": "2025-08.json",
+      "description": "The same table as 2025-08.csv with its metadata, as JSON.",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2025-08.json",
+      "contentSize": "139807 B",
+      "encodingFormat": "application/json",
+      "sameAs": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2025-08.csv",
+      "sha256": "7248ba39e11df6498701089dafabe9e0e55459b1a4d7c9da16629e12ed35829b"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "2025-09.csv",
+      "name": "2025-09.csv",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2025-09.csv",
+      "contentSize": "44823 B",
+      "encodingFormat": "text/csv",
+      "sha256": "dad50a27c230d7d4d06c82da4724f01f42ff3ae4e3de6f184655abd5b19ad05f"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "2025-09.json",
+      "name": "2025-09.json",
+      "description": "The same table as 2025-09.csv with its metadata, as JSON.",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2025-09.json",
+      "contentSize": "135406 B",
+      "encodingFormat": "application/json",
+      "sameAs": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2025-09.csv",
+      "sha256": "f9d1e44a45f1edce8c5f0c8f9869d84139e8c703c5892fd34dd3fd51e7cfb508"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "2025-10.csv",
+      "name": "2025-10.csv",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2025-10.csv",
+      "contentSize": "46314 B",
+      "encodingFormat": "text/csv",
+      "sha256": "21e18785077818f9377d454915f36d8cfda331927edbfef4c1eb70528d9a7f4a"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "2025-10.json",
+      "name": "2025-10.json",
+      "description": "The same table as 2025-10.csv with its metadata, as JSON.",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2025-10.json",
+      "contentSize": "139872 B",
+      "encodingFormat": "application/json",
+      "sameAs": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2025-10.csv",
+      "sha256": "670132263331df12ce7c9d91f675185e345e138e3c2edac9d514b3b32ec19552"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "2025-11.csv",
+      "name": "2025-11.csv",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2025-11.csv",
+      "contentSize": "44822 B",
+      "encodingFormat": "text/csv",
+      "sha256": "ec86e58196d3387f862bf6fecbb935a677fa3ad5790718377aae4190367c3a0b"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "2025-11.json",
+      "name": "2025-11.json",
+      "description": "The same table as 2025-11.csv with its metadata, as JSON.",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2025-11.json",
+      "contentSize": "135405 B",
+      "encodingFormat": "application/json",
+      "sameAs": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2025-11.csv",
+      "sha256": "d717e6ffc812d7e625b2fcc59588df541f32b2456b65cf3aa74e155ed4bbf58c"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "2025-12.csv",
+      "name": "2025-12.csv",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2025-12.csv",
+      "contentSize": "46235 B",
+      "encodingFormat": "text/csv",
+      "sha256": "e60aa23c7415b346dd2b754ead56e1093122772ecebfe7bab4950d54f663c1af"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "2025-12.json",
+      "name": "2025-12.json",
+      "description": "The same table as 2025-12.csv with its metadata, as JSON.",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2025-12.json",
+      "contentSize": "139793 B",
+      "encodingFormat": "application/json",
+      "sameAs": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2025-12.csv",
+      "sha256": "89de788001ebef96e63e74b2a553b072cf4523631453e5c81df7db3a4541ce4e"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "2026-01.csv",
+      "name": "2026-01.csv",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2026-01.csv",
+      "contentSize": "46101 B",
+      "encodingFormat": "text/csv",
+      "sha256": "d62623184c54c38a42f70c79f44c7f09ec2cb0c0ae4312175058ebf8952dc44c"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "2026-01.json",
+      "name": "2026-01.json",
+      "description": "The same table as 2026-01.csv with its metadata, as JSON.",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2026-01.json",
+      "contentSize": "139659 B",
+      "encodingFormat": "application/json",
+      "sameAs": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2026-01.csv",
+      "sha256": "72c99650acb4d68cb7298f2cfc6c113025f6ec0547ed1d6d4e4a5d1d06c16599"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "2026-02.csv",
+      "name": "2026-02.csv",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2026-02.csv",
+      "contentSize": "41708 B",
+      "encodingFormat": "text/csv",
+      "sha256": "4ffbc8de7c7926bd50e22556d6da56194d3e0e66a842ca4b7294cdb9f98fdb62"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "2026-02.json",
+      "name": "2026-02.json",
+      "description": "The same table as 2026-02.csv with its metadata, as JSON.",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2026-02.json",
+      "contentSize": "126341 B",
+      "encodingFormat": "application/json",
+      "sameAs": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2026-02.csv",
+      "sha256": "abee72b34881db8657847ec98ae9396d4f879e0b86c93643e361d934ae76f70e"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "2026-03.csv",
+      "name": "2026-03.csv",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2026-03.csv",
+      "contentSize": "46327 B",
+      "encodingFormat": "text/csv",
+      "sha256": "83fd815f21795f4c84a63d5637dea9604e88443840269f95d0ac89981a7e9f18"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "2026-03.json",
+      "name": "2026-03.json",
+      "description": "The same table as 2026-03.csv with its metadata, as JSON.",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2026-03.json",
+      "contentSize": "139885 B",
+      "encodingFormat": "application/json",
+      "sameAs": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2026-03.csv",
+      "sha256": "58e6c64bc183151e9c76a0423d4350f35ef3be5d1821fd2d1e707d1b19087bc8"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "2026-04.csv",
+      "name": "2026-04.csv",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2026-04.csv",
+      "contentSize": "44859 B",
+      "encodingFormat": "text/csv",
+      "sha256": "6dfbe9cdef567f04b6d252651feedc9a36ffbfefda3465e90c781ca60483a4d0"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "2026-04.json",
+      "name": "2026-04.json",
+      "description": "The same table as 2026-04.csv with its metadata, as JSON.",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2026-04.json",
+      "contentSize": "135442 B",
+      "encodingFormat": "application/json",
+      "sameAs": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2026-04.csv",
+      "sha256": "59426e6075e0e3ccc4ba61d6c5c9783a4b88f138264d01ab817b397d1da0cde9"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "2026-05.csv",
+      "name": "2026-05.csv",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2026-05.csv",
+      "contentSize": "46377 B",
+      "encodingFormat": "text/csv",
+      "sha256": "319f9ab9856b9610d9fd487e6d17aa1548454daf2209dd81857a5557da429df1"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "2026-05.json",
+      "name": "2026-05.json",
+      "description": "The same table as 2026-05.csv with its metadata, as JSON.",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2026-05.json",
+      "contentSize": "139935 B",
+      "encodingFormat": "application/json",
+      "sameAs": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2026-05.csv",
+      "sha256": "02da5c45aa29da22a5b22ec0679438ea4a8e3577b67072b82c426478ff9dcd89"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "2026-06.csv",
+      "name": "2026-06.csv",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2026-06.csv",
+      "contentSize": "44855 B",
+      "encodingFormat": "text/csv",
+      "sha256": "7534441285575ba1fcb1a8f1b65927d64f3abf046d7f2837cd051c7c8a2e59a6"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "2026-06.json",
+      "name": "2026-06.json",
+      "description": "The same table as 2026-06.csv with its metadata, as JSON.",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2026-06.json",
+      "contentSize": "135438 B",
+      "encodingFormat": "application/json",
+      "sameAs": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2026-06.csv",
+      "sha256": "14d32a4530653ebcd39262f74af2191ceb41d805ae63c6613ea129662024fd3c"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "2026-07.csv",
+      "name": "2026-07.csv",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2026-07.csv",
+      "contentSize": "46346 B",
+      "encodingFormat": "text/csv",
+      "sha256": "575eccf34e0c0ad8d24cd73ac3142282e0b17f7ad116608810fd72688e466c8b"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "2026-07.json",
+      "name": "2026-07.json",
+      "description": "The same table as 2026-07.csv with its metadata, as JSON.",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2026-07.json",
+      "contentSize": "139904 B",
+      "encodingFormat": "application/json",
+      "sameAs": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2026-07.csv",
+      "sha256": "949e9451d1d000f1b46392b795448d50266bb4c6530ea3f7786ff747bb176313"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "2026-08.csv",
+      "name": "2026-08.csv",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2026-08.csv",
+      "contentSize": "46347 B",
+      "encodingFormat": "text/csv",
+      "sha256": "81490fed6d25d01ae06f4c8e3f5577250268ee8ddeb6c6361492f6a9d4516c68"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "2026-08.json",
+      "name": "2026-08.json",
+      "description": "The same table as 2026-08.csv with its metadata, as JSON.",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2026-08.json",
+      "contentSize": "139905 B",
+      "encodingFormat": "application/json",
+      "sameAs": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2026-08.csv",
+      "sha256": "2dad8bca65064a4d7390d0e471c68e93045ccaef67a4aef3b4c9645a96b330e1"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "2026-09.csv",
+      "name": "2026-09.csv",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2026-09.csv",
+      "contentSize": "44833 B",
+      "encodingFormat": "text/csv",
+      "sha256": "642d09970853ce0af8e4924075da66e83413d048e4167f40a11c13cc95ccaabe"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "2026-09.json",
+      "name": "2026-09.json",
+      "description": "The same table as 2026-09.csv with its metadata, as JSON.",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2026-09.json",
+      "contentSize": "135416 B",
+      "encodingFormat": "application/json",
+      "sameAs": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2026-09.csv",
+      "sha256": "59be450239c5a5a334de0a022dbeba654f89b0b0d19805479fa635a1fbec36c6"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "2026-10.csv",
+      "name": "2026-10.csv",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2026-10.csv",
+      "contentSize": "46342 B",
+      "encodingFormat": "text/csv",
+      "sha256": "d07c8d1d59cafdf40bf12e4dcdbe74e329510e994c96728e1b583b5cb7711a1e"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "2026-10.json",
+      "name": "2026-10.json",
+      "description": "The same table as 2026-10.csv with its metadata, as JSON.",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2026-10.json",
+      "contentSize": "139900 B",
+      "encodingFormat": "application/json",
+      "sameAs": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/seoul-gu-visitors/2026-10.csv",
+      "sha256": "dfe35ad67b09c35efc45ae22543e67b14d8f8ca466595dc96f08bf0068659b33"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "records-2025-01",
+      "name": "records-2025-01",
+      "description": "Seoul districts daily visitors (KTO DataLab estimate) 2025-01. 775 rows, 2025-01-01 – 2025-01-31, final. Unit: Estimated visitors per day; times are Korea time (KST, UTC+9). From the Korea Tourism Organization (KTO) big data service “visitors by region” (data.go.kr 15101972, DataLabService locgoRegnVisitrDDList, basic local governments), saved once per Seoul date for Seoul's 25 districts (gu). KTO estimates visitors from mobile network data: Korean residents from KT, foreigners from SK Telecom. A visitor is someone who stayed in an area for a set time outside their everyday sphere (home, work, school); the purpose of the visit is unknown, so visitors are not the same as tourists. Counts are unique visitors per day: one person staying three days counts three times. KTO publishes each day about a month later. District and province figures use different counting bases, so district values must not be added up into a Seoul total. Values are KTO's estimates as published (with decimals), rounded to whole people here.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-01/date",
+          "name": "date",
+          "description": "Day of the visits (baseYmd), Korea time.",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "2025-01.csv"
+            },
+            "extract": {
+              "column": "date"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-01/weekday",
+          "name": "weekday",
+          "description": "Day of week of the date, 0 Sunday – 6 Saturday.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2025-01.csv"
+            },
+            "extract": {
+              "column": "weekday"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-01/gu_code",
+          "name": "gu_code",
+          "description": "District code (signguCode), e.g. 11110 for Jongno-gu.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2025-01.csv"
+            },
+            "extract": {
+              "column": "gu_code"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-01/gu_name_ko",
+          "name": "gu_name_ko",
+          "description": "District name in Korean (signguNm).",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2025-01.csv"
+            },
+            "extract": {
+              "column": "gu_name_ko"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-01/gu_name_en",
+          "name": "gu_name_en",
+          "description": "English district name used by imaseoul.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2025-01.csv"
+            },
+            "extract": {
+              "column": "gu_name_en"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-01/local_visitors",
+          "name": "local_visitors",
+          "description": "Korean visitors living in the same region (touDivCd 1, 현지인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2025-01.csv"
+            },
+            "extract": {
+              "column": "local_visitors"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-01/outsider_visitors",
+          "name": "outsider_visitors",
+          "description": "Korean visitors from other regions (touDivCd 2, 외지인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2025-01.csv"
+            },
+            "extract": {
+              "column": "outsider_visitors"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-01/foreign_visitors",
+          "name": "foreign_visitors",
+          "description": "Foreign visitors (touDivCd 3, 외국인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2025-01.csv"
+            },
+            "extract": {
+              "column": "foreign_visitors"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "records-2025-02",
+      "name": "records-2025-02",
+      "description": "Seoul districts daily visitors (KTO DataLab estimate) 2025-02. 700 rows, 2025-02-01 – 2025-02-28, final. Unit: Estimated visitors per day; times are Korea time (KST, UTC+9). From the Korea Tourism Organization (KTO) big data service “visitors by region” (data.go.kr 15101972, DataLabService locgoRegnVisitrDDList, basic local governments), saved once per Seoul date for Seoul's 25 districts (gu). KTO estimates visitors from mobile network data: Korean residents from KT, foreigners from SK Telecom. A visitor is someone who stayed in an area for a set time outside their everyday sphere (home, work, school); the purpose of the visit is unknown, so visitors are not the same as tourists. Counts are unique visitors per day: one person staying three days counts three times. KTO publishes each day about a month later. District and province figures use different counting bases, so district values must not be added up into a Seoul total. Values are KTO's estimates as published (with decimals), rounded to whole people here.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-02/date",
+          "name": "date",
+          "description": "Day of the visits (baseYmd), Korea time.",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "2025-02.csv"
+            },
+            "extract": {
+              "column": "date"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-02/weekday",
+          "name": "weekday",
+          "description": "Day of week of the date, 0 Sunday – 6 Saturday.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2025-02.csv"
+            },
+            "extract": {
+              "column": "weekday"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-02/gu_code",
+          "name": "gu_code",
+          "description": "District code (signguCode), e.g. 11110 for Jongno-gu.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2025-02.csv"
+            },
+            "extract": {
+              "column": "gu_code"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-02/gu_name_ko",
+          "name": "gu_name_ko",
+          "description": "District name in Korean (signguNm).",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2025-02.csv"
+            },
+            "extract": {
+              "column": "gu_name_ko"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-02/gu_name_en",
+          "name": "gu_name_en",
+          "description": "English district name used by imaseoul.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2025-02.csv"
+            },
+            "extract": {
+              "column": "gu_name_en"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-02/local_visitors",
+          "name": "local_visitors",
+          "description": "Korean visitors living in the same region (touDivCd 1, 현지인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2025-02.csv"
+            },
+            "extract": {
+              "column": "local_visitors"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-02/outsider_visitors",
+          "name": "outsider_visitors",
+          "description": "Korean visitors from other regions (touDivCd 2, 외지인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2025-02.csv"
+            },
+            "extract": {
+              "column": "outsider_visitors"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-02/foreign_visitors",
+          "name": "foreign_visitors",
+          "description": "Foreign visitors (touDivCd 3, 외국인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2025-02.csv"
+            },
+            "extract": {
+              "column": "foreign_visitors"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "records-2025-03",
+      "name": "records-2025-03",
+      "description": "Seoul districts daily visitors (KTO DataLab estimate) 2025-03. 775 rows, 2025-03-01 – 2025-03-31, final. Unit: Estimated visitors per day; times are Korea time (KST, UTC+9). From the Korea Tourism Organization (KTO) big data service “visitors by region” (data.go.kr 15101972, DataLabService locgoRegnVisitrDDList, basic local governments), saved once per Seoul date for Seoul's 25 districts (gu). KTO estimates visitors from mobile network data: Korean residents from KT, foreigners from SK Telecom. A visitor is someone who stayed in an area for a set time outside their everyday sphere (home, work, school); the purpose of the visit is unknown, so visitors are not the same as tourists. Counts are unique visitors per day: one person staying three days counts three times. KTO publishes each day about a month later. District and province figures use different counting bases, so district values must not be added up into a Seoul total. Values are KTO's estimates as published (with decimals), rounded to whole people here.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-03/date",
+          "name": "date",
+          "description": "Day of the visits (baseYmd), Korea time.",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "2025-03.csv"
+            },
+            "extract": {
+              "column": "date"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-03/weekday",
+          "name": "weekday",
+          "description": "Day of week of the date, 0 Sunday – 6 Saturday.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2025-03.csv"
+            },
+            "extract": {
+              "column": "weekday"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-03/gu_code",
+          "name": "gu_code",
+          "description": "District code (signguCode), e.g. 11110 for Jongno-gu.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2025-03.csv"
+            },
+            "extract": {
+              "column": "gu_code"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-03/gu_name_ko",
+          "name": "gu_name_ko",
+          "description": "District name in Korean (signguNm).",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2025-03.csv"
+            },
+            "extract": {
+              "column": "gu_name_ko"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-03/gu_name_en",
+          "name": "gu_name_en",
+          "description": "English district name used by imaseoul.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2025-03.csv"
+            },
+            "extract": {
+              "column": "gu_name_en"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-03/local_visitors",
+          "name": "local_visitors",
+          "description": "Korean visitors living in the same region (touDivCd 1, 현지인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2025-03.csv"
+            },
+            "extract": {
+              "column": "local_visitors"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-03/outsider_visitors",
+          "name": "outsider_visitors",
+          "description": "Korean visitors from other regions (touDivCd 2, 외지인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2025-03.csv"
+            },
+            "extract": {
+              "column": "outsider_visitors"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-03/foreign_visitors",
+          "name": "foreign_visitors",
+          "description": "Foreign visitors (touDivCd 3, 외국인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2025-03.csv"
+            },
+            "extract": {
+              "column": "foreign_visitors"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "records-2025-04",
+      "name": "records-2025-04",
+      "description": "Seoul districts daily visitors (KTO DataLab estimate) 2025-04. 750 rows, 2025-04-01 – 2025-04-30, final. Unit: Estimated visitors per day; times are Korea time (KST, UTC+9). From the Korea Tourism Organization (KTO) big data service “visitors by region” (data.go.kr 15101972, DataLabService locgoRegnVisitrDDList, basic local governments), saved once per Seoul date for Seoul's 25 districts (gu). KTO estimates visitors from mobile network data: Korean residents from KT, foreigners from SK Telecom. A visitor is someone who stayed in an area for a set time outside their everyday sphere (home, work, school); the purpose of the visit is unknown, so visitors are not the same as tourists. Counts are unique visitors per day: one person staying three days counts three times. KTO publishes each day about a month later. District and province figures use different counting bases, so district values must not be added up into a Seoul total. Values are KTO's estimates as published (with decimals), rounded to whole people here.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-04/date",
+          "name": "date",
+          "description": "Day of the visits (baseYmd), Korea time.",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "2025-04.csv"
+            },
+            "extract": {
+              "column": "date"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-04/weekday",
+          "name": "weekday",
+          "description": "Day of week of the date, 0 Sunday – 6 Saturday.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2025-04.csv"
+            },
+            "extract": {
+              "column": "weekday"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-04/gu_code",
+          "name": "gu_code",
+          "description": "District code (signguCode), e.g. 11110 for Jongno-gu.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2025-04.csv"
+            },
+            "extract": {
+              "column": "gu_code"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-04/gu_name_ko",
+          "name": "gu_name_ko",
+          "description": "District name in Korean (signguNm).",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2025-04.csv"
+            },
+            "extract": {
+              "column": "gu_name_ko"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-04/gu_name_en",
+          "name": "gu_name_en",
+          "description": "English district name used by imaseoul.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2025-04.csv"
+            },
+            "extract": {
+              "column": "gu_name_en"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-04/local_visitors",
+          "name": "local_visitors",
+          "description": "Korean visitors living in the same region (touDivCd 1, 현지인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2025-04.csv"
+            },
+            "extract": {
+              "column": "local_visitors"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-04/outsider_visitors",
+          "name": "outsider_visitors",
+          "description": "Korean visitors from other regions (touDivCd 2, 외지인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2025-04.csv"
+            },
+            "extract": {
+              "column": "outsider_visitors"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-04/foreign_visitors",
+          "name": "foreign_visitors",
+          "description": "Foreign visitors (touDivCd 3, 외국인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2025-04.csv"
+            },
+            "extract": {
+              "column": "foreign_visitors"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "records-2025-05",
+      "name": "records-2025-05",
+      "description": "Seoul districts daily visitors (KTO DataLab estimate) 2025-05. 775 rows, 2025-05-01 – 2025-05-31, final. Unit: Estimated visitors per day; times are Korea time (KST, UTC+9). From the Korea Tourism Organization (KTO) big data service “visitors by region” (data.go.kr 15101972, DataLabService locgoRegnVisitrDDList, basic local governments), saved once per Seoul date for Seoul's 25 districts (gu). KTO estimates visitors from mobile network data: Korean residents from KT, foreigners from SK Telecom. A visitor is someone who stayed in an area for a set time outside their everyday sphere (home, work, school); the purpose of the visit is unknown, so visitors are not the same as tourists. Counts are unique visitors per day: one person staying three days counts three times. KTO publishes each day about a month later. District and province figures use different counting bases, so district values must not be added up into a Seoul total. Values are KTO's estimates as published (with decimals), rounded to whole people here.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-05/date",
+          "name": "date",
+          "description": "Day of the visits (baseYmd), Korea time.",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "2025-05.csv"
+            },
+            "extract": {
+              "column": "date"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-05/weekday",
+          "name": "weekday",
+          "description": "Day of week of the date, 0 Sunday – 6 Saturday.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2025-05.csv"
+            },
+            "extract": {
+              "column": "weekday"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-05/gu_code",
+          "name": "gu_code",
+          "description": "District code (signguCode), e.g. 11110 for Jongno-gu.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2025-05.csv"
+            },
+            "extract": {
+              "column": "gu_code"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-05/gu_name_ko",
+          "name": "gu_name_ko",
+          "description": "District name in Korean (signguNm).",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2025-05.csv"
+            },
+            "extract": {
+              "column": "gu_name_ko"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-05/gu_name_en",
+          "name": "gu_name_en",
+          "description": "English district name used by imaseoul.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2025-05.csv"
+            },
+            "extract": {
+              "column": "gu_name_en"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-05/local_visitors",
+          "name": "local_visitors",
+          "description": "Korean visitors living in the same region (touDivCd 1, 현지인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2025-05.csv"
+            },
+            "extract": {
+              "column": "local_visitors"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-05/outsider_visitors",
+          "name": "outsider_visitors",
+          "description": "Korean visitors from other regions (touDivCd 2, 외지인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2025-05.csv"
+            },
+            "extract": {
+              "column": "outsider_visitors"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-05/foreign_visitors",
+          "name": "foreign_visitors",
+          "description": "Foreign visitors (touDivCd 3, 외국인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2025-05.csv"
+            },
+            "extract": {
+              "column": "foreign_visitors"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "records-2025-06",
+      "name": "records-2025-06",
+      "description": "Seoul districts daily visitors (KTO DataLab estimate) 2025-06. 750 rows, 2025-06-01 – 2025-06-30, final. Unit: Estimated visitors per day; times are Korea time (KST, UTC+9). From the Korea Tourism Organization (KTO) big data service “visitors by region” (data.go.kr 15101972, DataLabService locgoRegnVisitrDDList, basic local governments), saved once per Seoul date for Seoul's 25 districts (gu). KTO estimates visitors from mobile network data: Korean residents from KT, foreigners from SK Telecom. A visitor is someone who stayed in an area for a set time outside their everyday sphere (home, work, school); the purpose of the visit is unknown, so visitors are not the same as tourists. Counts are unique visitors per day: one person staying three days counts three times. KTO publishes each day about a month later. District and province figures use different counting bases, so district values must not be added up into a Seoul total. Values are KTO's estimates as published (with decimals), rounded to whole people here.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-06/date",
+          "name": "date",
+          "description": "Day of the visits (baseYmd), Korea time.",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "2025-06.csv"
+            },
+            "extract": {
+              "column": "date"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-06/weekday",
+          "name": "weekday",
+          "description": "Day of week of the date, 0 Sunday – 6 Saturday.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2025-06.csv"
+            },
+            "extract": {
+              "column": "weekday"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-06/gu_code",
+          "name": "gu_code",
+          "description": "District code (signguCode), e.g. 11110 for Jongno-gu.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2025-06.csv"
+            },
+            "extract": {
+              "column": "gu_code"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-06/gu_name_ko",
+          "name": "gu_name_ko",
+          "description": "District name in Korean (signguNm).",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2025-06.csv"
+            },
+            "extract": {
+              "column": "gu_name_ko"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-06/gu_name_en",
+          "name": "gu_name_en",
+          "description": "English district name used by imaseoul.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2025-06.csv"
+            },
+            "extract": {
+              "column": "gu_name_en"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-06/local_visitors",
+          "name": "local_visitors",
+          "description": "Korean visitors living in the same region (touDivCd 1, 현지인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2025-06.csv"
+            },
+            "extract": {
+              "column": "local_visitors"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-06/outsider_visitors",
+          "name": "outsider_visitors",
+          "description": "Korean visitors from other regions (touDivCd 2, 외지인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2025-06.csv"
+            },
+            "extract": {
+              "column": "outsider_visitors"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-06/foreign_visitors",
+          "name": "foreign_visitors",
+          "description": "Foreign visitors (touDivCd 3, 외국인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2025-06.csv"
+            },
+            "extract": {
+              "column": "foreign_visitors"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "records-2025-07",
+      "name": "records-2025-07",
+      "description": "Seoul districts daily visitors (KTO DataLab estimate) 2025-07. 775 rows, 2025-07-01 – 2025-07-31, final. Unit: Estimated visitors per day; times are Korea time (KST, UTC+9). From the Korea Tourism Organization (KTO) big data service “visitors by region” (data.go.kr 15101972, DataLabService locgoRegnVisitrDDList, basic local governments), saved once per Seoul date for Seoul's 25 districts (gu). KTO estimates visitors from mobile network data: Korean residents from KT, foreigners from SK Telecom. A visitor is someone who stayed in an area for a set time outside their everyday sphere (home, work, school); the purpose of the visit is unknown, so visitors are not the same as tourists. Counts are unique visitors per day: one person staying three days counts three times. KTO publishes each day about a month later. District and province figures use different counting bases, so district values must not be added up into a Seoul total. Values are KTO's estimates as published (with decimals), rounded to whole people here.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-07/date",
+          "name": "date",
+          "description": "Day of the visits (baseYmd), Korea time.",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "2025-07.csv"
+            },
+            "extract": {
+              "column": "date"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-07/weekday",
+          "name": "weekday",
+          "description": "Day of week of the date, 0 Sunday – 6 Saturday.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2025-07.csv"
+            },
+            "extract": {
+              "column": "weekday"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-07/gu_code",
+          "name": "gu_code",
+          "description": "District code (signguCode), e.g. 11110 for Jongno-gu.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2025-07.csv"
+            },
+            "extract": {
+              "column": "gu_code"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-07/gu_name_ko",
+          "name": "gu_name_ko",
+          "description": "District name in Korean (signguNm).",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2025-07.csv"
+            },
+            "extract": {
+              "column": "gu_name_ko"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-07/gu_name_en",
+          "name": "gu_name_en",
+          "description": "English district name used by imaseoul.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2025-07.csv"
+            },
+            "extract": {
+              "column": "gu_name_en"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-07/local_visitors",
+          "name": "local_visitors",
+          "description": "Korean visitors living in the same region (touDivCd 1, 현지인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2025-07.csv"
+            },
+            "extract": {
+              "column": "local_visitors"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-07/outsider_visitors",
+          "name": "outsider_visitors",
+          "description": "Korean visitors from other regions (touDivCd 2, 외지인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2025-07.csv"
+            },
+            "extract": {
+              "column": "outsider_visitors"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-07/foreign_visitors",
+          "name": "foreign_visitors",
+          "description": "Foreign visitors (touDivCd 3, 외국인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2025-07.csv"
+            },
+            "extract": {
+              "column": "foreign_visitors"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "records-2025-08",
+      "name": "records-2025-08",
+      "description": "Seoul districts daily visitors (KTO DataLab estimate) 2025-08. 775 rows, 2025-08-01 – 2025-08-31, final. Unit: Estimated visitors per day; times are Korea time (KST, UTC+9). From the Korea Tourism Organization (KTO) big data service “visitors by region” (data.go.kr 15101972, DataLabService locgoRegnVisitrDDList, basic local governments), saved once per Seoul date for Seoul's 25 districts (gu). KTO estimates visitors from mobile network data: Korean residents from KT, foreigners from SK Telecom. A visitor is someone who stayed in an area for a set time outside their everyday sphere (home, work, school); the purpose of the visit is unknown, so visitors are not the same as tourists. Counts are unique visitors per day: one person staying three days counts three times. KTO publishes each day about a month later. District and province figures use different counting bases, so district values must not be added up into a Seoul total. Values are KTO's estimates as published (with decimals), rounded to whole people here.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-08/date",
+          "name": "date",
+          "description": "Day of the visits (baseYmd), Korea time.",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "2025-08.csv"
+            },
+            "extract": {
+              "column": "date"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-08/weekday",
+          "name": "weekday",
+          "description": "Day of week of the date, 0 Sunday – 6 Saturday.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2025-08.csv"
+            },
+            "extract": {
+              "column": "weekday"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-08/gu_code",
+          "name": "gu_code",
+          "description": "District code (signguCode), e.g. 11110 for Jongno-gu.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2025-08.csv"
+            },
+            "extract": {
+              "column": "gu_code"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-08/gu_name_ko",
+          "name": "gu_name_ko",
+          "description": "District name in Korean (signguNm).",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2025-08.csv"
+            },
+            "extract": {
+              "column": "gu_name_ko"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-08/gu_name_en",
+          "name": "gu_name_en",
+          "description": "English district name used by imaseoul.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2025-08.csv"
+            },
+            "extract": {
+              "column": "gu_name_en"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-08/local_visitors",
+          "name": "local_visitors",
+          "description": "Korean visitors living in the same region (touDivCd 1, 현지인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2025-08.csv"
+            },
+            "extract": {
+              "column": "local_visitors"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-08/outsider_visitors",
+          "name": "outsider_visitors",
+          "description": "Korean visitors from other regions (touDivCd 2, 외지인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2025-08.csv"
+            },
+            "extract": {
+              "column": "outsider_visitors"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-08/foreign_visitors",
+          "name": "foreign_visitors",
+          "description": "Foreign visitors (touDivCd 3, 외국인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2025-08.csv"
+            },
+            "extract": {
+              "column": "foreign_visitors"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "records-2025-09",
+      "name": "records-2025-09",
+      "description": "Seoul districts daily visitors (KTO DataLab estimate) 2025-09. 750 rows, 2025-09-01 – 2025-09-30, final. Unit: Estimated visitors per day; times are Korea time (KST, UTC+9). From the Korea Tourism Organization (KTO) big data service “visitors by region” (data.go.kr 15101972, DataLabService locgoRegnVisitrDDList, basic local governments), saved once per Seoul date for Seoul's 25 districts (gu). KTO estimates visitors from mobile network data: Korean residents from KT, foreigners from SK Telecom. A visitor is someone who stayed in an area for a set time outside their everyday sphere (home, work, school); the purpose of the visit is unknown, so visitors are not the same as tourists. Counts are unique visitors per day: one person staying three days counts three times. KTO publishes each day about a month later. District and province figures use different counting bases, so district values must not be added up into a Seoul total. Values are KTO's estimates as published (with decimals), rounded to whole people here.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-09/date",
+          "name": "date",
+          "description": "Day of the visits (baseYmd), Korea time.",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "2025-09.csv"
+            },
+            "extract": {
+              "column": "date"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-09/weekday",
+          "name": "weekday",
+          "description": "Day of week of the date, 0 Sunday – 6 Saturday.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2025-09.csv"
+            },
+            "extract": {
+              "column": "weekday"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-09/gu_code",
+          "name": "gu_code",
+          "description": "District code (signguCode), e.g. 11110 for Jongno-gu.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2025-09.csv"
+            },
+            "extract": {
+              "column": "gu_code"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-09/gu_name_ko",
+          "name": "gu_name_ko",
+          "description": "District name in Korean (signguNm).",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2025-09.csv"
+            },
+            "extract": {
+              "column": "gu_name_ko"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-09/gu_name_en",
+          "name": "gu_name_en",
+          "description": "English district name used by imaseoul.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2025-09.csv"
+            },
+            "extract": {
+              "column": "gu_name_en"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-09/local_visitors",
+          "name": "local_visitors",
+          "description": "Korean visitors living in the same region (touDivCd 1, 현지인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2025-09.csv"
+            },
+            "extract": {
+              "column": "local_visitors"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-09/outsider_visitors",
+          "name": "outsider_visitors",
+          "description": "Korean visitors from other regions (touDivCd 2, 외지인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2025-09.csv"
+            },
+            "extract": {
+              "column": "outsider_visitors"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-09/foreign_visitors",
+          "name": "foreign_visitors",
+          "description": "Foreign visitors (touDivCd 3, 외국인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2025-09.csv"
+            },
+            "extract": {
+              "column": "foreign_visitors"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "records-2025-10",
+      "name": "records-2025-10",
+      "description": "Seoul districts daily visitors (KTO DataLab estimate) 2025-10. 775 rows, 2025-10-01 – 2025-10-31, final. Unit: Estimated visitors per day; times are Korea time (KST, UTC+9). From the Korea Tourism Organization (KTO) big data service “visitors by region” (data.go.kr 15101972, DataLabService locgoRegnVisitrDDList, basic local governments), saved once per Seoul date for Seoul's 25 districts (gu). KTO estimates visitors from mobile network data: Korean residents from KT, foreigners from SK Telecom. A visitor is someone who stayed in an area for a set time outside their everyday sphere (home, work, school); the purpose of the visit is unknown, so visitors are not the same as tourists. Counts are unique visitors per day: one person staying three days counts three times. KTO publishes each day about a month later. District and province figures use different counting bases, so district values must not be added up into a Seoul total. Values are KTO's estimates as published (with decimals), rounded to whole people here.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-10/date",
+          "name": "date",
+          "description": "Day of the visits (baseYmd), Korea time.",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "2025-10.csv"
+            },
+            "extract": {
+              "column": "date"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-10/weekday",
+          "name": "weekday",
+          "description": "Day of week of the date, 0 Sunday – 6 Saturday.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2025-10.csv"
+            },
+            "extract": {
+              "column": "weekday"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-10/gu_code",
+          "name": "gu_code",
+          "description": "District code (signguCode), e.g. 11110 for Jongno-gu.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2025-10.csv"
+            },
+            "extract": {
+              "column": "gu_code"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-10/gu_name_ko",
+          "name": "gu_name_ko",
+          "description": "District name in Korean (signguNm).",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2025-10.csv"
+            },
+            "extract": {
+              "column": "gu_name_ko"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-10/gu_name_en",
+          "name": "gu_name_en",
+          "description": "English district name used by imaseoul.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2025-10.csv"
+            },
+            "extract": {
+              "column": "gu_name_en"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-10/local_visitors",
+          "name": "local_visitors",
+          "description": "Korean visitors living in the same region (touDivCd 1, 현지인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2025-10.csv"
+            },
+            "extract": {
+              "column": "local_visitors"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-10/outsider_visitors",
+          "name": "outsider_visitors",
+          "description": "Korean visitors from other regions (touDivCd 2, 외지인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2025-10.csv"
+            },
+            "extract": {
+              "column": "outsider_visitors"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-10/foreign_visitors",
+          "name": "foreign_visitors",
+          "description": "Foreign visitors (touDivCd 3, 외국인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2025-10.csv"
+            },
+            "extract": {
+              "column": "foreign_visitors"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "records-2025-11",
+      "name": "records-2025-11",
+      "description": "Seoul districts daily visitors (KTO DataLab estimate) 2025-11. 750 rows, 2025-11-01 – 2025-11-30, final. Unit: Estimated visitors per day; times are Korea time (KST, UTC+9). From the Korea Tourism Organization (KTO) big data service “visitors by region” (data.go.kr 15101972, DataLabService locgoRegnVisitrDDList, basic local governments), saved once per Seoul date for Seoul's 25 districts (gu). KTO estimates visitors from mobile network data: Korean residents from KT, foreigners from SK Telecom. A visitor is someone who stayed in an area for a set time outside their everyday sphere (home, work, school); the purpose of the visit is unknown, so visitors are not the same as tourists. Counts are unique visitors per day: one person staying three days counts three times. KTO publishes each day about a month later. District and province figures use different counting bases, so district values must not be added up into a Seoul total. Values are KTO's estimates as published (with decimals), rounded to whole people here.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-11/date",
+          "name": "date",
+          "description": "Day of the visits (baseYmd), Korea time.",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "2025-11.csv"
+            },
+            "extract": {
+              "column": "date"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-11/weekday",
+          "name": "weekday",
+          "description": "Day of week of the date, 0 Sunday – 6 Saturday.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2025-11.csv"
+            },
+            "extract": {
+              "column": "weekday"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-11/gu_code",
+          "name": "gu_code",
+          "description": "District code (signguCode), e.g. 11110 for Jongno-gu.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2025-11.csv"
+            },
+            "extract": {
+              "column": "gu_code"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-11/gu_name_ko",
+          "name": "gu_name_ko",
+          "description": "District name in Korean (signguNm).",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2025-11.csv"
+            },
+            "extract": {
+              "column": "gu_name_ko"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-11/gu_name_en",
+          "name": "gu_name_en",
+          "description": "English district name used by imaseoul.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2025-11.csv"
+            },
+            "extract": {
+              "column": "gu_name_en"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-11/local_visitors",
+          "name": "local_visitors",
+          "description": "Korean visitors living in the same region (touDivCd 1, 현지인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2025-11.csv"
+            },
+            "extract": {
+              "column": "local_visitors"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-11/outsider_visitors",
+          "name": "outsider_visitors",
+          "description": "Korean visitors from other regions (touDivCd 2, 외지인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2025-11.csv"
+            },
+            "extract": {
+              "column": "outsider_visitors"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-11/foreign_visitors",
+          "name": "foreign_visitors",
+          "description": "Foreign visitors (touDivCd 3, 외국인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2025-11.csv"
+            },
+            "extract": {
+              "column": "foreign_visitors"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "records-2025-12",
+      "name": "records-2025-12",
+      "description": "Seoul districts daily visitors (KTO DataLab estimate) 2025-12. 775 rows, 2025-12-01 – 2025-12-31, final. Unit: Estimated visitors per day; times are Korea time (KST, UTC+9). From the Korea Tourism Organization (KTO) big data service “visitors by region” (data.go.kr 15101972, DataLabService locgoRegnVisitrDDList, basic local governments), saved once per Seoul date for Seoul's 25 districts (gu). KTO estimates visitors from mobile network data: Korean residents from KT, foreigners from SK Telecom. A visitor is someone who stayed in an area for a set time outside their everyday sphere (home, work, school); the purpose of the visit is unknown, so visitors are not the same as tourists. Counts are unique visitors per day: one person staying three days counts three times. KTO publishes each day about a month later. District and province figures use different counting bases, so district values must not be added up into a Seoul total. Values are KTO's estimates as published (with decimals), rounded to whole people here.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-12/date",
+          "name": "date",
+          "description": "Day of the visits (baseYmd), Korea time.",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "2025-12.csv"
+            },
+            "extract": {
+              "column": "date"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-12/weekday",
+          "name": "weekday",
+          "description": "Day of week of the date, 0 Sunday – 6 Saturday.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2025-12.csv"
+            },
+            "extract": {
+              "column": "weekday"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-12/gu_code",
+          "name": "gu_code",
+          "description": "District code (signguCode), e.g. 11110 for Jongno-gu.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2025-12.csv"
+            },
+            "extract": {
+              "column": "gu_code"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-12/gu_name_ko",
+          "name": "gu_name_ko",
+          "description": "District name in Korean (signguNm).",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2025-12.csv"
+            },
+            "extract": {
+              "column": "gu_name_ko"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-12/gu_name_en",
+          "name": "gu_name_en",
+          "description": "English district name used by imaseoul.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2025-12.csv"
+            },
+            "extract": {
+              "column": "gu_name_en"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-12/local_visitors",
+          "name": "local_visitors",
+          "description": "Korean visitors living in the same region (touDivCd 1, 현지인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2025-12.csv"
+            },
+            "extract": {
+              "column": "local_visitors"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-12/outsider_visitors",
+          "name": "outsider_visitors",
+          "description": "Korean visitors from other regions (touDivCd 2, 외지인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2025-12.csv"
+            },
+            "extract": {
+              "column": "outsider_visitors"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2025-12/foreign_visitors",
+          "name": "foreign_visitors",
+          "description": "Foreign visitors (touDivCd 3, 외국인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2025-12.csv"
+            },
+            "extract": {
+              "column": "foreign_visitors"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "records-2026-01",
+      "name": "records-2026-01",
+      "description": "Seoul districts daily visitors (KTO DataLab estimate) 2026-01. 775 rows, 2026-01-01 – 2026-01-31, final. Unit: Estimated visitors per day; times are Korea time (KST, UTC+9). From the Korea Tourism Organization (KTO) big data service “visitors by region” (data.go.kr 15101972, DataLabService locgoRegnVisitrDDList, basic local governments), saved once per Seoul date for Seoul's 25 districts (gu). KTO estimates visitors from mobile network data: Korean residents from KT, foreigners from SK Telecom. A visitor is someone who stayed in an area for a set time outside their everyday sphere (home, work, school); the purpose of the visit is unknown, so visitors are not the same as tourists. Counts are unique visitors per day: one person staying three days counts three times. KTO publishes each day about a month later. District and province figures use different counting bases, so district values must not be added up into a Seoul total. Values are KTO's estimates as published (with decimals), rounded to whole people here.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-01/date",
+          "name": "date",
+          "description": "Day of the visits (baseYmd), Korea time.",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "2026-01.csv"
+            },
+            "extract": {
+              "column": "date"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-01/weekday",
+          "name": "weekday",
+          "description": "Day of week of the date, 0 Sunday – 6 Saturday.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-01.csv"
+            },
+            "extract": {
+              "column": "weekday"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-01/gu_code",
+          "name": "gu_code",
+          "description": "District code (signguCode), e.g. 11110 for Jongno-gu.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2026-01.csv"
+            },
+            "extract": {
+              "column": "gu_code"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-01/gu_name_ko",
+          "name": "gu_name_ko",
+          "description": "District name in Korean (signguNm).",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2026-01.csv"
+            },
+            "extract": {
+              "column": "gu_name_ko"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-01/gu_name_en",
+          "name": "gu_name_en",
+          "description": "English district name used by imaseoul.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2026-01.csv"
+            },
+            "extract": {
+              "column": "gu_name_en"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-01/local_visitors",
+          "name": "local_visitors",
+          "description": "Korean visitors living in the same region (touDivCd 1, 현지인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-01.csv"
+            },
+            "extract": {
+              "column": "local_visitors"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-01/outsider_visitors",
+          "name": "outsider_visitors",
+          "description": "Korean visitors from other regions (touDivCd 2, 외지인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-01.csv"
+            },
+            "extract": {
+              "column": "outsider_visitors"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-01/foreign_visitors",
+          "name": "foreign_visitors",
+          "description": "Foreign visitors (touDivCd 3, 외국인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-01.csv"
+            },
+            "extract": {
+              "column": "foreign_visitors"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "records-2026-02",
+      "name": "records-2026-02",
+      "description": "Seoul districts daily visitors (KTO DataLab estimate) 2026-02. 700 rows, 2026-02-01 – 2026-02-28, final. Unit: Estimated visitors per day; times are Korea time (KST, UTC+9). From the Korea Tourism Organization (KTO) big data service “visitors by region” (data.go.kr 15101972, DataLabService locgoRegnVisitrDDList, basic local governments), saved once per Seoul date for Seoul's 25 districts (gu). KTO estimates visitors from mobile network data: Korean residents from KT, foreigners from SK Telecom. A visitor is someone who stayed in an area for a set time outside their everyday sphere (home, work, school); the purpose of the visit is unknown, so visitors are not the same as tourists. Counts are unique visitors per day: one person staying three days counts three times. KTO publishes each day about a month later. District and province figures use different counting bases, so district values must not be added up into a Seoul total. Values are KTO's estimates as published (with decimals), rounded to whole people here.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-02/date",
+          "name": "date",
+          "description": "Day of the visits (baseYmd), Korea time.",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "2026-02.csv"
+            },
+            "extract": {
+              "column": "date"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-02/weekday",
+          "name": "weekday",
+          "description": "Day of week of the date, 0 Sunday – 6 Saturday.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-02.csv"
+            },
+            "extract": {
+              "column": "weekday"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-02/gu_code",
+          "name": "gu_code",
+          "description": "District code (signguCode), e.g. 11110 for Jongno-gu.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2026-02.csv"
+            },
+            "extract": {
+              "column": "gu_code"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-02/gu_name_ko",
+          "name": "gu_name_ko",
+          "description": "District name in Korean (signguNm).",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2026-02.csv"
+            },
+            "extract": {
+              "column": "gu_name_ko"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-02/gu_name_en",
+          "name": "gu_name_en",
+          "description": "English district name used by imaseoul.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2026-02.csv"
+            },
+            "extract": {
+              "column": "gu_name_en"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-02/local_visitors",
+          "name": "local_visitors",
+          "description": "Korean visitors living in the same region (touDivCd 1, 현지인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-02.csv"
+            },
+            "extract": {
+              "column": "local_visitors"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-02/outsider_visitors",
+          "name": "outsider_visitors",
+          "description": "Korean visitors from other regions (touDivCd 2, 외지인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-02.csv"
+            },
+            "extract": {
+              "column": "outsider_visitors"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-02/foreign_visitors",
+          "name": "foreign_visitors",
+          "description": "Foreign visitors (touDivCd 3, 외국인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-02.csv"
+            },
+            "extract": {
+              "column": "foreign_visitors"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "records-2026-03",
+      "name": "records-2026-03",
+      "description": "Seoul districts daily visitors (KTO DataLab estimate) 2026-03. 775 rows, 2026-03-01 – 2026-03-31, final. Unit: Estimated visitors per day; times are Korea time (KST, UTC+9). From the Korea Tourism Organization (KTO) big data service “visitors by region” (data.go.kr 15101972, DataLabService locgoRegnVisitrDDList, basic local governments), saved once per Seoul date for Seoul's 25 districts (gu). KTO estimates visitors from mobile network data: Korean residents from KT, foreigners from SK Telecom. A visitor is someone who stayed in an area for a set time outside their everyday sphere (home, work, school); the purpose of the visit is unknown, so visitors are not the same as tourists. Counts are unique visitors per day: one person staying three days counts three times. KTO publishes each day about a month later. District and province figures use different counting bases, so district values must not be added up into a Seoul total. Values are KTO's estimates as published (with decimals), rounded to whole people here.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-03/date",
+          "name": "date",
+          "description": "Day of the visits (baseYmd), Korea time.",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "2026-03.csv"
+            },
+            "extract": {
+              "column": "date"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-03/weekday",
+          "name": "weekday",
+          "description": "Day of week of the date, 0 Sunday – 6 Saturday.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-03.csv"
+            },
+            "extract": {
+              "column": "weekday"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-03/gu_code",
+          "name": "gu_code",
+          "description": "District code (signguCode), e.g. 11110 for Jongno-gu.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2026-03.csv"
+            },
+            "extract": {
+              "column": "gu_code"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-03/gu_name_ko",
+          "name": "gu_name_ko",
+          "description": "District name in Korean (signguNm).",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2026-03.csv"
+            },
+            "extract": {
+              "column": "gu_name_ko"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-03/gu_name_en",
+          "name": "gu_name_en",
+          "description": "English district name used by imaseoul.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2026-03.csv"
+            },
+            "extract": {
+              "column": "gu_name_en"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-03/local_visitors",
+          "name": "local_visitors",
+          "description": "Korean visitors living in the same region (touDivCd 1, 현지인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-03.csv"
+            },
+            "extract": {
+              "column": "local_visitors"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-03/outsider_visitors",
+          "name": "outsider_visitors",
+          "description": "Korean visitors from other regions (touDivCd 2, 외지인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-03.csv"
+            },
+            "extract": {
+              "column": "outsider_visitors"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-03/foreign_visitors",
+          "name": "foreign_visitors",
+          "description": "Foreign visitors (touDivCd 3, 외국인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-03.csv"
+            },
+            "extract": {
+              "column": "foreign_visitors"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "records-2026-04",
+      "name": "records-2026-04",
+      "description": "Seoul districts daily visitors (KTO DataLab estimate) 2026-04. 750 rows, 2026-04-01 – 2026-04-30, final. Unit: Estimated visitors per day; times are Korea time (KST, UTC+9). From the Korea Tourism Organization (KTO) big data service “visitors by region” (data.go.kr 15101972, DataLabService locgoRegnVisitrDDList, basic local governments), saved once per Seoul date for Seoul's 25 districts (gu). KTO estimates visitors from mobile network data: Korean residents from KT, foreigners from SK Telecom. A visitor is someone who stayed in an area for a set time outside their everyday sphere (home, work, school); the purpose of the visit is unknown, so visitors are not the same as tourists. Counts are unique visitors per day: one person staying three days counts three times. KTO publishes each day about a month later. District and province figures use different counting bases, so district values must not be added up into a Seoul total. Values are KTO's estimates as published (with decimals), rounded to whole people here.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-04/date",
+          "name": "date",
+          "description": "Day of the visits (baseYmd), Korea time.",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "2026-04.csv"
+            },
+            "extract": {
+              "column": "date"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-04/weekday",
+          "name": "weekday",
+          "description": "Day of week of the date, 0 Sunday – 6 Saturday.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-04.csv"
+            },
+            "extract": {
+              "column": "weekday"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-04/gu_code",
+          "name": "gu_code",
+          "description": "District code (signguCode), e.g. 11110 for Jongno-gu.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2026-04.csv"
+            },
+            "extract": {
+              "column": "gu_code"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-04/gu_name_ko",
+          "name": "gu_name_ko",
+          "description": "District name in Korean (signguNm).",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2026-04.csv"
+            },
+            "extract": {
+              "column": "gu_name_ko"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-04/gu_name_en",
+          "name": "gu_name_en",
+          "description": "English district name used by imaseoul.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2026-04.csv"
+            },
+            "extract": {
+              "column": "gu_name_en"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-04/local_visitors",
+          "name": "local_visitors",
+          "description": "Korean visitors living in the same region (touDivCd 1, 현지인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-04.csv"
+            },
+            "extract": {
+              "column": "local_visitors"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-04/outsider_visitors",
+          "name": "outsider_visitors",
+          "description": "Korean visitors from other regions (touDivCd 2, 외지인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-04.csv"
+            },
+            "extract": {
+              "column": "outsider_visitors"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-04/foreign_visitors",
+          "name": "foreign_visitors",
+          "description": "Foreign visitors (touDivCd 3, 외국인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-04.csv"
+            },
+            "extract": {
+              "column": "foreign_visitors"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "records-2026-05",
+      "name": "records-2026-05",
+      "description": "Seoul districts daily visitors (KTO DataLab estimate) 2026-05. 775 rows, 2026-05-01 – 2026-05-31, final. Unit: Estimated visitors per day; times are Korea time (KST, UTC+9). From the Korea Tourism Organization (KTO) big data service “visitors by region” (data.go.kr 15101972, DataLabService locgoRegnVisitrDDList, basic local governments), saved once per Seoul date for Seoul's 25 districts (gu). KTO estimates visitors from mobile network data: Korean residents from KT, foreigners from SK Telecom. A visitor is someone who stayed in an area for a set time outside their everyday sphere (home, work, school); the purpose of the visit is unknown, so visitors are not the same as tourists. Counts are unique visitors per day: one person staying three days counts three times. KTO publishes each day about a month later. District and province figures use different counting bases, so district values must not be added up into a Seoul total. Values are KTO's estimates as published (with decimals), rounded to whole people here.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-05/date",
+          "name": "date",
+          "description": "Day of the visits (baseYmd), Korea time.",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "2026-05.csv"
+            },
+            "extract": {
+              "column": "date"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-05/weekday",
+          "name": "weekday",
+          "description": "Day of week of the date, 0 Sunday – 6 Saturday.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-05.csv"
+            },
+            "extract": {
+              "column": "weekday"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-05/gu_code",
+          "name": "gu_code",
+          "description": "District code (signguCode), e.g. 11110 for Jongno-gu.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2026-05.csv"
+            },
+            "extract": {
+              "column": "gu_code"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-05/gu_name_ko",
+          "name": "gu_name_ko",
+          "description": "District name in Korean (signguNm).",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2026-05.csv"
+            },
+            "extract": {
+              "column": "gu_name_ko"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-05/gu_name_en",
+          "name": "gu_name_en",
+          "description": "English district name used by imaseoul.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2026-05.csv"
+            },
+            "extract": {
+              "column": "gu_name_en"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-05/local_visitors",
+          "name": "local_visitors",
+          "description": "Korean visitors living in the same region (touDivCd 1, 현지인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-05.csv"
+            },
+            "extract": {
+              "column": "local_visitors"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-05/outsider_visitors",
+          "name": "outsider_visitors",
+          "description": "Korean visitors from other regions (touDivCd 2, 외지인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-05.csv"
+            },
+            "extract": {
+              "column": "outsider_visitors"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-05/foreign_visitors",
+          "name": "foreign_visitors",
+          "description": "Foreign visitors (touDivCd 3, 외국인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-05.csv"
+            },
+            "extract": {
+              "column": "foreign_visitors"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "records-2026-06",
+      "name": "records-2026-06",
+      "description": "Seoul districts daily visitors (KTO DataLab estimate) 2026-06. 750 rows, 2026-06-01 – 2026-06-30, final. Unit: Estimated visitors per day; times are Korea time (KST, UTC+9). From the Korea Tourism Organization (KTO) big data service “visitors by region” (data.go.kr 15101972, DataLabService locgoRegnVisitrDDList, basic local governments), saved once per Seoul date for Seoul's 25 districts (gu). KTO estimates visitors from mobile network data: Korean residents from KT, foreigners from SK Telecom. A visitor is someone who stayed in an area for a set time outside their everyday sphere (home, work, school); the purpose of the visit is unknown, so visitors are not the same as tourists. Counts are unique visitors per day: one person staying three days counts three times. KTO publishes each day about a month later. District and province figures use different counting bases, so district values must not be added up into a Seoul total. Values are KTO's estimates as published (with decimals), rounded to whole people here.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-06/date",
+          "name": "date",
+          "description": "Day of the visits (baseYmd), Korea time.",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "2026-06.csv"
+            },
+            "extract": {
+              "column": "date"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-06/weekday",
+          "name": "weekday",
+          "description": "Day of week of the date, 0 Sunday – 6 Saturday.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-06.csv"
+            },
+            "extract": {
+              "column": "weekday"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-06/gu_code",
+          "name": "gu_code",
+          "description": "District code (signguCode), e.g. 11110 for Jongno-gu.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2026-06.csv"
+            },
+            "extract": {
+              "column": "gu_code"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-06/gu_name_ko",
+          "name": "gu_name_ko",
+          "description": "District name in Korean (signguNm).",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2026-06.csv"
+            },
+            "extract": {
+              "column": "gu_name_ko"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-06/gu_name_en",
+          "name": "gu_name_en",
+          "description": "English district name used by imaseoul.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2026-06.csv"
+            },
+            "extract": {
+              "column": "gu_name_en"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-06/local_visitors",
+          "name": "local_visitors",
+          "description": "Korean visitors living in the same region (touDivCd 1, 현지인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-06.csv"
+            },
+            "extract": {
+              "column": "local_visitors"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-06/outsider_visitors",
+          "name": "outsider_visitors",
+          "description": "Korean visitors from other regions (touDivCd 2, 외지인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-06.csv"
+            },
+            "extract": {
+              "column": "outsider_visitors"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-06/foreign_visitors",
+          "name": "foreign_visitors",
+          "description": "Foreign visitors (touDivCd 3, 외국인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-06.csv"
+            },
+            "extract": {
+              "column": "foreign_visitors"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "records-2026-07",
+      "name": "records-2026-07",
+      "description": "Seoul districts daily visitors (KTO DataLab estimate) 2026-07. 775 rows, 2026-07-01 – 2026-07-31, final. Unit: Estimated visitors per day; times are Korea time (KST, UTC+9). From the Korea Tourism Organization (KTO) big data service “visitors by region” (data.go.kr 15101972, DataLabService locgoRegnVisitrDDList, basic local governments), saved once per Seoul date for Seoul's 25 districts (gu). KTO estimates visitors from mobile network data: Korean residents from KT, foreigners from SK Telecom. A visitor is someone who stayed in an area for a set time outside their everyday sphere (home, work, school); the purpose of the visit is unknown, so visitors are not the same as tourists. Counts are unique visitors per day: one person staying three days counts three times. KTO publishes each day about a month later. District and province figures use different counting bases, so district values must not be added up into a Seoul total. Values are KTO's estimates as published (with decimals), rounded to whole people here.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-07/date",
+          "name": "date",
+          "description": "Day of the visits (baseYmd), Korea time.",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "2026-07.csv"
+            },
+            "extract": {
+              "column": "date"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-07/weekday",
+          "name": "weekday",
+          "description": "Day of week of the date, 0 Sunday – 6 Saturday.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-07.csv"
+            },
+            "extract": {
+              "column": "weekday"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-07/gu_code",
+          "name": "gu_code",
+          "description": "District code (signguCode), e.g. 11110 for Jongno-gu.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2026-07.csv"
+            },
+            "extract": {
+              "column": "gu_code"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-07/gu_name_ko",
+          "name": "gu_name_ko",
+          "description": "District name in Korean (signguNm).",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2026-07.csv"
+            },
+            "extract": {
+              "column": "gu_name_ko"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-07/gu_name_en",
+          "name": "gu_name_en",
+          "description": "English district name used by imaseoul.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2026-07.csv"
+            },
+            "extract": {
+              "column": "gu_name_en"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-07/local_visitors",
+          "name": "local_visitors",
+          "description": "Korean visitors living in the same region (touDivCd 1, 현지인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-07.csv"
+            },
+            "extract": {
+              "column": "local_visitors"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-07/outsider_visitors",
+          "name": "outsider_visitors",
+          "description": "Korean visitors from other regions (touDivCd 2, 외지인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-07.csv"
+            },
+            "extract": {
+              "column": "outsider_visitors"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-07/foreign_visitors",
+          "name": "foreign_visitors",
+          "description": "Foreign visitors (touDivCd 3, 외국인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-07.csv"
+            },
+            "extract": {
+              "column": "foreign_visitors"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "records-2026-08",
+      "name": "records-2026-08",
+      "description": "Seoul districts daily visitors (KTO DataLab estimate) 2026-08. 775 rows, 2026-08-01 – 2026-08-31, final. Unit: Estimated visitors per day; times are Korea time (KST, UTC+9). From the Korea Tourism Organization (KTO) big data service “visitors by region” (data.go.kr 15101972, DataLabService locgoRegnVisitrDDList, basic local governments), saved once per Seoul date for Seoul's 25 districts (gu). KTO estimates visitors from mobile network data: Korean residents from KT, foreigners from SK Telecom. A visitor is someone who stayed in an area for a set time outside their everyday sphere (home, work, school); the purpose of the visit is unknown, so visitors are not the same as tourists. Counts are unique visitors per day: one person staying three days counts three times. KTO publishes each day about a month later. District and province figures use different counting bases, so district values must not be added up into a Seoul total. Values are KTO's estimates as published (with decimals), rounded to whole people here.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-08/date",
+          "name": "date",
+          "description": "Day of the visits (baseYmd), Korea time.",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "2026-08.csv"
+            },
+            "extract": {
+              "column": "date"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-08/weekday",
+          "name": "weekday",
+          "description": "Day of week of the date, 0 Sunday – 6 Saturday.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-08.csv"
+            },
+            "extract": {
+              "column": "weekday"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-08/gu_code",
+          "name": "gu_code",
+          "description": "District code (signguCode), e.g. 11110 for Jongno-gu.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2026-08.csv"
+            },
+            "extract": {
+              "column": "gu_code"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-08/gu_name_ko",
+          "name": "gu_name_ko",
+          "description": "District name in Korean (signguNm).",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2026-08.csv"
+            },
+            "extract": {
+              "column": "gu_name_ko"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-08/gu_name_en",
+          "name": "gu_name_en",
+          "description": "English district name used by imaseoul.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2026-08.csv"
+            },
+            "extract": {
+              "column": "gu_name_en"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-08/local_visitors",
+          "name": "local_visitors",
+          "description": "Korean visitors living in the same region (touDivCd 1, 현지인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-08.csv"
+            },
+            "extract": {
+              "column": "local_visitors"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-08/outsider_visitors",
+          "name": "outsider_visitors",
+          "description": "Korean visitors from other regions (touDivCd 2, 외지인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-08.csv"
+            },
+            "extract": {
+              "column": "outsider_visitors"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-08/foreign_visitors",
+          "name": "foreign_visitors",
+          "description": "Foreign visitors (touDivCd 3, 외국인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-08.csv"
+            },
+            "extract": {
+              "column": "foreign_visitors"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "records-2026-09",
+      "name": "records-2026-09",
+      "description": "Seoul districts daily visitors (KTO DataLab estimate) 2026-09. 750 rows, 2026-09-01 – 2026-09-30, final. Unit: Estimated visitors per day; times are Korea time (KST, UTC+9). From the Korea Tourism Organization (KTO) big data service “visitors by region” (data.go.kr 15101972, DataLabService locgoRegnVisitrDDList, basic local governments), saved once per Seoul date for Seoul's 25 districts (gu). KTO estimates visitors from mobile network data: Korean residents from KT, foreigners from SK Telecom. A visitor is someone who stayed in an area for a set time outside their everyday sphere (home, work, school); the purpose of the visit is unknown, so visitors are not the same as tourists. Counts are unique visitors per day: one person staying three days counts three times. KTO publishes each day about a month later. District and province figures use different counting bases, so district values must not be added up into a Seoul total. Values are KTO's estimates as published (with decimals), rounded to whole people here.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-09/date",
+          "name": "date",
+          "description": "Day of the visits (baseYmd), Korea time.",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "2026-09.csv"
+            },
+            "extract": {
+              "column": "date"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-09/weekday",
+          "name": "weekday",
+          "description": "Day of week of the date, 0 Sunday – 6 Saturday.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-09.csv"
+            },
+            "extract": {
+              "column": "weekday"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-09/gu_code",
+          "name": "gu_code",
+          "description": "District code (signguCode), e.g. 11110 for Jongno-gu.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2026-09.csv"
+            },
+            "extract": {
+              "column": "gu_code"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-09/gu_name_ko",
+          "name": "gu_name_ko",
+          "description": "District name in Korean (signguNm).",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2026-09.csv"
+            },
+            "extract": {
+              "column": "gu_name_ko"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-09/gu_name_en",
+          "name": "gu_name_en",
+          "description": "English district name used by imaseoul.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2026-09.csv"
+            },
+            "extract": {
+              "column": "gu_name_en"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-09/local_visitors",
+          "name": "local_visitors",
+          "description": "Korean visitors living in the same region (touDivCd 1, 현지인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-09.csv"
+            },
+            "extract": {
+              "column": "local_visitors"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-09/outsider_visitors",
+          "name": "outsider_visitors",
+          "description": "Korean visitors from other regions (touDivCd 2, 외지인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-09.csv"
+            },
+            "extract": {
+              "column": "outsider_visitors"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-09/foreign_visitors",
+          "name": "foreign_visitors",
+          "description": "Foreign visitors (touDivCd 3, 외국인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-09.csv"
+            },
+            "extract": {
+              "column": "foreign_visitors"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "records-2026-10",
+      "name": "records-2026-10",
+      "description": "Seoul districts daily visitors (KTO DataLab estimate) 2026-10. 775 rows, 2026-10-01 – 2026-10-31, final. Unit: Estimated visitors per day; times are Korea time (KST, UTC+9). From the Korea Tourism Organization (KTO) big data service “visitors by region” (data.go.kr 15101972, DataLabService locgoRegnVisitrDDList, basic local governments), saved once per Seoul date for Seoul's 25 districts (gu). KTO estimates visitors from mobile network data: Korean residents from KT, foreigners from SK Telecom. A visitor is someone who stayed in an area for a set time outside their everyday sphere (home, work, school); the purpose of the visit is unknown, so visitors are not the same as tourists. Counts are unique visitors per day: one person staying three days counts three times. KTO publishes each day about a month later. District and province figures use different counting bases, so district values must not be added up into a Seoul total. Values are KTO's estimates as published (with decimals), rounded to whole people here.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-10/date",
+          "name": "date",
+          "description": "Day of the visits (baseYmd), Korea time.",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "2026-10.csv"
+            },
+            "extract": {
+              "column": "date"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-10/weekday",
+          "name": "weekday",
+          "description": "Day of week of the date, 0 Sunday – 6 Saturday.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-10.csv"
+            },
+            "extract": {
+              "column": "weekday"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-10/gu_code",
+          "name": "gu_code",
+          "description": "District code (signguCode), e.g. 11110 for Jongno-gu.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2026-10.csv"
+            },
+            "extract": {
+              "column": "gu_code"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-10/gu_name_ko",
+          "name": "gu_name_ko",
+          "description": "District name in Korean (signguNm).",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2026-10.csv"
+            },
+            "extract": {
+              "column": "gu_name_ko"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-10/gu_name_en",
+          "name": "gu_name_en",
+          "description": "English district name used by imaseoul.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2026-10.csv"
+            },
+            "extract": {
+              "column": "gu_name_en"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-10/local_visitors",
+          "name": "local_visitors",
+          "description": "Korean visitors living in the same region (touDivCd 1, 현지인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-10.csv"
+            },
+            "extract": {
+              "column": "local_visitors"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-10/outsider_visitors",
+          "name": "outsider_visitors",
+          "description": "Korean visitors from other regions (touDivCd 2, 외지인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-10.csv"
+            },
+            "extract": {
+              "column": "outsider_visitors"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-10/foreign_visitors",
+          "name": "foreign_visitors",
+          "description": "Foreign visitors (touDivCd 3, 외국인), as published, rounded to a whole visitor.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-10.csv"
+            },
+            "extract": {
+              "column": "foreign_visitors"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
