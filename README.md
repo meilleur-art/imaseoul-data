@@ -18,6 +18,10 @@ Data through 2026-12-24. Only finished months are kept here, so a monthly file d
 | [data/gimpo-security-wait/usual.csv](data/gimpo-security-wait/usual.csv) · [json](data/gimpo-security-wait/usual.json) | 109 | 2026-11-05 – 2026-12-24 |
 | [data/incheon-flight-punctuality/2026-11.csv](data/incheon-flight-punctuality/2026-11.csv) · [json](data/incheon-flight-punctuality/2026-11.json) | 2634 | 2026-11-09 – 2026-11-30 |
 | [data/gimpo-flight-punctuality/2026-11.csv](data/gimpo-flight-punctuality/2026-11.csv) · [json](data/gimpo-flight-punctuality/2026-11.json) | 116 | 2026-11-30 – 2026-11-30 |
+| [data/gimhae-flight-punctuality/2026-11.csv](data/gimhae-flight-punctuality/2026-11.csv) · [json](data/gimhae-flight-punctuality/2026-11.json) | 143 | 2026-11-30 – 2026-11-30 |
+| [data/daegu-flight-punctuality/2026-11.csv](data/daegu-flight-punctuality/2026-11.csv) · [json](data/daegu-flight-punctuality/2026-11.json) | 15 | 2026-11-30 – 2026-11-30 |
+| [data/cheongju-flight-punctuality/2026-11.csv](data/cheongju-flight-punctuality/2026-11.csv) · [json](data/cheongju-flight-punctuality/2026-11.json) | 20 | 2026-11-30 – 2026-11-30 |
+| [data/jeju-flight-punctuality/2026-11.csv](data/jeju-flight-punctuality/2026-11.csv) · [json](data/jeju-flight-punctuality/2026-11.json) | 30 | 2026-11-30 – 2026-11-30 |
 | [data/arex-punctuality/2026-11.csv](data/arex-punctuality/2026-11.csv) · [json](data/arex-punctuality/2026-11.json) | 38 | 2026-11-25 – 2026-11-30 |
 | [data/incheon-arrival-clear/2026-11.csv](data/incheon-arrival-clear/2026-11.csv) · [json](data/incheon-arrival-clear/2026-11.json) | 45 | 2026-11-09 – 2026-11-30 |
 | [data/seoul-place-crowd/2026-11.csv](data/seoul-place-crowd/2026-11.csv) · [json](data/seoul-place-crowd/2026-11.json) | 20328 | 2026-11-03 – 2026-11-30 |
@@ -188,6 +192,130 @@ For each flight number that departed from or arrived at Gimpo International Airp
 | `last_date` | date | Last Seoul date counted. |
 
 Cite: imaseoul, “Gimpo Airport international flight punctuality 2026-11”, https://github.com/meilleur-art/imaseoul-data/blob/main/data/gimpo-flight-punctuality/2026-11.csv (source data: Korea Airports Corporation, data.go.kr), CC BY 4.0.
+
+## Gimhae Airport international flight punctuality
+
+For each flight number that departed from or arrived at Gimhae International Airport on an international route, the usual delay against the schedule over the month, from Korea Airports Corporation’s published flight times. Page: https://imaseoul.com/records/airport?lang=en#regional-flights
+
+### Gimhae Airport international flight punctuality: by month
+
+- Files: `data/gimhae-flight-punctuality/2026-11.csv`
+- Period: 2026-11-30 – 2026-11-30
+- Rows: 143
+- Unit: minutes; times are Korea time (KST, UTC+9)
+- Source: Korea Airports Corporation — [Real-time flight operations (data.go.kr 15158625)](https://www.data.go.kr/data/15158625/openapi.do)
+- Updates: One file per month, added after the month ends. Files do not change once added.
+- Definition: delay_min = changed time (etd) minus scheduled time (std) as published by the airport operator for Gimhae international flights, for flights it marked departed (departures) or arrived (arrivals) on that Seoul date; negative means early. One record per flight number per day; the operator does not mark codeshares, so flight numbers sharing the same times, airport and gate carry the same values. Statistics are the median and 90th percentile (nearest rank) of those daily delays.
+
+| Column | Type | Description |
+|---|---|---|
+| `side` | string | departure or arrival. Values: `departure`, `arrival`. |
+| `flight` | string | Flight number as published by the operator. The operator does not mark codeshares; numbers sharing the same times, airport and gate carry the same values. |
+| `airline` | string | Airline name as published by the operator (latest day). |
+| `airport` | string | IATA code of the other airport (latest day). |
+| `terminal` | string | Empty: the operator does not publish a terminal for Gimhae. |
+| `days` | integer | Days on which the flight completed and its delay was counted. |
+| `delay_median_min` | integer | Median daily delay, minutes. Negative means early. |
+| `delay_p90_min` | integer | 90th percentile of daily delay, minutes. |
+| `late_days` | integer | Days more than late_threshold_min (15) minutes late. |
+| `cancelled_days` | integer | Days the operator marked the flight cancelled. |
+| `first_date` | date | First Seoul date counted. |
+| `last_date` | date | Last Seoul date counted. |
+
+Cite: imaseoul, “Gimhae Airport international flight punctuality 2026-11”, https://github.com/meilleur-art/imaseoul-data/blob/main/data/gimhae-flight-punctuality/2026-11.csv (source data: Korea Airports Corporation, data.go.kr), CC BY 4.0.
+
+## Daegu Airport international flight punctuality
+
+For each flight number that departed from or arrived at Daegu International Airport on an international route, the usual delay against the schedule over the month, from Korea Airports Corporation’s published flight times. Page: https://imaseoul.com/records/airport?lang=en#regional-flights
+
+### Daegu Airport international flight punctuality: by month
+
+- Files: `data/daegu-flight-punctuality/2026-11.csv`
+- Period: 2026-11-30 – 2026-11-30
+- Rows: 15
+- Unit: minutes; times are Korea time (KST, UTC+9)
+- Source: Korea Airports Corporation — [Real-time flight operations (data.go.kr 15158625)](https://www.data.go.kr/data/15158625/openapi.do)
+- Updates: One file per month, added after the month ends. Files do not change once added.
+- Definition: delay_min = changed time (etd) minus scheduled time (std) as published by the airport operator for Daegu international flights, for flights it marked departed (departures) or arrived (arrivals) on that Seoul date; negative means early. One record per flight number per day; the operator does not mark codeshares, so flight numbers sharing the same times, airport and gate carry the same values. Statistics are the median and 90th percentile (nearest rank) of those daily delays.
+
+| Column | Type | Description |
+|---|---|---|
+| `side` | string | departure or arrival. Values: `departure`, `arrival`. |
+| `flight` | string | Flight number as published by the operator. The operator does not mark codeshares; numbers sharing the same times, airport and gate carry the same values. |
+| `airline` | string | Airline name as published by the operator (latest day). |
+| `airport` | string | IATA code of the other airport (latest day). |
+| `terminal` | string | Empty: the operator does not publish a terminal for Daegu. |
+| `days` | integer | Days on which the flight completed and its delay was counted. |
+| `delay_median_min` | integer | Median daily delay, minutes. Negative means early. |
+| `delay_p90_min` | integer | 90th percentile of daily delay, minutes. |
+| `late_days` | integer | Days more than late_threshold_min (15) minutes late. |
+| `cancelled_days` | integer | Days the operator marked the flight cancelled. |
+| `first_date` | date | First Seoul date counted. |
+| `last_date` | date | Last Seoul date counted. |
+
+Cite: imaseoul, “Daegu Airport international flight punctuality 2026-11”, https://github.com/meilleur-art/imaseoul-data/blob/main/data/daegu-flight-punctuality/2026-11.csv (source data: Korea Airports Corporation, data.go.kr), CC BY 4.0.
+
+## Cheongju Airport international flight punctuality
+
+For each flight number that departed from or arrived at Cheongju International Airport on an international route, the usual delay against the schedule over the month, from Korea Airports Corporation’s published flight times. Page: https://imaseoul.com/records/airport?lang=en#regional-flights
+
+### Cheongju Airport international flight punctuality: by month
+
+- Files: `data/cheongju-flight-punctuality/2026-11.csv`
+- Period: 2026-11-30 – 2026-11-30
+- Rows: 20
+- Unit: minutes; times are Korea time (KST, UTC+9)
+- Source: Korea Airports Corporation — [Real-time flight operations (data.go.kr 15158625)](https://www.data.go.kr/data/15158625/openapi.do)
+- Updates: One file per month, added after the month ends. Files do not change once added.
+- Definition: delay_min = changed time (etd) minus scheduled time (std) as published by the airport operator for Cheongju international flights, for flights it marked departed (departures) or arrived (arrivals) on that Seoul date; negative means early. One record per flight number per day; the operator does not mark codeshares, so flight numbers sharing the same times, airport and gate carry the same values. Statistics are the median and 90th percentile (nearest rank) of those daily delays.
+
+| Column | Type | Description |
+|---|---|---|
+| `side` | string | departure or arrival. Values: `departure`, `arrival`. |
+| `flight` | string | Flight number as published by the operator. The operator does not mark codeshares; numbers sharing the same times, airport and gate carry the same values. |
+| `airline` | string | Airline name as published by the operator (latest day). |
+| `airport` | string | IATA code of the other airport (latest day). |
+| `terminal` | string | Empty: the operator does not publish a terminal for Cheongju. |
+| `days` | integer | Days on which the flight completed and its delay was counted. |
+| `delay_median_min` | integer | Median daily delay, minutes. Negative means early. |
+| `delay_p90_min` | integer | 90th percentile of daily delay, minutes. |
+| `late_days` | integer | Days more than late_threshold_min (15) minutes late. |
+| `cancelled_days` | integer | Days the operator marked the flight cancelled. |
+| `first_date` | date | First Seoul date counted. |
+| `last_date` | date | Last Seoul date counted. |
+
+Cite: imaseoul, “Cheongju Airport international flight punctuality 2026-11”, https://github.com/meilleur-art/imaseoul-data/blob/main/data/cheongju-flight-punctuality/2026-11.csv (source data: Korea Airports Corporation, data.go.kr), CC BY 4.0.
+
+## Jeju Airport international flight punctuality
+
+For each flight number that departed from or arrived at Jeju International Airport on an international route, the usual delay against the schedule over the month, from Korea Airports Corporation’s published flight times. Page: https://imaseoul.com/records/airport?lang=en#regional-flights
+
+### Jeju Airport international flight punctuality: by month
+
+- Files: `data/jeju-flight-punctuality/2026-11.csv`
+- Period: 2026-11-30 – 2026-11-30
+- Rows: 30
+- Unit: minutes; times are Korea time (KST, UTC+9)
+- Source: Korea Airports Corporation — [Real-time flight operations (data.go.kr 15158625)](https://www.data.go.kr/data/15158625/openapi.do)
+- Updates: One file per month, added after the month ends. Files do not change once added.
+- Definition: delay_min = changed time (etd) minus scheduled time (std) as published by the airport operator for Jeju international flights, for flights it marked departed (departures) or arrived (arrivals) on that Seoul date; negative means early. One record per flight number per day; the operator does not mark codeshares, so flight numbers sharing the same times, airport and gate carry the same values. Statistics are the median and 90th percentile (nearest rank) of those daily delays.
+
+| Column | Type | Description |
+|---|---|---|
+| `side` | string | departure or arrival. Values: `departure`, `arrival`. |
+| `flight` | string | Flight number as published by the operator. The operator does not mark codeshares; numbers sharing the same times, airport and gate carry the same values. |
+| `airline` | string | Airline name as published by the operator (latest day). |
+| `airport` | string | IATA code of the other airport (latest day). |
+| `terminal` | string | Empty: the operator does not publish a terminal for Jeju. |
+| `days` | integer | Days on which the flight completed and its delay was counted. |
+| `delay_median_min` | integer | Median daily delay, minutes. Negative means early. |
+| `delay_p90_min` | integer | 90th percentile of daily delay, minutes. |
+| `late_days` | integer | Days more than late_threshold_min (15) minutes late. |
+| `cancelled_days` | integer | Days the operator marked the flight cancelled. |
+| `first_date` | date | First Seoul date counted. |
+| `last_date` | date | Last Seoul date counted. |
+
+Cite: imaseoul, “Jeju Airport international flight punctuality 2026-11”, https://github.com/meilleur-art/imaseoul-data/blob/main/data/jeju-flight-punctuality/2026-11.csv (source data: Korea Airports Corporation, data.go.kr), CC BY 4.0.
 
 ## Airport Railroad (AREX) punctuality
 
