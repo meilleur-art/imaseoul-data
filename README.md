@@ -32,6 +32,7 @@ The same figures, live and with source and received time, need no account or key
 | [data/jeju-flight-punctuality/2026-11.csv](data/jeju-flight-punctuality/2026-11.csv) · [json](data/jeju-flight-punctuality/2026-11.json) | 30 | 2026-11-30 – 2026-11-30 |
 | [data/arex-punctuality/2026-11.csv](data/arex-punctuality/2026-11.csv) · [json](data/arex-punctuality/2026-11.json) | 38 | 2026-11-25 – 2026-11-30 |
 | [data/incheon-arrival-clear/2026-11.csv](data/incheon-arrival-clear/2026-11.csv) · [json](data/incheon-arrival-clear/2026-11.json) | 45 | 2026-11-09 – 2026-11-30 |
+| [data/incheon-arrival-to-seoul/2026-11.csv](data/incheon-arrival-to-seoul/2026-11.csv) · [json](data/incheon-arrival-to-seoul/2026-11.json) | 148 | 2026-11-25 – 2026-11-30 |
 | [data/seoul-place-crowd/2026-11.csv](data/seoul-place-crowd/2026-11.csv) · [json](data/seoul-place-crowd/2026-11.json) | 20328 | 2026-11-03 – 2026-11-30 |
 | [data/seoul-place-commerce/2026-11.csv](data/seoul-place-commerce/2026-11.csv) · [json](data/seoul-place-commerce/2026-11.json) | 12381 | 2026-11-05 – 2026-11-30 |
 
@@ -380,6 +381,37 @@ For flights landing at Incheon Airport Terminal 1, the minutes from the actual a
 | `last_date` | date | Last Seoul date counted. |
 
 Cite: imaseoul, “Incheon Airport Terminal 1 arrival hall waiting count after landing 2026-11”, https://github.com/meilleur-art/imaseoul-data/blob/main/data/incheon-arrival-clear/2026-11.csv (source data: Incheon International Airport Corporation, data.go.kr), CC BY 4.0.
+
+## Incheon Airport Terminal 1 landing to Seoul Station by flight
+
+For each flight arriving at Incheon Airport Terminal 1, three airport operator records joined on the same day: the landing time (arrivals list, changed time once Arrived), the first 10-minute arrival hall record at which the flight’s foreign-passenger waiting count was at or below one tenth of its peak, and the Seoul Station arrival of the first Airport Railroad train that actually left Terminal 1 station 15 minutes or more after that and reached Seoul Station soonest. The 15 minutes for baggage claim and walking is a fixed allowance, not a record. Flights joined on fewer than 5 days are left out. Terminal 2 is not covered. Page: https://imaseoul.com/records/airport?lang=en#arrival-to-seoul
+
+### Incheon Airport Terminal 1 landing to Seoul Station by flight: by month
+
+- Files: `data/incheon-arrival-to-seoul/2026-11.csv`
+- Period: 2026-11-25 – 2026-11-30
+- Rows: 148
+- Unit: minutes; times are Korea time (KST, UTC+9)
+- Source: Incheon International Airport Corporation — [Passenger flight operations (multilingual) (data.go.kr 15095093)](https://www.data.go.kr/data/15095093/openapi.do), [Arrival hall status (data.go.kr 15095061)](https://www.data.go.kr/data/15095061/openapi.do), [Airport Railroad operation information (data.go.kr 15098226)](https://www.data.go.kr/data/15098226/openapi.do)
+- Updates: One file per month, added after the month ends. Files do not change once added.
+- Definition: Joins three Incheon International Airport Corporation records on the same date and flight, for flights arriving at Terminal 1. (1) Landing: the changed time of the flight on the arrivals list once its status is Arrived (data.go.kr 15095093, saved once a day). (2) Arrival hall clear: the first 10-minute record of the operator’s arrival hall status (data.go.kr 15095061) at which the flight’s waiting count of foreign passengers was at or below one tenth of its highest count. (3) Train: among Airport Railroad trains that actually left Incheon Airport Terminal 1 station at or after the clear time plus 15 minutes, the one that actually reached Seoul Station first (data.go.kr 15098226, actual stop times). The 15 minutes for baggage claim and walking to the station is a fixed allowance, not a record; no source measures it. Columns: flight (as listed, codeshares use the operating flight’s hall record); origin_iata; days (dates on which all three steps were found); land_to_clear_median_min (landing to arrival hall clear); land_to_seoul_median_min and land_to_seoul_p90_min (landing to Seoul Station arrival); scheduled_to_seoul_median_min and scheduled_to_seoul_p90_min (scheduled arrival to Seoul Station arrival, so delays are included); express_days (days the chosen train was an express); walk_margin_min; first_date and last_date (Seoul dates). Statistics are medians and the 90th percentile (nearest rank) over days. Flights with fewer than 5 joined days are left out. Terminal 2 is not covered because the arrival hall status lists Terminal 1 only. Days on which no train left within 3 hours (after the last train) are not counted. Recorded history, not a forecast, and not the time any one passenger arrived.
+
+| Column | Type | Description |
+|---|---|---|
+| `flight` | string | Flight number as listed on the arrivals list (codeshares included). |
+| `origin_iata` | string | Departure airport IATA code (latest day). |
+| `days` | integer | Seoul dates on which landing, arrival hall and train were all found. |
+| `land_to_clear_median_min` | integer | Median minutes from landing to the arrival hall record with the foreign-passenger waiting count at or below one tenth of its peak. |
+| `land_to_seoul_median_min` | integer | Median minutes from landing to the chosen train’s actual Seoul Station arrival. |
+| `land_to_seoul_p90_min` | integer | 90th percentile of those minutes. |
+| `scheduled_to_seoul_median_min` | integer | Median minutes from the scheduled arrival to the chosen train’s actual Seoul Station arrival (delays included). |
+| `scheduled_to_seoul_p90_min` | integer | 90th percentile of those minutes. |
+| `express_days` | integer | Days on which the chosen train was an express. |
+| `walk_margin_min` | integer | Fixed allowance for baggage claim and walking added before choosing the train, minutes. Not a record. |
+| `first_date` | date | First Seoul date joined. |
+| `last_date` | date | Last Seoul date joined. |
+
+Cite: imaseoul, “Incheon Airport Terminal 1 arrival to Seoul Station by flight 2026-11”, https://github.com/meilleur-art/imaseoul-data/blob/main/data/incheon-arrival-to-seoul/2026-11.csv (source data: Incheon International Airport Corporation, data.go.kr), CC BY 4.0.
 
 ## Seoul places usual crowd level by weekday and hour
 

@@ -1050,6 +1050,88 @@
       }
     },
     {
+      "name": "incheon-arrival-to-seoul-2026-11",
+      "title": "Incheon Airport Terminal 1 arrival to Seoul Station by flight 2026-11",
+      "path": "data/incheon-arrival-to-seoul/2026-11.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 8818,
+      "hash": "sha256:3904d413cd6d1a56c051c209afae8913c7f547deeed8bb23221f69c5f0eb2968",
+      "description": "Joins three Incheon International Airport Corporation records on the same date and flight, for flights arriving at Terminal 1. (1) Landing: the changed time of the flight on the arrivals list once its status is Arrived (data.go.kr 15095093, saved once a day). (2) Arrival hall clear: the first 10-minute record of the operator’s arrival hall status (data.go.kr 15095061) at which the flight’s waiting count of foreign passengers was at or below one tenth of its highest count. (3) Train: among Airport Railroad trains that actually left Incheon Airport Terminal 1 station at or after the clear time plus 15 minutes, the one that actually reached Seoul Station first (data.go.kr 15098226, actual stop times). The 15 minutes for baggage claim and walking to the station is a fixed allowance, not a record; no source measures it. Columns: flight (as listed, codeshares use the operating flight’s hall record); origin_iata; days (dates on which all three steps were found); land_to_clear_median_min (landing to arrival hall clear); land_to_seoul_median_min and land_to_seoul_p90_min (landing to Seoul Station arrival); scheduled_to_seoul_median_min and scheduled_to_seoul_p90_min (scheduled arrival to Seoul Station arrival, so delays are included); express_days (days the chosen train was an express); walk_margin_min; first_date and last_date (Seoul dates). Statistics are medians and the 90th percentile (nearest rank) over days. Flights with fewer than 5 joined days are left out. Terminal 2 is not covered because the arrival hall status lists Terminal 1 only. Days on which no train left within 3 hours (after the last train) are not counted. Recorded history, not a forecast, and not the time any one passenger arrived.",
+      "temporal": {
+        "start": "2026-11-25",
+        "end": "2026-11-30"
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "flight",
+            "type": "string",
+            "description": "Flight number as listed on the arrivals list (codeshares included)."
+          },
+          {
+            "name": "origin_iata",
+            "type": "string",
+            "description": "Departure airport IATA code (latest day)."
+          },
+          {
+            "name": "days",
+            "type": "integer",
+            "description": "Seoul dates on which landing, arrival hall and train were all found."
+          },
+          {
+            "name": "land_to_clear_median_min",
+            "type": "integer",
+            "description": "Median minutes from landing to the arrival hall record with the foreign-passenger waiting count at or below one tenth of its peak."
+          },
+          {
+            "name": "land_to_seoul_median_min",
+            "type": "integer",
+            "description": "Median minutes from landing to the chosen train’s actual Seoul Station arrival."
+          },
+          {
+            "name": "land_to_seoul_p90_min",
+            "type": "integer",
+            "description": "90th percentile of those minutes."
+          },
+          {
+            "name": "scheduled_to_seoul_median_min",
+            "type": "integer",
+            "description": "Median minutes from the scheduled arrival to the chosen train’s actual Seoul Station arrival (delays included)."
+          },
+          {
+            "name": "scheduled_to_seoul_p90_min",
+            "type": "integer",
+            "description": "90th percentile of those minutes."
+          },
+          {
+            "name": "express_days",
+            "type": "integer",
+            "description": "Days on which the chosen train was an express."
+          },
+          {
+            "name": "walk_margin_min",
+            "type": "integer",
+            "description": "Fixed allowance for baggage claim and walking added before choosing the train, minutes. Not a record."
+          },
+          {
+            "name": "first_date",
+            "type": "date",
+            "description": "First Seoul date joined."
+          },
+          {
+            "name": "last_date",
+            "type": "date",
+            "description": "Last Seoul date joined."
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
       "name": "seoul-place-crowd-2026-11",
       "title": "Seoul places usual crowd level by weekday and hour 2026-11",
       "path": "data/seoul-place-crowd/2026-11.csv",

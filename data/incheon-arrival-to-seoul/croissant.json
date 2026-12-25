@@ -1,0 +1,296 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "sc": "https://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "dct": "http://purl.org/dc/terms/",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform"
+  },
+  "@type": "sc:Dataset",
+  "conformsTo": "http://mlcommons.org/croissant/1.0",
+  "name": "imaseoul-incheon-arrival-to-seoul",
+  "alternateName": "Incheon Airport Terminal 1 landing to Seoul Station by flight",
+  "description": "For each flight arriving at Incheon Airport Terminal 1, three airport operator records joined on the same day: the landing time (arrivals list, changed time once Arrived), the first 10-minute arrival hall record at which the flight’s foreign-passenger waiting count was at or below one tenth of its peak, and the Seoul Station arrival of the first Airport Railroad train that actually left Terminal 1 station 15 minutes or more after that and reached Seoul Station soonest. The 15 minutes for baggage claim and walking is a fixed allowance, not a record. Flights joined on fewer than 5 days are left out. Terminal 2 is not covered.",
+  "url": "https://imaseoul.com/records/airport?lang=en#arrival-to-seoul",
+  "sameAs": [
+    "https://imaseoul.com/data/incheon-arrival-to-seoul/croissant.json"
+  ],
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "creator": {
+    "@type": "Organization",
+    "name": "imaseoul",
+    "url": "https://imaseoul.com/",
+    "email": "contact@imaseoul.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "imaseoul",
+    "url": "https://imaseoul.com/",
+    "email": "contact@imaseoul.com"
+  },
+  "datePublished": "2026-11-25",
+  "dateModified": "2026-11-30",
+  "temporalCoverage": "2026-11-25/2026-11-30",
+  "isLiveDataset": true,
+  "isAccessibleForFree": true,
+  "isBasedOn": [
+    "https://www.data.go.kr/data/15095093/openapi.do",
+    "https://www.data.go.kr/data/15095061/openapi.do",
+    "https://www.data.go.kr/data/15098226/openapi.do"
+  ],
+  "citeAs": "imaseoul, \"Incheon Airport Terminal 1 landing to Seoul Station by flight\", https://imaseoul.com/records/airport?lang=en#arrival-to-seoul. Source data: Incheon International Airport Corporation, Passenger flight operations (multilingual) (data.go.kr 15095093); Incheon International Airport Corporation, Arrival hall status (data.go.kr 15095061); Incheon International Airport Corporation, Airport Railroad operation information (data.go.kr 15098226). CC BY 4.0.",
+  "measurementTechnique": "monthly files: Joins three Incheon International Airport Corporation records on the same date and flight, for flights arriving at Terminal 1. (1) Landing: the changed time of the flight on the arrivals list once its status is Arrived (data.go.kr 15095093, saved once a day). (2) Arrival hall clear: the first 10-minute record of the operator’s arrival hall status (data.go.kr 15095061) at which the flight’s waiting count of foreign passengers was at or below one tenth of its highest count. (3) Train: among Airport Railroad trains that actually left Incheon Airport Terminal 1 station at or after the clear time plus 15 minutes, the one that actually reached Seoul Station first (data.go.kr 15098226, actual stop times). The 15 minutes for baggage claim and walking to the station is a fixed allowance, not a record; no source measures it. Columns: flight (as listed, codeshares use the operating flight’s hall record); origin_iata; days (dates on which all three steps were found); land_to_clear_median_min (landing to arrival hall clear); land_to_seoul_median_min and land_to_seoul_p90_min (landing to Seoul Station arrival); scheduled_to_seoul_median_min and scheduled_to_seoul_p90_min (scheduled arrival to Seoul Station arrival, so delays are included); express_days (days the chosen train was an express); walk_margin_min; first_date and last_date (Seoul dates). Statistics are medians and the 90th percentile (nearest rank) over days. Flights with fewer than 5 joined days are left out. Terminal 2 is not covered because the arrival hall status lists Terminal 1 only. Days on which no train left within 3 hours (after the last train) are not counted. Recorded history, not a forecast, and not the time any one passenger arrived.",
+  "usageInfo": "One file per month, added after the month ends. Files do not change once added.",
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "2026-11.csv",
+      "name": "2026-11.csv",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/incheon-arrival-to-seoul/2026-11.csv",
+      "contentSize": "8818 B",
+      "encodingFormat": "text/csv",
+      "sha256": "3904d413cd6d1a56c051c209afae8913c7f547deeed8bb23221f69c5f0eb2968"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "2026-11.json",
+      "name": "2026-11.json",
+      "description": "The same table as 2026-11.csv with its metadata, as JSON.",
+      "contentUrl": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/incheon-arrival-to-seoul/2026-11.json",
+      "contentSize": "45989 B",
+      "encodingFormat": "application/json",
+      "sameAs": "https://raw.githubusercontent.com/meilleur-art/imaseoul-data/main/data/incheon-arrival-to-seoul/2026-11.csv",
+      "sha256": "cb95ca1e49a6dab5049b12fa668cf6c87f9eff878f8df56eb5e465a55f9195d1"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "records-2026-11",
+      "name": "records-2026-11",
+      "description": "Incheon Airport Terminal 1 arrival to Seoul Station by flight 2026-11. 148 rows, 2026-11-25 – 2026-11-30, final. Unit: minutes; times are Korea time (KST, UTC+9). Joins three Incheon International Airport Corporation records on the same date and flight, for flights arriving at Terminal 1. (1) Landing: the changed time of the flight on the arrivals list once its status is Arrived (data.go.kr 15095093, saved once a day). (2) Arrival hall clear: the first 10-minute record of the operator’s arrival hall status (data.go.kr 15095061) at which the flight’s waiting count of foreign passengers was at or below one tenth of its highest count. (3) Train: among Airport Railroad trains that actually left Incheon Airport Terminal 1 station at or after the clear time plus 15 minutes, the one that actually reached Seoul Station first (data.go.kr 15098226, actual stop times). The 15 minutes for baggage claim and walking to the station is a fixed allowance, not a record; no source measures it. Columns: flight (as listed, codeshares use the operating flight’s hall record); origin_iata; days (dates on which all three steps were found); land_to_clear_median_min (landing to arrival hall clear); land_to_seoul_median_min and land_to_seoul_p90_min (landing to Seoul Station arrival); scheduled_to_seoul_median_min and scheduled_to_seoul_p90_min (scheduled arrival to Seoul Station arrival, so delays are included); express_days (days the chosen train was an express); walk_margin_min; first_date and last_date (Seoul dates). Statistics are medians and the 90th percentile (nearest rank) over days. Flights with fewer than 5 joined days are left out. Terminal 2 is not covered because the arrival hall status lists Terminal 1 only. Days on which no train left within 3 hours (after the last train) are not counted. Recorded history, not a forecast, and not the time any one passenger arrived.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/flight",
+          "name": "flight",
+          "description": "Flight number as listed on the arrivals list (codeshares included).",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "flight"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/origin_iata",
+          "name": "origin_iata",
+          "description": "Departure airport IATA code (latest day).",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "origin_iata"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/days",
+          "name": "days",
+          "description": "Seoul dates on which landing, arrival hall and train were all found.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "days"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/land_to_clear_median_min",
+          "name": "land_to_clear_median_min",
+          "description": "Median minutes from landing to the arrival hall record with the foreign-passenger waiting count at or below one tenth of its peak.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "land_to_clear_median_min"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/land_to_seoul_median_min",
+          "name": "land_to_seoul_median_min",
+          "description": "Median minutes from landing to the chosen train’s actual Seoul Station arrival.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "land_to_seoul_median_min"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/land_to_seoul_p90_min",
+          "name": "land_to_seoul_p90_min",
+          "description": "90th percentile of those minutes.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "land_to_seoul_p90_min"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/scheduled_to_seoul_median_min",
+          "name": "scheduled_to_seoul_median_min",
+          "description": "Median minutes from the scheduled arrival to the chosen train’s actual Seoul Station arrival (delays included).",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "scheduled_to_seoul_median_min"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/scheduled_to_seoul_p90_min",
+          "name": "scheduled_to_seoul_p90_min",
+          "description": "90th percentile of those minutes.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "scheduled_to_seoul_p90_min"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/express_days",
+          "name": "express_days",
+          "description": "Days on which the chosen train was an express.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "express_days"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/walk_margin_min",
+          "name": "walk_margin_min",
+          "description": "Fixed allowance for baggage claim and walking added before choosing the train, minutes. Not a record.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "walk_margin_min"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/first_date",
+          "name": "first_date",
+          "description": "First Seoul date joined.",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "first_date"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records-2026-11/last_date",
+          "name": "last_date",
+          "description": "Last Seoul date joined.",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "2026-11.csv"
+            },
+            "extract": {
+              "column": "last_date"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
